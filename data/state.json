@@ -1,12 +1,12 @@
 {
  "audit": {
-  "checked": "2026-11-30T14:43:12+01:00",
+  "checked": "2026-12-02T00:43:22+01:00",
   "missing": [],
   "ok": true,
   "pages": {
    "/de/aktionen/aktionen-ab-donnerstag": {
     "missing": 0,
-    "offers_rendered": 31
+    "offers_rendered": 32
    },
    "/de/aktionen/aktuelle-aktionen": {
     "missing": 0,
@@ -15,7 +15,7 @@
   },
   "unknown_sections": []
  },
- "audit_checked": "2026-11-30T14:43:12+01:00",
+ "audit_checked": "2026-12-02T00:43:22+01:00",
  "consecutive_failures": 0,
  "flag_failures": {
   "promo_current_week": 0,
@@ -24,9 +24,9 @@
   "weekend_highlight": 0,
   "weekend_highlight_next_week": 0
  },
- "last_attempt": "2026-12-01T10:02:58+01:00",
+ "last_attempt": "2026-12-02T00:43:22+01:00",
  "last_new_at": "2026-11-23T09:16:22+01:00",
- "last_success": "2026-12-01T10:02:58+01:00",
+ "last_success": "2026-12-02T00:43:22+01:00",
  "outbox": [],
  "recaps": {
   "monday": "2026-11-30",
@@ -127,7 +127,7 @@
   "dn-1115405-week-20261029": "2026-11-03"
  },
  "robots": {
-  "checked": "2026-11-30T14:43:12+01:00",
+  "checked": "2026-12-02T00:43:22+01:00",
   "crawl_delay": null,
   "ok": true,
   "paths": {
@@ -138,7 +138,7 @@
    "/sitemap.store.xml": true
   }
  },
- "robots_checked": "2026-11-30T14:43:12+01:00",
+ "robots_checked": "2026-12-02T00:43:22+01:00",
  "sent_keys": {
   "drop:dn-1003699-week-20261015:0.49": "2026-10-20T11:58:28.087907+02:00",
   "drop:dn-1006012-week-20261112:0.79": "2026-11-12T12:52:49.422177+01:00",
@@ -209,18 +209,21 @@
   "tech:struct:promo_current_week:2026-11-29": "2026-11-29T01:47:15.768292+01:00",
   "tech:struct:promo_current_week:2026-11-30": "2026-11-30T02:33:43.869559+01:00",
   "tech:struct:promo_current_week:2026-12-01": "2026-12-01T00:19:46.953091+01:00",
+  "tech:struct:promo_current_week:2026-12-02": "2026-12-02T00:43:22.817256+01:00",
   "tech:struct:promo_next_week:2026-11-23": "2026-11-23T13:45:12.840629+01:00",
   "tech:struct:promo_next_week:2026-11-24": "2026-11-24T03:08:33.308000+01:00",
   "tech:struct:promo_next_week:2026-11-25": "2026-11-25T00:50:22.525472+01:00",
   "tech:struct:promo_next_week:2026-11-26": "2026-11-26T00:37:43.375334+01:00",
   "tech:struct:promo_next_week:2026-11-30": "2026-11-30T10:01:42.154847+01:00",
   "tech:struct:promo_next_week:2026-12-01": "2026-12-01T00:19:46.953091+01:00",
+  "tech:struct:promo_next_week:2026-12-02": "2026-12-02T00:43:22.817256+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-23": "2026-11-23T13:45:12.840629+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-24": "2026-11-24T03:08:33.308000+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-25": "2026-11-25T00:50:22.525472+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-26": "2026-11-26T00:37:43.375334+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-30": "2026-11-30T10:01:42.154847+01:00",
   "tech:struct:start_of_the_week_highlight:2026-12-01": "2026-12-01T00:19:46.953091+01:00",
+  "tech:struct:start_of_the_week_highlight:2026-12-02": "2026-12-02T00:43:22.817256+01:00",
   "tech:struct:weekend_highlight:2026-11-26": "2026-11-26T03:24:06.581801+01:00",
   "tech:struct:weekend_highlight:2026-11-27": "2026-11-27T00:42:36.018131+01:00",
   "tech:struct:weekend_highlight:2026-11-28": "2026-11-28T00:21:58.081483+01:00",
@@ -232,6 +235,7 @@
   "tech:struct:weekend_highlight_next_week:2026-11-26": "2026-11-26T00:37:43.375334+01:00",
   "tech:struct:weekend_highlight_next_week:2026-11-30": "2026-11-30T10:01:42.154847+01:00",
   "tech:struct:weekend_highlight_next_week:2026-12-01": "2026-12-01T00:19:46.953091+01:00",
+  "tech:struct:weekend_highlight_next_week:2026-12-02": "2026-12-02T00:43:22.817256+01:00",
   "wave:2026-10-14T00:20:03+02:00": "2026-10-14T12:05:30.840346+02:00",
   "wave:2026-10-19T07:21:07+02:00": "2026-10-19T07:21:07.509844+02:00",
   "wave:2026-10-19T10:55:07+02:00": "2026-10-19T10:55:07.097999+02:00",
@@ -252,10 +256,10 @@
  "sources": {
   "promo_current_week": {
    "anomalous": false,
-   "checked": "2026-12-01T10:02:58+01:00",
+   "checked": "2026-12-02T00:43:22+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-01T10:02:58+01:00",
+   "last_ok": "2026-12-02T00:43:22+01:00",
    "ok": true,
    "pages": 3,
    "received": 253,
@@ -268,10 +272,10 @@
   },
   "promo_next_week": {
    "anomalous": false,
-   "checked": "2026-12-01T10:02:58+01:00",
+   "checked": "2026-12-02T00:43:22+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-01T10:02:58+01:00",
+   "last_ok": "2026-12-02T00:43:22+01:00",
    "ok": true,
    "pages": 3,
    "received": 250,
@@ -284,10 +288,10 @@
   },
   "start_of_the_week_highlight": {
    "anomalous": false,
-   "checked": "2026-12-01T10:02:58+01:00",
+   "checked": "2026-12-02T00:43:22+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-01T10:02:58+01:00",
+   "last_ok": "2026-12-02T00:43:22+01:00",
    "ok": true,
    "pages": 1,
    "received": 11,
@@ -300,10 +304,10 @@
   },
   "weekend_highlight": {
    "anomalous": false,
-   "checked": "2026-12-01T10:02:58+01:00",
+   "checked": "2026-12-02T00:43:22+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-01T10:02:58+01:00",
+   "last_ok": "2026-12-02T00:43:22+01:00",
    "ok": true,
    "pages": 1,
    "received": 0,
@@ -312,10 +316,10 @@
   },
   "weekend_highlight_next_week": {
    "anomalous": false,
-   "checked": "2026-12-01T10:02:58+01:00",
+   "checked": "2026-12-02T00:43:22+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-01T10:02:58+01:00",
+   "last_ok": "2026-12-02T00:43:22+01:00",
    "ok": true,
    "pages": 1,
    "received": 8,
@@ -327,15 +331,15 @@
    ]
   }
  },
- "stores_checked": "2026-11-25T20:53:07+01:00",
+ "stores_checked": "2026-12-02T00:43:22+01:00",
  "totals_history": {
   "promo_current_week": [
    266,
-   266,
    265,
    265,
    265,
    265,
+   253,
    253,
    253,
    253,
@@ -348,12 +352,12 @@
    266,
    266,
    266,
-   266,
    234,
    252,
    252,
    252,
    252,
+   250,
    250,
    250
   ],
@@ -363,7 +367,7 @@
    0,
    0,
    0,
-   0,
+   11,
    11,
    11,
    11,
@@ -377,7 +381,7 @@
    8,
    8,
    8,
-   8,
+   0,
    0,
    0,
    0,
@@ -391,10 +395,10 @@
    0,
    0,
    0,
-   0,
    8,
    7,
    7,
+   8,
    8,
    8,
    8
