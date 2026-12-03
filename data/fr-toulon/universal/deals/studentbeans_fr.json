@@ -25,7 +25,7 @@
   "last_seen_at": "2026-12-02T04:34:42+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Salomon",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_text": "10% de remise pour les étudiants",
   "offer_type": "student_discount",
@@ -50,15 +50,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-27T02:55:58+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -91,7 +91,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/114/944/original/default_image.jpg?1785432486",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "COROS",
   "missing_scans": 0,
@@ -119,15 +119,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -872,15 +872,16 @@
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/115/103/original/default_image.jpg?1785945088",
   "last_changed_at": "2026-11-28T09:27:22+01:00",
   "last_seen_at": "2026-12-01T07:07:55+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Sweat",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_text": "30% de réduction pour étudiants sur les forfaits mensuels et annuels",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
+  "removed_at": "2026-12-03T04:08:20+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -940,7 +941,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/104/672/original/default_image.jpg?1794943472",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Wild",
   "missing_scans": 0,
@@ -968,15 +969,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-21T03:50:21+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-21T12:46:56+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -1437,7 +1438,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/283/original/default_image.jpg?1796159518",
   "last_changed_at": "2026-11-20T13:10:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "PrettyLittleThing",
   "missing_scans": 0,
@@ -1465,15 +1466,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -1481,6 +1482,65 @@
    "ok_streak": 0,
    "since": "2026-11-20T21:43:32+01:00",
    "state": "ENDED"
+  }
+ },
+ "studentbeans_fr:19c8552c-a473-4b29-b258-db94865bbad1": {
+  "access": "MEMBER",
+  "accessibility": 0.9,
+  "accessibility_notes": [
+   "compte requis"
+  ],
+  "canonical_entity_id": "t:acer:acer-jusqu-a-500-de-reduction-sur-certains-ecrans",
+  "category": "High tech",
+  "channel": "online",
+  "deal_id": "studentbeans_fr:19c8552c-a473-4b29-b258-db94865bbad1",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "eligibility": "Student Beans : statut étudiant vérifié",
+  "ends_at": "2027-01-05T08:59:00+01:00",
+  "family": "student",
+  "first_seen_at": "2026-12-03T04:08:20+01:00",
+  "geographic_scope": "ONLINE",
+  "geographic_scope_resolved": "ONLINE",
+  "group": "student",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/088/279/original/default_image.jpg?1796239050",
+  "last_changed_at": "2026-12-03T04:08:20+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Acer",
+  "missing_scans": 0,
+  "net_savings": null,
+  "offer_text": "Jusqu'à 500€ de réduction sur certains écrans",
+  "offer_type": "student_discount",
+  "personal_relevance": 0.8,
+  "promotion_integrity": "unknown",
+  "requires_account": true,
+  "requires_student": true,
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "studentbeans_fr",
+  "source_offer_id": "19c8552c-a473-4b29-b258-db94865bbad1",
+  "source_type": "aggregator",
+  "source_url": "https://www.studentbeans.com/student-discount/fr/acer/0-student-discount-bd736141-0847-4c73-93f0-11c71afd691c",
+  "tags": [],
+  "title": "Acer: Jusqu'à 500€ de réduction sur certains écrans",
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
+    }
+   ],
+   "code": "T_GONE_404_PENDING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:08:20+01:00",
+   "state": "SUSPECT"
   }
  },
  "studentbeans_fr:1de2406c-4b82-4949-90b5-a0c18157fb27": {
@@ -1581,15 +1641,16 @@
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/074/201/original/default_image.jpg?1796064032",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
   "last_seen_at": "2026-12-01T07:07:55+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Samsung",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_text": "Jusqu'à -25%* sur une large sélection de produits",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
+  "removed_at": "2026-12-03T04:08:20+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -1786,7 +1847,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/075/709/original/default_image.jpg?1778459617",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Oakley",
   "missing_scans": 0,
@@ -1814,15 +1875,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-23T14:40:18+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-24T03:35:20+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2140,7 +2201,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/104/470/original/default_image.jpg?1772034719",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Galeries Lafayette",
   "missing_scans": 0,
@@ -2168,15 +2229,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2209,7 +2270,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/082/077/original/default_image.jpg?1769608335",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Trip.com",
   "missing_scans": 0,
@@ -2237,15 +2298,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2351,7 +2412,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/103/259/original/default_image.jpg?1793974215",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Charles Tyrwhitt",
   "missing_scans": 0,
@@ -2385,6 +2446,10 @@
     {
      "at": "2026-12-02T04:34:42+01:00",
      "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
     }
    ],
    "code": "T_GONE_404",
@@ -2414,7 +2479,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/037/771/original/default_image.jpg?1794273425",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -2441,15 +2506,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2765,17 +2830,16 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/079/874/original/default_image.jpg?1795006919",
   "last_changed_at": "2026-11-18T13:14:55+01:00",
-  "last_seen_at": "2026-11-19T03:48:43+01:00",
-  "lifecycle": "REMOVED",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
   "merchant": "New Balance",
-  "missing_scans": 2,
+  "missing_scans": 0,
   "net_savings": null,
   "offer_text": "10 % de réduction pour étudiants",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
-  "removed_at": "2026-11-20T13:10:57+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -2794,15 +2858,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-19T13:09:02+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-19T21:58:30+01:00",
      "http": 404
     },
     {
      "at": "2026-11-20T03:36:18+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2835,7 +2899,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/100/163/original/default_image.jpg?1773707827",
   "last_changed_at": "2026-11-20T13:10:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Shokz",
   "missing_scans": 0,
@@ -2863,15 +2927,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -2906,8 +2970,8 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/148/original/default_image.jpg?1795959072",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
-  "lifecycle": "ACTIVE",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ENDING_SOON",
   "merchant": "Dr. Martens",
   "missing_scans": 0,
   "net_savings": null,
@@ -2940,6 +3004,10 @@
     {
      "at": "2026-12-02T04:34:42+01:00",
      "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
     }
    ],
    "code": "T_GONE_404",
@@ -2969,7 +3037,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/040/198/original/default_image.jpg?1775066305",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Apple Store Online",
   "missing_scans": 0,
@@ -2996,15 +3064,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3037,7 +3105,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/076/362/original/default_image.jpg?1731440586",
   "last_changed_at": "2026-11-16T00:10:30+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Bolt",
   "missing_scans": 0,
@@ -3065,15 +3133,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3317,7 +3385,7 @@
   "last_seen_at": "2026-12-02T04:34:42+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "OPPO",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_text": "Jusqu'à 65 % de réduction sur les produits IoT OPPO",
   "offer_type": "student_discount",
@@ -3341,15 +3409,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3385,7 +3453,7 @@
   "last_seen_at": "2026-12-02T04:34:42+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "On",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_text": "-10 % de réduction sur les baskets pour étudiants",
   "offer_type": "student_discount",
@@ -3410,15 +3478,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3452,7 +3520,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/038/984/original/default_image.jpg?1795455762",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "bulk™",
   "missing_scans": 0,
@@ -3480,15 +3548,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3496,6 +3564,67 @@
    "ok_streak": 0,
    "since": "2026-11-15T17:35:42+01:00",
    "state": "ENDED"
+  }
+ },
+ "studentbeans_fr:475192b3-3277-4844-bba0-d3773ff3dfca": {
+  "access": "MEMBER",
+  "accessibility": 0.9,
+  "accessibility_notes": [
+   "compte requis"
+  ],
+  "best_score": 2.8,
+  "canonical_entity_id": "t:gymshark:gymshark-15-de-reduction-sur-les-vetements-de-sport-pour-hommes",
+  "category": "Mode",
+  "channel": "online",
+  "deal_id": "studentbeans_fr:475192b3-3277-4844-bba0-d3773ff3dfca",
+  "deal_score": 2.8,
+  "delivery_scope": "FR",
+  "discount_percentage": 15.0,
+  "effective_discount": 15.0,
+  "eligibility": "Student Beans : statut étudiant vérifié",
+  "family": "student",
+  "first_seen_at": "2026-12-03T04:08:20+01:00",
+  "geographic_scope": "ONLINE",
+  "geographic_scope_resolved": "ONLINE",
+  "group": "student",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/079/026/original/default_image.jpg?1792693038",
+  "last_changed_at": "2026-12-03T04:08:20+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Gymshark",
+  "missing_scans": 0,
+  "net_savings": null,
+  "offer_text": "15 % de réduction sur les vêtements de sport pour hommes",
+  "offer_type": "student_discount",
+  "personal_relevance": 0.8,
+  "promotion_integrity": "unchecked",
+  "reference_price_type": "stated_percent_only",
+  "requires_account": true,
+  "requires_student": true,
+  "score_components": [
+   [
+    "pourcentage annoncé seul : 15 %",
+    2.75
+   ]
+  ],
+  "score_confidence": 0.55,
+  "source_id": "studentbeans_fr",
+  "source_offer_id": "475192b3-3277-4844-bba0-d3773ff3dfca",
+  "source_type": "aggregator",
+  "source_url": "https://www.studentbeans.com/student-discount/fr/gymshark/0-student-discount-a8a530d0-1c16-4177-b613-c3a8a76f1b69",
+  "tags": [],
+  "title": "Gymshark: 15 % de réduction sur les vêtements de sport pour hommes",
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
+    }
+   ],
+   "code": "T_GONE_404_PENDING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:08:20+01:00",
+   "state": "SUSPECT"
   }
  },
  "studentbeans_fr:476e85ab-2c13-4102-82ba-533dc8e64528": {
@@ -3651,30 +3780,28 @@
    "compte requis"
   ],
   "best_score": 4.4,
-  "canonical_entity_id": "t:gymshark:gymshark-jusqu-a-50-sur-tout-26-de-reduction-pour-les-etudiants",
+  "canonical_entity_id": "t:gymshark:gymshark-15-de-reduction-pour-les-etudiants",
   "category": "Mode",
   "channel": "online",
   "deal_id": "studentbeans_fr:4884ed6f-c56e-4c22-adfd-14400e5e8f6c",
-  "deal_score": 4.4,
+  "deal_score": 2.8,
   "delivery_scope": "FR",
-  "discount_percentage": 26.0,
-  "effective_discount": 26.0,
+  "discount_percentage": 15.0,
+  "effective_discount": 15.0,
   "eligibility": "Student Beans : statut étudiant vérifié",
-  "ends_at": "2026-12-02T23:00:00+01:00",
-  "expiring_soon": true,
   "family": "student",
   "first_seen_at": "2026-11-14T18:26:46+01:00",
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "student",
-  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/058/619/original/default_image.jpg?1795817126",
-  "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
-  "lifecycle": "ENDING_SOON",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/054/885/original/default_image.jpg?1796078610",
+  "last_changed_at": "2026-12-03T04:08:20+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
   "merchant": "Gymshark",
   "missing_scans": 0,
   "net_savings": null,
-  "offer_text": "Jusqu'à -50% sur tout + 26 % De réduction pour les étudiants",
+  "offer_text": "15 % De Réduction pour les étudiants",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
@@ -3683,8 +3810,8 @@
   "requires_student": true,
   "score_components": [
    [
-    "pourcentage annoncé seul : 26 %",
-    4.4
+    "pourcentage annoncé seul : 15 %",
+    2.75
    ]
   ],
   "score_confidence": 0.55,
@@ -3693,19 +3820,19 @@
   "source_type": "aggregator",
   "source_url": "https://www.studentbeans.com/student-discount/fr/gymshark/0-student-discount-e9277019-bcae-4132-93f5-ef6ca689f3bb",
   "tags": [],
-  "title": "Gymshark: Jusqu'à -50% sur tout + 26 % De réduction pour les étudiants",
+  "title": "Gymshark: 15 % De Réduction pour les étudiants",
   "verify": {
    "checks": [
-    {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
     {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3739,7 +3866,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/034/929/original/default_image.jpg?1780329848",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Omio",
   "missing_scans": 0,
@@ -3767,15 +3894,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3808,7 +3935,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/044/993/original/default_image.jpg?1766408733",
   "last_changed_at": "2026-11-17T17:29:00+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Columbia",
   "missing_scans": 0,
@@ -3836,15 +3963,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-19T13:09:02+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -3949,7 +4076,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/106/466/original/default_image.jpg?1776218784",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Westwing",
   "missing_scans": 0,
@@ -3982,6 +4109,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4089,9 +4220,9 @@
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/233/original/default_image.jpg?1796066189",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
   "last_seen_at": "2026-12-02T04:34:42+01:00",
-  "lifecycle": "ENDING_SOON",
+  "lifecycle": "EXPIRED",
   "merchant": "Vans",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_text": "Black Friday: 20 % de réduction supplémentaire",
   "offer_type": "student_discount",
@@ -4223,7 +4354,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/063/702/original/default_image.jpg?1777214141",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Sunglass Hut",
   "missing_scans": 0,
@@ -4251,15 +4382,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-25T20:36:02+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-26T04:46:57+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4291,7 +4422,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/036/089/original/default_image.jpg?1750721376",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Logitech G",
   "missing_scans": 0,
@@ -4318,15 +4449,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4359,7 +4490,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/066/439/original/default_image.jpg?1773434560",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Trainline",
   "missing_scans": 0,
@@ -4387,15 +4518,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4428,7 +4559,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/091/045/original/default_image.jpg?1773842644",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "JD Sports",
   "missing_scans": 0,
@@ -4456,15 +4587,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4709,7 +4840,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/035/477/original/default_image.jpg?1773063009",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Acer",
   "missing_scans": 0,
@@ -4737,15 +4868,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -4780,7 +4911,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/113/399/original/default_image.jpg?1789563239",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Deliveroo",
   "missing_scans": 0,
@@ -4808,15 +4939,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -5278,7 +5409,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/054/022/original/default_image.jpg?1729000607",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Histoire d'Or",
   "missing_scans": 0,
@@ -5306,15 +5437,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -5349,7 +5480,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/189/original/default_image.jpg?1796051479",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "New Balance",
   "missing_scans": 0,
@@ -5382,6 +5513,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -5487,7 +5622,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/059/174/original/default_image.jpg?1665050854",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "CertiDeal",
   "missing_scans": 0,
@@ -5515,15 +5650,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -5698,7 +5833,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/044/662/original/default_image.jpg?1780072309",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "DELSEY",
   "missing_scans": 0,
@@ -5726,15 +5861,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -5910,7 +6045,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/092/378/original/default_image.jpg?1793299954",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "On",
   "missing_scans": 0,
@@ -5943,6 +6078,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -6467,7 +6606,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/067/770/original/default_image.jpg?1686752027",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Sennheiser",
   "missing_scans": 0,
@@ -6494,15 +6633,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -6535,7 +6674,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/039/664/original/default_image.jpg?1705499195",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Razer",
   "missing_scans": 0,
@@ -6563,15 +6702,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -6744,7 +6883,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/042/756/original/default_image.jpg?1789077083",
   "last_changed_at": "2026-11-17T17:29:00+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Levi's",
   "missing_scans": 0,
@@ -6772,15 +6911,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -7147,31 +7286,28 @@
    "compte requis"
   ],
   "best_score": 3.5,
-  "canonical_entity_id": "t:under-armour:under-armour-black-friday-jusqu-a-50-de-reduction-20-de-reduction-supplementaire",
+  "canonical_entity_id": "t:under-armour:under-armour-15-de-reduction-pour-les-etudiants",
   "category": "Mode",
   "channel": "online",
   "deal_id": "studentbeans_fr:93d77307-9f6b-4ecd-bea0-8fac8f73ad4b",
-  "deal_score": 3.5,
+  "deal_score": 2.8,
   "delivery_scope": "FR",
-  "discount_max_percentage": 50.0,
-  "discount_percentage": 20.0,
-  "effective_discount": 20.0,
+  "discount_percentage": 15.0,
+  "effective_discount": 15.0,
   "eligibility": "Student Beans : statut étudiant vérifié",
-  "ends_at": "2026-12-02T00:59:00+01:00",
-  "expiring_soon": true,
   "family": "student",
   "first_seen_at": "2026-11-20T13:10:57+01:00",
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "student",
-  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/118/664/original/default_image.jpg?1795108170",
-  "last_changed_at": "2026-11-20T13:10:57+01:00",
-  "last_seen_at": "2026-12-01T07:07:55+01:00",
-  "lifecycle": "EXPIRED",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/087/958/original/default_image.jpg?1796239500",
+  "last_changed_at": "2026-12-03T04:08:20+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
   "merchant": "Under Armour",
-  "missing_scans": 1,
+  "missing_scans": 0,
   "net_savings": null,
-  "offer_text": "Black Friday : Jusqu'à 50 % de réduction + 20 % de réduction supplémentaire pour les étudiants",
+  "offer_text": "15% de réduction pour les étudiants",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
@@ -7180,8 +7316,8 @@
   "requires_student": true,
   "score_components": [
    [
-    "pourcentage annoncé seul : 20 %",
-    3.5
+    "pourcentage annoncé seul : 15 %",
+    2.75
    ]
   ],
   "score_confidence": 0.55,
@@ -7190,19 +7326,19 @@
   "source_type": "aggregator",
   "source_url": "https://www.studentbeans.com/student-discount/fr/under-armour/0-student-discount-2c7a62d3-a57e-46bc-aa07-5b4755cb3ff2",
   "tags": [],
-  "title": "Under Armour: Black Friday : Jusqu'à 50 % de réduction + 20 % de réduction supplémentaire pour les étudiants",
+  "title": "Under Armour: 15% de réduction pour les étudiants",
   "verify": {
    "checks": [
-    {
-     "at": "2026-11-25T10:09:21+01:00",
-     "http": 404
-    },
     {
      "at": "2026-11-25T20:36:02+01:00",
      "http": 404
     },
     {
      "at": "2026-12-01T07:07:55+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -7235,7 +7371,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/071/304/original/default_image.jpg?1789057261",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Bluebella",
   "missing_scans": 0,
@@ -7268,6 +7404,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -7708,9 +7848,9 @@
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "student",
-  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/053/138/original/default_image.jpg?1786919979",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/053/138/original/default_image.jpg?1796240121",
   "last_changed_at": "2026-11-17T17:29:00+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "adidas",
   "missing_scans": 0,
@@ -7738,15 +7878,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -7779,7 +7919,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/107/387/original/default_image.jpg?1773434562",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Trainline",
   "missing_scans": 0,
@@ -7807,15 +7947,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -7848,7 +7988,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/116/979/original/default_image.jpg?1789137455",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Nike",
   "missing_scans": 0,
@@ -7876,15 +8016,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -8057,9 +8197,9 @@
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "student",
-  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/260/original/default_image.jpg?1796074398",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/260/original/default_image.jpg?1796241348",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "DJI",
   "missing_scans": 0,
@@ -8092,6 +8232,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -8556,7 +8700,7 @@
   "last_seen_at": "2026-12-02T04:34:42+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "FIGS",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_text": "20% de réduction pour étudiants",
   "offer_type": "student_discount",
@@ -8581,15 +8725,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T01:01:58+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-29T08:57:35+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -8761,7 +8905,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/099/934/original/default_image.jpg?1788799895",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Zalando",
   "missing_scans": 0,
@@ -8789,15 +8933,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -8901,15 +9045,16 @@
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/043/254/original/default_image.jpg?1759334069",
   "last_changed_at": "2026-11-16T20:51:49+01:00",
   "last_seen_at": "2026-12-01T07:07:55+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Intimissimi",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_text": "-15% pour les étudiants",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
+  "removed_at": "2026-12-03T04:08:20+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -8971,7 +9116,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/058/094/original/default_image.jpg?1796066532",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Samsung",
   "missing_scans": 0,
@@ -9001,12 +9146,16 @@
     {
      "at": "2026-12-02T04:34:42+01:00",
      "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
     }
    ],
-   "code": "T_GONE_404_PENDING",
+   "code": "T_GONE_404",
    "ok_streak": 0,
-   "since": "2026-12-02T04:34:42+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:08:20+01:00",
+   "state": "ENDED"
   }
  },
  "studentbeans_fr:b89442e0-7b52-4e28-95fb-dfbfbf9ae6da": {
@@ -9173,7 +9322,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/060/172/original/default_image.jpg?1777413964",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Samsung",
   "missing_scans": 0,
@@ -9201,15 +9350,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9242,7 +9391,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/070/968/original/default_image.jpg?1748444027",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Tezenis",
   "missing_scans": 0,
@@ -9270,15 +9419,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9384,7 +9533,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/074/179/original/default_image.jpg?1777213007",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Ray-Ban",
   "missing_scans": 0,
@@ -9412,15 +9561,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-19T21:58:30+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-20T03:36:18+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9454,7 +9603,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/115/149/original/default_image.jpg?1795617888",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Hostelworld",
   "missing_scans": 0,
@@ -9482,15 +9631,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9663,7 +9812,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/035/552/original/default_image.jpg?1748084803",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "FlixBus",
   "missing_scans": 0,
@@ -9691,15 +9840,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9716,13 +9865,12 @@
    "compte requis"
   ],
   "best_score": 2.0,
-  "canonical_entity_id": "t:the-north-face:the-north-face-acces-anticipe-au-black-friday-jusqu-a-40-de-reduction-10-de-redu",
+  "canonical_entity_id": "t:the-north-face:the-north-face-10-de-reduction-pour-etudiants",
   "category": "Mode",
   "channel": "online",
   "deal_id": "studentbeans_fr:c7f9041f-90f3-4cde-a6a4-bf818e022734",
   "deal_score": 2.0,
   "delivery_scope": "FR",
-  "discount_max_percentage": 40.0,
   "discount_percentage": 10.0,
   "effective_discount": 10.0,
   "eligibility": "Student Beans : statut étudiant vérifié",
@@ -9731,19 +9879,18 @@
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "student",
-  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/098/059/original/default_image.jpg?1795344747",
+  "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/098/059/original/default_image.jpg?1796173175",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-11-26T04:46:57+01:00",
-  "lifecycle": "REMOVED",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
   "merchant": "The North Face",
-  "missing_scans": 2,
+  "missing_scans": 0,
   "net_savings": null,
-  "offer_text": "Accès anticipé au Black Friday : jusqu'à 40 % de réduction + 10 % de réduction supplémentaire pour les étudiants",
+  "offer_text": "10% de réduction pour étudiants",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
-  "removed_at": "2026-11-27T14:07:20+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -9758,19 +9905,19 @@
   "source_type": "aggregator",
   "source_url": "https://www.studentbeans.com/student-discount/fr/the-north-face/0-student-discount-b299a9e8-c736-4fa6-8281-06646a280cc9",
   "tags": [],
-  "title": "The North Face: Accès anticipé au Black Friday : jusqu'à 40 % de réduction + 10 % de réduction supplémentaire pour les étudiants",
+  "title": "The North Face: 10% de réduction pour étudiants",
   "verify": {
    "checks": [
-    {
-     "at": "2026-11-26T04:46:57+01:00",
-     "http": 404
-    },
     {
      "at": "2026-11-26T18:19:19+01:00",
      "http": 404
     },
     {
      "at": "2026-11-27T02:55:58+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -9805,8 +9952,8 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/121/212/original/default_image.jpg?1796052750",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
-  "lifecycle": "ENDING_SOON",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "EXPIRED",
   "merchant": "Casetify",
   "missing_scans": 0,
   "net_savings": null,
@@ -9842,7 +9989,7 @@
     }
    ],
    "code": "T_GONE_404",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-02T04:34:42+01:00",
    "state": "ENDED"
   }
@@ -10224,7 +10371,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/040/907/original/default_image.jpg?1791201738",
   "last_changed_at": "2026-11-25T10:09:21+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "ASOS",
   "missing_scans": 0,
@@ -10252,15 +10399,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10295,14 +10442,15 @@
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/108/516/original/default_image.jpg?1795885368",
   "last_changed_at": "2026-11-29T01:01:58+01:00",
   "last_seen_at": "2026-12-01T07:07:55+01:00",
-  "lifecycle": "ENDING_SOON",
+  "lifecycle": "REMOVED",
   "merchant": "Qatar Airways",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_text": "Réservez ta prochaine aventure et économisez jusqu'à 20 % ce Black Friday",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-03T04:08:20+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -10360,7 +10508,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/105/961/original/default_image.jpg?1789424242",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Apple Store Online",
   "missing_scans": 0,
@@ -10387,15 +10535,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10499,7 +10647,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/062/045/original/default_image.jpg?1788798969",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Dr. Martens",
   "missing_scans": 0,
@@ -10527,15 +10675,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10639,17 +10787,16 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/064/920/original/default_image.jpg?1681762520",
   "last_changed_at": "2026-11-19T21:58:30+01:00",
-  "last_seen_at": "2026-11-19T21:58:30+01:00",
-  "lifecycle": "REMOVED",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
+  "lifecycle": "ACTIVE",
   "merchant": "Histoire d'Or",
-  "missing_scans": 2,
+  "missing_scans": 0,
   "net_savings": null,
   "offer_text": "-10% de remise étudiante sur les montres",
   "offer_type": "student_discount",
   "personal_relevance": 0.8,
   "promotion_integrity": "unchecked",
   "reference_price_type": "stated_percent_only",
-  "removed_at": "2026-11-21T03:50:21+01:00",
   "requires_account": true,
   "requires_student": true,
   "score_components": [
@@ -10668,15 +10815,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-20T03:36:18+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-11-20T13:10:57+01:00",
      "http": 404
     },
     {
      "at": "2026-11-20T21:43:32+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10780,7 +10927,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/103/710/original/default_image.jpg?1793918433",
   "last_changed_at": "2026-11-24T15:16:49+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "UGG",
   "missing_scans": 0,
@@ -10808,15 +10955,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10850,7 +10997,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/044/220/original/default_image.jpg?1783985669",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Expedia",
   "missing_scans": 0,
@@ -10878,15 +11025,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -10989,7 +11136,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/107/074/original/default_image.jpg?1776110034",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Astrid & Miyu",
   "missing_scans": 0,
@@ -11019,12 +11166,16 @@
     {
      "at": "2026-12-02T04:34:42+01:00",
      "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
+     "http": 404
     }
    ],
-   "code": "T_GONE_404_PENDING",
+   "code": "T_GONE_404",
    "ok_streak": 0,
-   "since": "2026-12-02T04:34:42+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:08:20+01:00",
+   "state": "ENDED"
   }
  },
  "studentbeans_fr:dd78cadf-5ee7-47fa-816d-a1b48232f243": {
@@ -11120,7 +11271,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/071/317/original/default_image.jpg?1693860243",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Eurowings",
   "missing_scans": 0,
@@ -11148,15 +11299,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -11717,7 +11868,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/037/941/original/default_image.jpg?1724205825",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Marshall",
   "missing_scans": 0,
@@ -11745,15 +11896,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -11786,7 +11937,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/044/632/original/default_image.jpg?1744824754",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Logitech",
   "missing_scans": 0,
@@ -11814,15 +11965,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T15:27:52+01:00",
-     "http": 404
-    },
-    {
      "at": "2026-12-01T07:07:55+01:00",
      "http": 404
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
@@ -11999,7 +12150,7 @@
   "group": "student",
   "image_url": "https://cdn.studentbeans.com/offers/redemption_types/default_images/000/085/905/original/default_image.jpg?1793757525",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-02T04:34:42+01:00",
+  "last_seen_at": "2026-12-03T04:08:20+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "COS",
   "missing_scans": 0,
@@ -12032,6 +12183,10 @@
     },
     {
      "at": "2026-12-02T04:34:42+01:00",
+     "http": 404
+    },
+    {
+     "at": "2026-12-03T04:08:20+01:00",
      "http": 404
     }
    ],
