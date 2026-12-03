@@ -19,7 +19,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2021/08/Preipirat-265x250-dt-300x283.jpg",
   "last_changed_at": "2026-10-14T03:07:57+02:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Zak",
   "missing_scans": 0,
@@ -45,11 +45,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-01T07:11:17+01:00",
-     "ends": "2026-12-31T07:11:17+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
      "http": 200
@@ -57,6 +52,11 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2026-12-31T19:15:55+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -105,11 +105,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-01T07:11:17+01:00",
-     "ends": "2050-12-31T07:11:17+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2050-12-31T03:37:29+01:00",
      "http": 200
@@ -117,6 +112,11 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2050-12-31T19:15:55+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2050-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -180,7 +180,11 @@
      "ends": "2030-12-31T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:530457": {
@@ -275,11 +279,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-01T07:11:17+01:00",
-     "ends": "2030-12-31T07:11:17+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2030-12-31T03:37:29+01:00",
      "http": 200
@@ -287,6 +286,11 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2030-12-31T19:15:55+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2030-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -396,11 +400,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-01T07:11:17+01:00",
-     "ends": "2030-12-31T07:11:17+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2030-12-31T03:37:29+01:00",
      "http": 200
@@ -408,6 +407,11 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2030-12-31T19:15:55+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2030-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -433,7 +437,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2025/09/c06f93d1-95a8-473f-a906-aa54f986758c-e1791814925689-256x300.png",
   "last_changed_at": "2026-10-14T03:07:57+02:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "IKEA",
   "missing_scans": 0,
@@ -459,11 +463,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-01T07:11:17+01:00",
-     "ends": "2030-12-31T07:11:17+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2030-12-31T03:37:29+01:00",
      "http": 200
@@ -471,6 +470,11 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2030-12-31T19:15:55+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2030-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -1972,10 +1976,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T19:15:55+01:00",
-   "state": "HIDDEN"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:743673": {
@@ -4308,7 +4312,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/10/6-kostenlose-Strategie-Games-300x225.png",
   "last_changed_at": "2026-10-14T03:07:57+02:00",
-  "last_seen_at": "2026-12-02T03:37:29+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -12872,11 +12876,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-20T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-20T12:54:15+01:00",
      "http": 200
@@ -12884,6 +12883,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-20T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-20T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -20038,7 +20042,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/10/8a123a056672e427f38a3d4a5d9779fb_image_picker_AF0AA73B-80CE-45BC-9BBA-096D6497EB25-26617-000002A1D0A20FF1-1-300x244.jpg",
   "last_changed_at": "2026-10-26T17:48:20+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -20063,11 +20067,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-03T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-03T07:11:17+01:00",
      "http": 200
@@ -20075,6 +20074,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-03T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-03T23:59:59+01:00",
      "http": 200
     }
    ]
@@ -23969,7 +23973,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/10/Unbenannt-2-300x170.jpg",
   "last_changed_at": "2026-10-28T22:39:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -23994,11 +23998,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-31T07:11:17+01:00",
      "http": 200
@@ -24006,6 +24005,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -27172,7 +27176,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/10/cb8970340aca1d677bdc90fe5b19e471_1000043043-1-300x200.png",
   "last_changed_at": "2026-10-30T22:31:19+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -27197,11 +27201,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2027-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2027-12-31T07:11:17+01:00",
      "http": 200
@@ -27209,6 +27208,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -30304,7 +30308,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/IMG_0358-300x120.jpeg",
   "last_changed_at": "2026-11-01T18:10:47+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -30329,11 +30333,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-31T07:11:17+01:00",
      "http": 200
@@ -30341,6 +30340,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -32087,7 +32091,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/IMG_2315-227x300.jpeg",
   "last_changed_at": "2026-11-02T13:28:05+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Sunrise",
   "missing_scans": 0,
@@ -32112,11 +32116,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-11-30T23:59:59+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-19T07:11:17+01:00",
      "http": 200
@@ -32124,6 +32123,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-19T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-19T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -33939,11 +33943,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -33951,6 +33950,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -36640,11 +36644,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -36653,8 +36652,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:773254": {
@@ -39002,7 +39010,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/69f6db4752065c11b6f131cdd6dca8a2_1000045620-1-214x300.jpg",
   "last_changed_at": "2026-11-05T21:17:54+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -39027,11 +39035,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2027-01-01T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2027-01-01T07:11:17+01:00",
      "http": 200
@@ -39039,6 +39042,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-01-01T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-01-01T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -45025,7 +45033,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/Screenshot-2026-11-07-at-13.15.58-300x250.png",
   "last_changed_at": "2026-11-07T17:50:41+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -45050,11 +45058,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2027-02-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2027-02-07T07:11:17+01:00",
      "http": 200
@@ -45062,6 +45065,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-02-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-02-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -45089,7 +45097,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/06/Gemini_Generated_Image_sq5n1vsq5n1vsq5n-299x300.png",
   "last_changed_at": "2026-11-07T21:54:14+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -45114,11 +45122,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2027-01-03T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2027-01-03T07:11:17+01:00",
      "http": 200
@@ -45126,6 +45129,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-01-03T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-01-03T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -47940,11 +47948,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -47952,6 +47955,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -50839,6 +50847,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -54311,10 +54324,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-11-23T15:42:22+01:00",
-   "state": "HIDDEN"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:776904": {
@@ -54844,7 +54857,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/Screenshot-2026-11-12-125712-300x212.png",
   "last_changed_at": "2026-11-12T13:44:49+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -54869,11 +54882,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2028-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2028-12-31T07:11:17+01:00",
      "http": 200
@@ -54881,6 +54889,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2028-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2028-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -55120,7 +55133,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_SjkYHUBzSU-273x300.png",
   "last_changed_at": "2026-11-12T21:29:32+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -55145,11 +55158,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2027-02-02T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2027-02-02T07:11:17+01:00",
      "http": 200
@@ -55157,6 +55165,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-02-02T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-02-02T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -60781,7 +60794,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/image-300x78.png",
   "last_changed_at": "2026-11-14T12:30:00+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "IKEA",
   "missing_scans": 0,
@@ -60807,11 +60820,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2027-01-03T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2027-01-03T12:54:15+01:00",
      "http": 200
@@ -60819,6 +60827,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-01-03T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-01-03T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -62764,7 +62777,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_ZvALKfb95y-300x117.png",
   "last_changed_at": "2026-11-15T12:01:23+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "NASA",
   "missing_scans": 0,
@@ -62790,11 +62803,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2027-01-15T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2027-01-15T12:54:15+01:00",
      "http": 200
@@ -62802,6 +62810,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2027-01-15T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2027-01-15T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -65047,11 +65060,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-26T14:55:30+01:00",
-     "ends": "2026-12-06T14:55:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -65059,6 +65067,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -66727,6 +66740,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -66778,11 +66796,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-06T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -66790,6 +66803,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -67409,6 +67427,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -67623,7 +67646,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/525b42ad-74a2-4b3f-b081-143a73ca3217__Fust_Logo_BlackWeek_600x300_Black-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Fust",
   "missing_scans": 0,
   "net_savings": null,
@@ -67631,6 +67654,8 @@
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -68534,7 +68559,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/7b563dd5bb5407ed3c52426248a74087_55065-1-274x300.png",
   "last_changed_at": "2026-11-16T23:54:09+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -68559,11 +68584,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-20T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-20T12:54:15+01:00",
      "http": 200
@@ -68571,6 +68591,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-20T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-20T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -70973,7 +70998,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/2f55c0c5-10e8-4884-a046-2cacd8c2b493__MM-Logo-rot-600x300-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "MediaMarkt",
   "missing_scans": 0,
   "net_savings": null,
@@ -70981,6 +71006,8 @@
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -71781,7 +71808,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/2a860d33-d253-416d-b6bc-6a55bcaa4727__patoc_conrad-logo_600x300-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Conrad",
   "missing_scans": 0,
   "net_savings": null,
@@ -71789,6 +71816,8 @@
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -72260,13 +72289,15 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/28880ab7-dcb8-4887-9fff-78e060d05d79__600x300_JCH_blackfridaych-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": null,
   "offer_type": "community_deal",
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -73068,13 +73099,15 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/3b5041a6-3194-4aba-bbab-90b000a1b781__LidlLogo-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": null,
   "offer_type": "community_deal",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -74942,13 +74975,15 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/868dc4d2-2c09-407b-a9a3-9a8a79617406__heimbot_logo_BF-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": null,
   "offer_type": "community_deal",
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -75319,13 +75354,15 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/a7f126e2-78f9-4d0c-904e-03f0d7e168d6__logo_wog_600x300-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": null,
   "offer_type": "community_deal",
   "personal_relevance": 0.65,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -76374,7 +76411,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_spgHN2AAl0-300x196.png",
   "last_changed_at": "2026-11-19T03:51:56+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Spotify",
   "missing_scans": 0,
@@ -76400,11 +76437,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-31T07:11:17+01:00",
      "http": 200
@@ -76412,6 +76444,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -76468,6 +76505,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -76521,6 +76563,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -76908,6 +76955,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -76931,7 +76983,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/c879bf94-cfef-42c1-b72f-f30531dd6525__600x300_ACH_blackfridaych-300x150.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Ackermann",
   "missing_scans": 0,
   "net_savings": null,
@@ -76939,6 +76991,8 @@
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:45:00+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -77073,7 +77127,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/sddefault-300x170.jpg",
   "last_changed_at": "2026-11-18T22:27:09+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -77098,11 +77152,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-14T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-14T07:11:17+01:00",
      "http": 200
@@ -77110,6 +77159,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-14T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-14T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -78085,11 +78139,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-02T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-02T12:54:15+01:00",
      "http": 200
@@ -78098,8 +78147,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:781236": {
@@ -82779,7 +82837,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_xTT8G2yi6k-300x159.png",
   "last_changed_at": "2026-11-20T22:07:36+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -82804,11 +82862,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-31T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-31T12:54:15+01:00",
      "http": 200
@@ -82816,6 +82869,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -83217,7 +83275,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/45d53c3523495dc7c656041d72156c9d_image_picker_5B2E6A37-F1A4-4F9C-A1DD-B66E70C406C1-3398-000000B57A9BAFDA-1-300x300.png",
   "last_changed_at": "2026-11-20T13:55:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Coop",
   "missing_scans": 0,
@@ -83250,11 +83308,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-02T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-02T12:54:15+01:00",
      "http": 200
@@ -83263,8 +83316,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:782320": {
@@ -83679,11 +83741,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-06T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -83691,6 +83748,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -84971,7 +85033,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/image-3-300x240.png",
   "last_changed_at": "2026-11-21T13:41:09+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": 9.9,
@@ -85003,11 +85065,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-06T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -85015,6 +85072,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -85075,11 +85137,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-06T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -85087,6 +85144,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -85458,8 +85520,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-01T12:54:15+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "HIDDEN"
   }
  },
  "preispirat:783057": {
@@ -85762,8 +85824,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-01T12:54:15+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "HIDDEN"
   }
  },
  "preispirat:783165": {
@@ -85893,11 +85955,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-02T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-02T12:54:15+01:00",
      "http": 200
@@ -85906,8 +85963,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:783196": {
@@ -86639,8 +86705,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-01T12:54:15+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "HIDDEN"
   }
  },
  "preispirat:783530": {
@@ -86780,8 +86846,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-01T12:54:15+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "HIDDEN"
   }
  },
  "preispirat:783567": {
@@ -87201,11 +87267,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T05:16:57+01:00",
-     "ends": "2026-12-02T05:16:57+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-02T12:54:15+01:00",
      "http": 200
@@ -87214,8 +87275,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:783663": {
@@ -87999,11 +88069,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -88011,6 +88076,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -88175,7 +88245,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/OUTDOORCHEF-Davos-570-G-30mbar-300x277.jpg",
   "last_changed_at": "2026-11-23T01:55:17+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Fust",
   "missing_scans": 0,
   "net_savings": 197.17,
@@ -88186,6 +88256,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 571.4,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 43 %",
@@ -88406,7 +88478,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/Samsung-QE77S90FAEXZU-300x300.jpg",
   "last_changed_at": "2026-11-23T04:44:42+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Fust",
   "missing_scans": 0,
   "net_savings": -90.7,
@@ -88417,6 +88489,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 1749.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -90310,7 +90384,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/5662689-001-300x200.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Jumbo",
   "missing_scans": 0,
   "net_savings": null,
@@ -90318,6 +90392,8 @@
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T23:00:40+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -90348,7 +90424,11 @@
      "ends": "2026-12-03T03:37:29+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:784571": {
@@ -90728,10 +90808,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T03:37:29+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:784697": {
@@ -91028,10 +91108,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T03:37:29+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:784728": {
@@ -91103,10 +91183,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T03:37:29+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:784768": {
@@ -91243,7 +91323,11 @@
      "ends": "2026-12-03T03:37:29+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:784830": {
@@ -91649,7 +91733,11 @@
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:785192": {
@@ -91704,11 +91792,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-03T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-03T07:11:17+01:00",
      "http": 200
@@ -91716,6 +91799,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-03T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-03T23:59:59+01:00",
      "http": 200
     }
    ]
@@ -91856,9 +91944,9 @@
      "http": 200
     }
    ],
-   "code": "T_SRC_EXPIRED_FLAG",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-11-26T00:21:10+01:00",
+   "since": "2026-12-03T04:51:38+01:00",
    "state": "ENDED"
   }
  },
@@ -91931,10 +92019,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T03:37:29+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:785423": {
@@ -92006,10 +92094,10 @@
      "http": 200
     }
    ],
-   "code": "SCORE",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-12-02T03:37:29+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:785425": {
@@ -92134,11 +92222,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -92146,6 +92229,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -92215,9 +92303,9 @@
      "http": 200
     }
    ],
-   "code": "T_SRC_EXPIRED_FLAG",
+   "code": "T_PP_REMAINING",
    "ok_streak": 0,
-   "since": "2026-11-25T00:54:48+01:00",
+   "since": "2026-12-03T04:51:38+01:00",
    "state": "ENDED"
   }
  },
@@ -92478,6 +92566,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -92884,11 +92977,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-04T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-04T12:54:15+01:00",
      "http": 200
@@ -92896,6 +92984,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-04T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-04T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -93960,7 +94053,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/das-eine-million-dollar-date-ein-neuer-versuch-fr-ein-date-1-1795510794-200x300.jpeg",
   "last_changed_at": "2026-11-25T00:54:48+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Orell Füssli",
   "missing_scans": 0,
@@ -93986,11 +94079,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-31T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-31T07:11:17+01:00",
      "http": 200
@@ -93998,6 +94086,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -94023,7 +94116,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_1Qu0KAAA6o-300x125.png",
   "last_changed_at": "2026-11-25T00:54:48+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "missing_scans": 0,
   "net_savings": null,
@@ -94031,6 +94124,8 @@
   "personal_relevance": 0.5,
   "promotion_integrity": null,
   "published_at": "2026-11-25T21:00:27+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "requires_coupon": true,
   "score_components": [
    [
@@ -94202,7 +94297,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:785902": {
@@ -94348,7 +94447,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:785931": {
@@ -94419,7 +94522,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:785936": {
@@ -94834,7 +94941,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786032": {
@@ -94904,7 +95015,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786056": {
@@ -95050,7 +95165,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786090": {
@@ -95121,7 +95240,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786117": {
@@ -95196,7 +95319,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:786213": {
@@ -95223,7 +95350,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/jacket-200x300.jpg",
   "last_changed_at": "2026-11-25T00:54:48+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Ochsner Sport",
   "missing_scans": 0,
   "net_savings": 15.01,
@@ -95234,6 +95361,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 118.95,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 16 %",
@@ -95311,11 +95440,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-04T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
@@ -95323,6 +95447,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-04T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-04T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -95387,7 +95516,11 @@
      "ends": "2026-12-24T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786264": {
@@ -95458,7 +95591,11 @@
      "ends": "2026-12-04T07:11:17+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "SUSPECT"
   }
  },
  "preispirat:786304": {
@@ -96831,7 +96968,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:786631": {
@@ -97052,7 +97193,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:786701": {
@@ -97106,11 +97251,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-05T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-05T12:54:15+01:00",
      "http": 200
@@ -97118,6 +97258,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-05T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-05T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -97291,7 +97436,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/6910536-001-300x200.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Jumbo",
   "missing_scans": 0,
   "net_savings": -1.06,
@@ -97302,6 +97447,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 10.05,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -97380,11 +97527,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-05T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-05T12:54:15+01:00",
      "http": 200
@@ -97392,6 +97534,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-05T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-05T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -97491,7 +97638,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/chrome_Flelxbl8JQ-297x300.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Conforama",
   "missing_scans": 0,
   "net_savings": null,
@@ -97499,6 +97646,8 @@
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T18:00:10+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -97588,11 +97737,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-05T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-05T12:54:15+01:00",
      "http": 200
@@ -97600,6 +97744,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-05T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-05T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -97647,11 +97796,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -97659,6 +97803,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -97688,7 +97837,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/G_618864_C-300x225.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Conforama",
   "missing_scans": 0,
   "net_savings": 1.25,
@@ -97699,6 +97848,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 189.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 1 %",
@@ -97819,7 +97970,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/10835689-1-300x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Nettoshop",
   "missing_scans": 0,
   "net_savings": null,
@@ -97827,6 +97978,8 @@
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
   "published_at": "2026-11-25T22:30:45+01:00",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -97884,7 +98037,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/wanbo-x5-pro-led-full-hd-1100-lm-1795609500-300x169.jpeg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Interdiscount",
   "missing_scans": 0,
   "net_savings": -7.95,
@@ -97895,6 +98048,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 240.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -98012,7 +98167,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/10841854-1-229x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Fust",
   "missing_scans": 0,
   "net_savings": 164.81,
@@ -98023,6 +98178,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 380.95,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 54 %",
@@ -98093,7 +98250,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/caran-dache-farbstifte-pablo-120-stueck-in-holzkoffer-assortiert-7610186099205_01_owiba-298x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": -12.0,
   "offer_type": "community_deal",
@@ -98103,6 +98260,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 260.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -98313,7 +98472,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/call-of-duty-modern-warfare-4-fr-ps5-1795616809-300x300.jpeg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": 3.97,
   "offer_type": "community_deal",
@@ -98323,6 +98482,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 54.9,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 9 %",
@@ -98385,7 +98546,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/oneisall-5l-futterautomat-fr-katzen-und-hunde-mit-2-edelstahlnpfen-1795618153-300x286.jpeg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": 4.37,
@@ -98396,6 +98557,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 59.9,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 9 %",
@@ -98458,7 +98621,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/daf846604be6250049b282b05cdbc53e87f9-300x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Interdiscount",
   "missing_scans": 0,
   "net_savings": 16.05,
@@ -98469,6 +98632,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 1270.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 2 %",
@@ -98531,7 +98696,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/printer-300x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Interdiscount",
   "missing_scans": 0,
   "net_savings": -39.95,
@@ -98542,6 +98707,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 275.0,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -98604,7 +98771,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/X9-Pro-240x300.png",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": -175.97,
   "offer_type": "community_deal",
@@ -98614,6 +98781,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 948.6,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 0 %",
@@ -98671,7 +98840,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/720-4207ef-300x300.jpg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "missing_scans": 0,
   "net_savings": 18.38,
   "offer_type": "community_deal",
@@ -98681,6 +98850,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 445.1,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 5 %",
@@ -98743,7 +98914,7 @@
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/google-smartwatch-pixel-watch-3-1795633694-300x157.jpeg",
   "last_changed_at": "2026-11-26T00:21:10+01:00",
   "last_seen_at": "2026-11-26T00:21:10+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Qoqa",
   "missing_scans": 0,
   "net_savings": 60.96,
@@ -98754,6 +98925,8 @@
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
   "reference_price": 199.95,
   "reference_price_type": "competitor",
+  "removed_at": "2026-12-03T04:51:38+01:00",
+  "removed_reason": "non revue depuis 168 h (flux à fenêtre)",
   "score_components": [
    [
     "réduction vs prix concurrent (−20 %) : 38 %",
@@ -98903,11 +99076,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-06T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -98915,6 +99083,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -98972,11 +99145,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-06T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -98984,6 +99152,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -99041,11 +99214,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T16:30:01+01:00",
-     "ends": "2026-12-06T16:30:01+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T12:54:15+01:00",
      "ends": "2026-12-06T12:54:15+01:00",
      "http": 200
@@ -99053,6 +99221,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -99892,7 +100065,7 @@
   "accessibility_notes": [],
   "best_score": 7.5,
   "canonical_entity_id": "t:amazon:exklusiv-kostenloses-revolut-konto-mit-40-franken-bonus-ideal-fur-ferien-und-onl",
-  "category": "Abonnemente & Karten, redaktion",
+  "category": "Abonnemente & Karten",
   "cost_assumptions": [],
   "deal_id": "preispirat:787523",
   "deal_score": null,
@@ -99906,7 +100079,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/revolut-visual-300x169.png",
   "last_changed_at": "2026-11-29T22:28:12+01:00",
-  "last_seen_at": "2026-11-29T22:28:12+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -99914,7 +100087,7 @@
   "offer_type": "community_deal",
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
-  "published_at": "2026-11-29T20:00:05+01:00",
+  "published_at": "2026-12-02T20:00:05+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -100280,11 +100453,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -100292,6 +100460,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -100319,7 +100492,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/bread-fred-1795695126-300x169.jpeg",
   "last_changed_at": "2026-11-26T23:59:57+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Epic Games",
   "missing_scans": 0,
@@ -100542,11 +100715,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-05T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-05T07:11:17+01:00",
      "http": 200
@@ -100554,6 +100722,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-05T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-05T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -100831,7 +101004,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:788043": {
@@ -101179,17 +101356,17 @@
   "access": "PUBLIC",
   "accessibility": 1.0,
   "accessibility_notes": [],
-  "best_score": 0.5,
+  "best_score": 4.9,
   "canonical_entity_id": "t:nettoshop:billerbeck-bamboo-uno-duvet-mit-bambusfaser-160-x-210-cm-zum-neuen-bestpreis-bei",
-  "category": "Wohnen & Haushalt, redaktion",
+  "category": "Wohnen & Haushalt",
   "cost_assumptions": [],
   "current_price": 84.0,
   "deal_id": "preispirat:788244",
-  "deal_score": 0.5,
+  "deal_score": 4.9,
   "description": "Bei Nettoshop findet ihr aktuell die Billerbeck Bamboo Uno 160×210 Duvet mit Bambusfaser für 84.- CHF zum neuen Bestpreis. Bis wann der Deal noch gilt, ist unklar, besser nicht zu lange zögern. Der Bestpreis lag zuvor noch bei 107.80 CHF Die Billerbeck Bamboo Uno sorgt mit ihrer Bambusfaser für ein ",
-  "discount_absolute": 23.8,
-  "discount_percentage": 22.1,
-  "effective_discount": 2.6,
+  "discount_absolute": 65.0,
+  "discount_percentage": 43.6,
+  "effective_discount": 29.5,
   "family": "retail",
   "feed": "https://www.preispirat.ch/feed/",
   "first_seen_at": "2026-11-28T21:56:26+01:00",
@@ -101197,23 +101374,23 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/IP346381-300x189.jpg",
-  "last_changed_at": "2026-11-28T21:56:26+01:00",
-  "last_seen_at": "2026-11-29T04:46:31+01:00",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Nettoshop",
   "missing_scans": 0,
-  "net_savings": 2.24,
+  "net_savings": 35.2,
   "offer_type": "community_deal",
   "personal_relevance": 0.55,
   "promotion_integrity": "unchecked",
-  "published_at": "2026-11-28T21:00:35+01:00",
+  "published_at": "2026-12-02T23:00:35+01:00",
   "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
-  "reference_price": 107.8,
+  "reference_price": 149.0,
   "reference_price_type": "competitor",
   "score_components": [
    [
-    "réduction vs prix concurrent (−20 %) : 3 %",
-    0.52
+    "réduction vs prix concurrent (−20 %) : 30 %",
+    4.93
    ]
   ],
   "score_confidence": 0.5,
@@ -101337,7 +101514,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/sky-300x234.jpg",
   "last_changed_at": "2026-11-26T23:59:57+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Sky",
   "missing_scans": 0,
@@ -101736,7 +101913,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:788411": {
@@ -102204,11 +102385,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -102216,6 +102392,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -102469,11 +102650,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -102481,6 +102657,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -103231,11 +103412,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -103243,6 +103419,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -103290,11 +103471,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-03T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-03T07:11:17+01:00",
      "http": 200
@@ -103302,6 +103478,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-03T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-03T23:59:59+01:00",
      "http": 200
     }
    ]
@@ -103429,11 +103610,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -103441,6 +103617,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -103649,7 +103830,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:788877": {
@@ -103773,11 +103958,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -103785,6 +103965,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -103842,11 +104027,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -103854,6 +104034,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -104275,7 +104460,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:789102": {
@@ -105648,7 +105837,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:789406": {
@@ -105741,7 +105934,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/a-tiny-sticker-tale-1795782921-300x169.png",
   "last_changed_at": "2026-11-27T23:43:50+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -106655,11 +106848,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-06T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -106667,6 +106855,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -106717,11 +106910,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-16T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-16T07:11:17+01:00",
      "http": 200
@@ -106729,6 +106917,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-16T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-16T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -106850,11 +107043,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -106862,6 +107050,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -106916,6 +107109,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -107389,11 +107587,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-30T03:58:08+01:00",
-     "ends": "2026-12-07T03:58:08+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-07T07:11:17+01:00",
      "http": 200
@@ -107401,6 +107594,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-07T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-07T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -108074,7 +108272,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:790063": {
@@ -108099,7 +108301,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/die-hochzeitsbrosche-die-hochzeitsflsterin-1-1795850220-200x300.jpeg",
   "last_changed_at": "2026-11-29T14:26:15+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -110233,7 +110435,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:790360": {
@@ -110450,7 +110656,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:790381": {
@@ -110761,11 +110971,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-19T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-11-30T16:30:01+01:00",
      "ends": "2026-12-19T16:30:01+01:00",
      "http": 200
@@ -110773,6 +110978,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-19T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-19T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -111690,11 +111900,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -111702,6 +111907,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -112111,7 +112321,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:790818": {
@@ -112229,11 +112443,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -112241,6 +112450,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -112365,11 +112579,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -112377,6 +112586,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -112502,11 +112716,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -112514,6 +112723,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -112571,11 +112785,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -112583,6 +112792,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -112793,7 +113007,7 @@
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/11/KW48_100_Gratis_Games-300x300.png",
   "last_changed_at": "2026-11-29T22:28:12+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -112818,11 +113032,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-06T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-06T07:11:17+01:00",
      "http": 200
@@ -112830,6 +113039,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -113240,11 +113454,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-31T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-31T07:11:17+01:00",
      "http": 200
@@ -113252,6 +113461,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -113300,11 +113514,6 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-11-29T22:28:12+01:00",
-     "ends": "2026-12-09T22:28:12+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-01T07:11:17+01:00",
      "ends": "2026-12-09T07:11:17+01:00",
      "http": 200
@@ -113312,6 +113521,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-09T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-09T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -113718,6 +113932,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-31T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-31T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -113907,6 +114126,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -113961,6 +114185,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -114187,6 +114416,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -114494,8 +114728,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:791550": {
@@ -114688,6 +114931,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -114751,6 +114999,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-04T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-04T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -114878,6 +115131,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -114931,6 +115189,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -115120,6 +115383,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-10T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-10T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -115174,6 +115442,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -115232,6 +115505,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -115286,6 +115564,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -115339,6 +115622,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -115402,6 +115690,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-05T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-05T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -115559,7 +115852,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/4ba96f418085876bc2fc4bb087f1a98a_image_picker_489BE0F0-B142-4BD8-BC37-BF51FF8C8D02-47172-00000E30099B9617-1-300x193.jpg",
   "last_changed_at": "2026-12-01T12:54:15+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -115965,6 +116258,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116024,8 +116322,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:792234": {
@@ -116082,6 +116389,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116142,6 +116454,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116200,6 +116517,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116328,6 +116650,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-27T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-27T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116387,6 +116714,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-08T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-08T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116445,6 +116777,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116509,6 +116846,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116567,6 +116909,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116627,6 +116974,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116686,6 +117038,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116710,7 +117067,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/headerImage_xs.headerimagexs.480x200-300x125.jpg",
   "last_changed_at": "2026-12-02T03:37:29+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -116737,6 +117094,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-24T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-24T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116787,6 +117149,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -116847,6 +117214,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116906,6 +117278,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -116963,6 +117340,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -117023,6 +117405,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -117042,14 +117429,14 @@
   "description": "Im Google Play Store gibt es momentan die App Word Tower – Premium Puzzle gratis statt für CHF 2.60. Das Wortspiel bietet über 1000 Levels und hat eine Bewertung von 4.1 von 5 Sternen. Das Angebot gilt bis zum 15.12.2026 um 00:59 Uhr. Word Tower - Premium Puzzle verbindet klassische Wortsuche mit ab",
   "effective_discount": null,
   "family": "digital_free",
-  "feed": "https://www.preispirat.ch/feed/",
+  "feed": "https://www.preispirat.ch/cat/freebies/feed/",
   "first_seen_at": "2026-12-02T03:37:29+01:00",
   "geographic_scope": "ONLINE",
   "geographic_scope_resolved": "ONLINE",
   "group": "digital_free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/word-tower-premium-puzzle-1796126559-300x300.png",
   "last_changed_at": "2026-12-02T03:37:29+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Google Play",
   "missing_scans": 0,
@@ -117078,6 +117465,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-15T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-15T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -117105,7 +117497,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/10840488-1-234x300.jpg",
   "last_changed_at": "2026-12-02T03:37:29+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Nettoshop",
   "missing_scans": 0,
@@ -117136,6 +117528,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -117185,6 +117582,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -117245,8 +117647,17 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "flag": "expired",
+     "http": 200
     }
-   ]
+   ],
+   "code": "T_SRC_EXPIRED_FLAG",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:792440": {
@@ -117294,6 +117705,11 @@
     {
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-11T03:37:29+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-11T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -117346,6 +117762,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-28T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-28T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -117368,7 +117789,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/1ee45942-c552-4abf-9e6a-bbcc63401986__d17f17ba-0e8e-462f-8bee-7feb017af6b2__9b3fd6da-1d64-4f7b-9fd0-0f3fc413ae4a__bb6ba52b-9542-4d34-9928-b1623e723c82__6c87ef8f-f4ca-4fdd-868b-92c12e38bd3a__hplogo-300x150.png",
   "last_changed_at": "2026-12-02T03:37:29+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "HP",
   "missing_scans": 0,
@@ -117396,6 +117817,11 @@
      "at": "2026-12-02T03:37:29+01:00",
      "ends": "2026-12-06T03:37:29+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
     }
    ]
   }
@@ -117419,7 +117845,7 @@
   "group": "coupon",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_wUlEyCv5ZI-300x117.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Orell Füssli",
   "missing_scans": 0,
@@ -117470,7 +117896,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/tmp-300x164.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "VCS",
   "missing_scans": 0,
@@ -117525,7 +117951,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_XbmkDZN1Yz-300x234.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Jumbo",
   "missing_scans": 0,
@@ -117584,7 +118010,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_f3LdggiaXI-300x187.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": 36.0,
@@ -117679,7 +118105,11 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
   }
  },
  "preispirat:792596": {
@@ -117705,7 +118135,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_eEzoegB9fR-240x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -117764,7 +118194,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_cinSXsXew3-300x247.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": -11.55,
@@ -117822,7 +118252,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_TetTdA3MWq-300x236.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "MediaMarkt",
   "missing_scans": 0,
@@ -117876,7 +118306,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/zvv_mehrfahrtenkarte_21by9-300x129.jpg",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": null,
@@ -117930,7 +118360,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_uxJlSWGvMy-239x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Fust",
   "missing_scans": 0,
@@ -117989,7 +118419,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_hqYrmuzBiH-242x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -118048,7 +118478,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_IuWVQrQ3Dr-169x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "CHRIST",
   "missing_scans": 0,
@@ -118088,6 +118518,65 @@
    ]
   }
  },
+ "preispirat:792633": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "best_score": 6.3,
+  "canonical_entity_id": "t:lounge:nike-sb-alleyoop-sneaker-weiss-gr-42-47-5-bei-lounge-by-zalando",
+  "category": "Fashion & Schmuck",
+  "cost_assumptions": [],
+  "current_price": 30.9,
+  "deal_id": "preispirat:792633",
+  "deal_score": 6.3,
+  "description": "Bei Lounge by Zalando gibt es aktuell die Nike SB Alleyoop Sneaker (Weiss, Gr. 42–47.5) zum Preis von 25.- Franken. Inklusive Versand bezahlt ihr insgesamt 30.90 Franken. Der aktuelle Vergleichspreis liegt bei 65.- Franken. Das Angebot gilt, solange der Vorrat reicht. Die Nike SB Alleyoop Sneaker ko",
+  "discount_absolute": 34.1,
+  "discount_percentage": 52.5,
+  "effective_discount": 40.6,
+  "family": "retail",
+  "feed": "https://www.preispirat.ch/feed/",
+  "first_seen_at": "2026-12-03T04:51:38+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_bhERxBfdD7-223x300.png",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Lounge",
+  "missing_scans": 0,
+  "net_savings": 21.1,
+  "offer_type": "community_deal",
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unchecked",
+  "published_at": "2026-12-02T21:00:16+01:00",
+  "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
+  "reference_price": 65.0,
+  "reference_price_type": "competitor",
+  "score_components": [
+   [
+    "réduction vs prix concurrent (−20 %) : 41 %",
+    6.26
+   ]
+  ],
+  "score_confidence": 0.5,
+  "source_id": "preispirat",
+  "source_offer_id": "792633",
+  "source_type": "community",
+  "source_url": "https://www.preispirat.ch/nike-sb-alleyoop-sneaker-weiss-gr-42-47-5-bei-lounge-by-zalando/",
+  "tags": [],
+  "title": "Nike SB Alleyoop Sneaker (Weiss, Gr. 42–47.5) bei Lounge by Zalando",
+  "total_acquisition_cost": 30.9,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-03T23:59:59+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
  "preispirat:792647": {
   "access": "PUBLIC",
   "accessibility": 1.0,
@@ -118111,7 +118600,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_eHiIKVQqwI-300x283.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lenovo",
   "missing_scans": 0,
@@ -118146,6 +118635,65 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2026-12-12T19:15:55+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "preispirat:792665": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "best_score": 0.2,
+  "canonical_entity_id": "t:flaconi:emporio-armani-stronger-with-you-intensely-eau-de-parfum-150-ml-bei-flaconi",
+  "category": "Beauty & Gesundheit",
+  "cost_assumptions": [],
+  "current_price": 62.35,
+  "deal_id": "preispirat:792665",
+  "deal_score": 0.2,
+  "description": "Bei Flaconi findet ihr aktuell das Emporio Armani Stronger With You Intensely Eau de Parfum (150 ml) zum Aktionspreis von 62.35 Franken. Auf diesen Preis kommt ihr, wenn ihr den Rabattcode an der Kasse eingebt. Der aktuelle Vergleichspreis liegt bei 78.90 Franken. Das Angebot gilt, solange der Vorra",
+  "discount_absolute": 16.55,
+  "discount_percentage": 21.0,
+  "effective_discount": 1.2,
+  "family": "retail",
+  "feed": "https://www.preispirat.ch/feed/",
+  "first_seen_at": "2026-12-03T04:51:38+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_IikODgsiQN-234x300.png",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Flaconi",
+  "missing_scans": 0,
+  "net_savings": 0.77,
+  "offer_type": "community_deal",
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unchecked",
+  "published_at": "2026-12-02T22:00:06+01:00",
+  "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
+  "reference_price": 78.9,
+  "reference_price_type": "competitor",
+  "score_components": [
+   [
+    "réduction vs prix concurrent (−20 %) : 1 %",
+    0.24
+   ]
+  ],
+  "score_confidence": 0.5,
+  "source_id": "preispirat",
+  "source_offer_id": "792665",
+  "source_type": "community",
+  "source_url": "https://www.preispirat.ch/emporio-armani-stronger-with-you-intensely-eau-de-parfum-150-ml-bei-flaconi/",
+  "tags": [],
+  "title": "Emporio Armani Stronger With You Intensely Eau de Parfum (150 ml) bei Flaconi",
+  "total_acquisition_cost": 62.35,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-12T04:51:38+01:00",
      "http": 200
     }
    ]
@@ -118207,6 +118755,118 @@
      "ends": "2026-12-02T23:59:59+01:00",
      "http": 200
     }
+   ],
+   "code": "T_PP_REMAINING",
+   "ok_streak": 0,
+   "since": "2026-12-03T04:51:38+01:00",
+   "state": "ENDED"
+  }
+ },
+ "preispirat:792679": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "best_score": 4.8,
+  "canonical_entity_id": "t:jumbo:hamax-sno-police-bob-fur-2-personen-mit-lenkrad-bremse-bei-jumbo",
+  "category": "Sport & Outdoor",
+  "cost_assumptions": [],
+  "current_price": 69.5,
+  "deal_id": "preispirat:792679",
+  "deal_score": 4.8,
+  "description": "Derzeit gibt es den Hamax Sno Police Bob für 2 Personen (mit Lenkrad & Bremse) bei Jumbo zum Preis von 69.50 Franken. Auf diesen Preis kommt ihr, wenn ihr den Rabattcode an der Kasse eingebt. Der aktuelle Vergleichspreis liegt bei 122.15 Franken. Das Angebot gilt, solange der Vorrat reicht. Passt pe",
+  "discount_absolute": 52.65,
+  "discount_percentage": 43.1,
+  "effective_discount": 28.9,
+  "family": "retail",
+  "feed": "https://www.preispirat.ch/feed/",
+  "first_seen_at": "2026-12-03T04:51:38+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_M8sUbHJFEs-300x173.png",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Jumbo",
+  "missing_scans": 0,
+  "net_savings": 28.22,
+  "offer_type": "community_deal",
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unchecked",
+  "published_at": "2026-12-02T23:30:47+01:00",
+  "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
+  "reference_price": 122.15,
+  "reference_price_type": "competitor",
+  "score_components": [
+   [
+    "réduction vs prix concurrent (−20 %) : 29 %",
+    4.83
+   ]
+  ],
+  "score_confidence": 0.5,
+  "source_id": "preispirat",
+  "source_offer_id": "792679",
+  "source_type": "community",
+  "source_url": "https://www.preispirat.ch/hamax-sno-police-bob-fuer-2-personen-mit-lenkrad-bremse-bei-jumbo/",
+  "tags": [],
+  "title": "Hamax Sno Police Bob für 2 Personen (mit Lenkrad & Bremse) bei Jumbo",
+  "total_acquisition_cost": 69.5,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-12T04:51:38+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "preispirat:792681": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:preispirat:hp-sale-spare-bis-zu-50",
+  "category": "Computer & Büro",
+  "deal_id": "preispirat:792681",
+  "deal_score": null,
+  "description": "Entdecke die aktuellen Angebote bei HP und spare bis zu 50% auf eine grosse Auswahl an Technik. Egal ob fürs Studium, Homeoffice, Gaming, kreative Projekte oder dein persönliches Setup-Upgrade – hier findest du leistungsstarke Geräte und passendes Zubehör zu attraktiven Preisen. Entdecke die aktuell",
+  "effective_discount": null,
+  "family": "tech",
+  "feed": "https://www.preispirat.ch/feed/",
+  "first_seen_at": "2026-12-03T04:51:38+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/da058fb5-5b7d-4e78-963c-a8fb59b3efd3__HPDeals50600x600-300x300.png",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
+  "lifecycle": "ACTIVE",
+  "missing_scans": 0,
+  "net_savings": null,
+  "offer_type": "community_deal",
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "published_at": "2026-12-03T00:00:00+01:00",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "preispirat",
+  "source_offer_id": "792681",
+  "source_type": "community",
+  "source_url": "https://www.preispirat.ch/hp-herbst-sale-spare-bis-zu-50/",
+  "tags": [],
+  "title": "HP Sale - Spare bis zu 50%",
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-06T04:51:38+01:00",
+     "http": 200
+    }
    ]
   }
  },
@@ -118233,7 +118893,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/1-b-180-180-300x300.jpg",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": 6.01,
@@ -118287,7 +118947,7 @@
   "group": "coupon",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_VQHn1AZv4J-295x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Coop",
   "missing_scans": 0,
@@ -118343,7 +119003,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_b9KVPa0qN7-300x163.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Fust",
   "missing_scans": 0,
@@ -118402,7 +119062,7 @@
   "group": "retail",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/chrome_ZwIqCucr0b-156x300.png",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Interdiscount",
   "missing_scans": 0,
@@ -118461,7 +119121,7 @@
   "group": "free",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/718d04fb6fbe54132074da30a0370a21_image_picker_4058BA20-E712-4EFE-A090-32E7349076E9-62676-00000DB01280F9D9-1-300x300.jpg",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "missing_scans": 0,
   "net_savings": 9.98,
@@ -118523,7 +119183,7 @@
   "group": "tech",
   "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/nvidia-shield-tv-pro-16-gb-android-11-1796230841-300x183.jpeg",
   "last_changed_at": "2026-12-02T19:15:55+01:00",
-  "last_seen_at": "2026-12-02T19:15:55+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Galaxus",
   "missing_scans": 0,
@@ -118554,6 +119214,65 @@
     {
      "at": "2026-12-02T19:15:55+01:00",
      "ends": "2026-12-12T19:15:55+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "preispirat:792819": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "best_score": 5.7,
+  "canonical_entity_id": "t:amazon:doppelpack-iniu-magsafe-qi2-2-powerbank-10000-mah-25-w-kabelloses-laden-und-45-w",
+  "category": "Smartphones, Wearables & Kopfhörer",
+  "cost_assumptions": [],
+  "current_price": 38.29,
+  "deal_id": "preispirat:792819",
+  "deal_score": 5.7,
+  "description": "Bei Amazon findet ihr derzeit die INIU MagSafe Qi2 Powerbank für 37.54 CHF plus 6.42 CHF Versand. Aktiviert man das 49%-Kästchen und legt zwei Akkus in den Warenkorb, bekommt man alles für 38.29 CHF. Die kompakte Powerbank versorgt kompatible iPhones unterwegs zuverlässig mit zusätzlicher Energie un",
+  "discount_absolute": 36.78,
+  "discount_percentage": 49.0,
+  "effective_discount": 36.2,
+  "family": "retail",
+  "feed": "https://www.preispirat.ch/feed/",
+  "first_seen_at": "2026-12-03T04:51:38+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "image_url": "https://www.preispirat.ch/wp-content/uploads/2026/12/iniu-magsafe-qi22-powerbank-10000-mah-25-w-kabelloses-laden-und-45-w-usb-c-schnellladen-1796236194-250x300.jpeg",
+  "last_changed_at": "2026-12-03T04:51:38+01:00",
+  "last_seen_at": "2026-12-03T04:51:38+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": 21.77,
+  "offer_type": "community_deal",
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unchecked",
+  "published_at": "2026-12-02T20:48:50+01:00",
+  "reference_note": "deuxième meilleur prix du marché (comparateur Preispirat)",
+  "reference_price": 75.07,
+  "reference_price_type": "competitor",
+  "score_components": [
+   [
+    "réduction vs prix concurrent (−20 %) : 36 %",
+    5.75
+   ]
+  ],
+  "score_confidence": 0.5,
+  "source_id": "preispirat",
+  "source_offer_id": "792819",
+  "source_type": "community",
+  "source_url": "https://www.preispirat.ch/doppelpack-iniu-magsafe-qi2-2-powerbank-10000-mah-25-w-kabelloses-laden-und-45-w-usb-c-schnellladen/",
+  "tags": [],
+  "title": "Doppelpack INIU MagSafe Qi2.2 Powerbank, 10000 mAh, 25 W kabelloses Laden und 45 W USB-C-Schnellladen",
+  "total_acquisition_cost": 38.29,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-03T04:51:38+01:00",
+     "ends": "2026-12-12T04:51:38+01:00",
      "http": 200
     }
    ]
