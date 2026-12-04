@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-03T08:15:11+01:00",
+ "generated_at": "2026-12-04T15:49:00+01:00",
  "day": {
   "sampled": 100,
   "verifiable": 100,
   "unverifiable": 0,
   "skipped": 0,
   "M1": {
-   "x": 0,
+   "x": 1,
    "n": 100,
-   "rate": 0.0,
+   "rate": 0.01,
    "wilson95": [
-    0.0,
-    0.037
+    0.0018,
+    0.0545
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0466
   },
   "M2": {
-   "x": 0,
-   "n": 100,
-   "rate": 0.0,
+   "x": 1,
+   "n": 88,
+   "rate": 0.0114,
    "wilson95": [
-    0.0,
-    0.037
+    0.002,
+    0.0616
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0528
   },
   "M_soft": {
    "x": 0,
@@ -37,60 +37,62 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 48,
-    "H": 0,
+    "n": 50,
+    "H": 1,
     "S": 0,
-    "OK": 48,
+    "OK": 49,
     "U": 0,
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 7,
+    "n": 9,
     "H": 0,
     "S": 0,
-    "OK": 7,
+    "OK": 9,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 45,
+    "n": 41,
     "H": 0,
     "S": 0,
-    "OK": 45,
+    "OK": 41,
     "U": 0,
     "SKIP": 0
    }
   },
-  "causes": {}
+  "causes": {
+   "exists": 1
+  }
  },
  "rolling_7d": {
   "sampled": 600,
-  "verifiable": 594,
-  "unverifiable": 6,
+  "verifiable": 596,
+  "unverifiable": 4,
   "skipped": 0,
   "M1": {
-   "x": 7,
-   "n": 594,
-   "rate": 0.0118,
+   "x": 6,
+   "n": 596,
+   "rate": 0.0101,
    "wilson95": [
-    0.0057,
-    0.0241
+    0.0046,
+    0.0218
    ],
-   "cp_upper95": 0.022
+   "cp_upper95": 0.0198
   },
   "M2": {
-   "x": 7,
-   "n": 594,
-   "rate": 0.0118,
+   "x": 6,
+   "n": 584,
+   "rate": 0.0103,
    "wilson95": [
-    0.0057,
-    0.0241
+    0.0047,
+    0.0222
    ],
-   "cp_upper95": 0.022
+   "cp_upper95": 0.0202
   },
   "M_soft": {
    "x": 0,
-   "n": 594,
+   "n": 596,
    "rate": 0.0,
    "wilson95": [
     0.0,
@@ -100,40 +102,40 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 338,
-    "H": 7,
+    "n": 320,
+    "H": 6,
     "S": 0,
-    "OK": 331,
+    "OK": 314,
     "U": 0,
     "SKIP": 0
    },
    "epic_free_fr": {
-    "n": 6,
+    "n": 4,
     "H": 0,
     "S": 0,
     "OK": 0,
-    "U": 6,
+    "U": 4,
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 33,
+    "n": 37,
     "H": 0,
     "S": 0,
-    "OK": 33,
+    "OK": 37,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 223,
+    "n": 239,
     "H": 0,
     "S": 0,
-    "OK": 223,
+    "OK": 239,
     "U": 0,
     "SKIP": 0
    }
   },
   "causes": {
-   "exists": 7
+   "exists": 6
   }
  },
  "slo": {
