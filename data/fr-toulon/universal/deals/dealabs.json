@@ -94580,12 +94580,14 @@
   "group": "autres",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Aldi",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -96503,20 +96505,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -96564,20 +96566,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -96627,20 +96629,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -98855,20 +98857,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -98916,20 +98918,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -99182,8 +99184,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3477706": {
@@ -99229,15 +99231,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -99302,8 +99304,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3477834": {
@@ -99349,15 +99351,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -99406,15 +99408,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -99479,8 +99481,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3477967": {
@@ -99542,8 +99544,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478012": {
@@ -99605,8 +99607,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478033": {
@@ -99668,8 +99670,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478038": {
@@ -99731,8 +99733,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478048": {
@@ -99794,8 +99796,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478054": {
@@ -99857,8 +99859,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478111": {
@@ -101290,15 +101292,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -101678,8 +101680,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478219": {
@@ -101891,12 +101893,14 @@
   "group": "free",
   "last_changed_at": "2026-12-04T16:21:51+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Google Play",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.6,
   "promotion_integrity": null,
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "valeur inconnue : gratuit non évalué",
@@ -101928,8 +101932,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478277": {
@@ -101977,15 +101981,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -102011,12 +102015,14 @@
   "group": "free",
   "last_changed_at": "2026-12-04T16:21:51+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Supercell",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.6,
   "promotion_integrity": null,
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "valeur inconnue : gratuit non évalué",
@@ -102048,8 +102054,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478351": {
@@ -102095,20 +102101,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -102156,20 +102162,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -102595,20 +102601,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T09:26:45+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -103349,20 +103355,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T09:26:45+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -104028,20 +104034,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -104105,8 +104111,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478729": {
@@ -104152,20 +104158,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -104229,8 +104235,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478751": {
@@ -104292,8 +104298,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478754": {
@@ -104355,8 +104361,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478766": {
@@ -104418,8 +104424,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478770": {
@@ -104481,8 +104487,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478792": {
@@ -104544,8 +104550,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478793": {
@@ -104607,8 +104613,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478795": {
@@ -104670,8 +104676,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478796": {
@@ -104733,8 +104739,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478797": {
@@ -104796,8 +104802,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478800": {
@@ -104859,8 +104865,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478801": {
@@ -104922,8 +104928,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478802": {
@@ -104985,8 +104991,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478803": {
@@ -105048,8 +105054,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478806": {
@@ -105111,8 +105117,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478808": {
@@ -105174,8 +105180,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478809": {
@@ -105237,8 +105243,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478810": {
@@ -105300,8 +105306,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478812": {
@@ -105363,8 +105369,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478814": {
@@ -105426,8 +105432,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478818": {
@@ -105546,8 +105552,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478826": {
@@ -105609,8 +105615,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478832": {
@@ -105672,8 +105678,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478836": {
@@ -105735,8 +105741,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478843": {
@@ -105798,8 +105804,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478846": {
@@ -105861,8 +105867,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478852": {
@@ -105924,8 +105930,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3478853": {
@@ -106502,20 +106508,20 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T09:26:45+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -107101,15 +107107,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -107158,15 +107164,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -107416,8 +107422,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479094": {
@@ -107475,8 +107481,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479097": {
@@ -107533,7 +107539,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479100": {
@@ -107705,8 +107715,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479111": {
@@ -107764,8 +107774,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479116": {
@@ -107823,8 +107833,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479121": {
@@ -107882,8 +107892,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479131": {
@@ -107940,7 +107950,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479133": {
@@ -107998,8 +108012,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479144": {
@@ -108057,8 +108071,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479178": {
@@ -108116,8 +108130,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479179": {
@@ -108175,8 +108189,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479181": {
@@ -108234,8 +108248,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479185": {
@@ -108293,8 +108307,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479187": {
@@ -108352,8 +108366,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479188": {
@@ -108411,8 +108425,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479191": {
@@ -108471,7 +108485,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479192": {
@@ -108529,8 +108547,8 @@
    ],
    "code": "SCORE",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "HIDDEN"
   }
  },
  "dealabs:3479196": {
@@ -108589,7 +108607,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479201": {
@@ -108707,7 +108729,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479207": {
@@ -108766,7 +108792,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479209": {
@@ -108825,7 +108855,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479211": {
@@ -108884,7 +108918,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479212": {
@@ -108943,7 +108981,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479219": {
@@ -109002,7 +109044,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479224": {
@@ -109061,7 +109107,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479237": {
@@ -109120,7 +109170,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479255": {
@@ -110350,6 +110404,10 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ]
   }
@@ -110403,6 +110461,10 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ]
   }
@@ -110455,6 +110517,10 @@
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -110655,12 +110721,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110685,7 +110753,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479573": {
@@ -110708,12 +110780,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110738,7 +110812,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479580": {
@@ -110814,12 +110892,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "JoyBuy",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110844,7 +110924,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479593": {
@@ -110867,12 +110951,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "JoyBuy",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110897,7 +110983,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479595": {
@@ -110920,12 +111010,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110950,7 +111042,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479602": {
@@ -111025,7 +111121,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -111079,12 +111175,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "JoyBuy",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111109,7 +111207,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479637": {
@@ -111132,12 +111234,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111162,7 +111266,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479639": {
@@ -111185,12 +111293,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "JoyBuy",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111215,7 +111325,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479643": {
@@ -111238,12 +111352,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Cdiscount",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111268,7 +111384,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479655": {
@@ -111291,12 +111411,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Boulanger",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111321,7 +111443,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479660": {
@@ -111344,12 +111470,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon.it",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111374,7 +111502,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479664": {
@@ -111397,12 +111529,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Norauto",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111427,7 +111561,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479669": {
@@ -111450,12 +111588,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "E.Leclerc",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111480,7 +111620,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479671": {
@@ -111503,12 +111647,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Icoza",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111533,7 +111679,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479672": {
@@ -111556,12 +111706,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111586,7 +111738,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479675": {
@@ -111609,12 +111765,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111639,7 +111797,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479688": {
@@ -111662,12 +111824,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "LG",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111692,7 +111856,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479694": {
@@ -111714,7 +111882,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "App Store",
   "missing_scans": 0,
@@ -111768,12 +111936,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon.com.be",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111798,7 +111968,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479700": {
@@ -111821,12 +111995,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Carrefour",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111851,7 +112027,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479710": {
@@ -111874,12 +112054,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon.de",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111904,7 +112086,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479711": {
@@ -111927,12 +112113,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -111957,7 +112145,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479717": {
@@ -111980,12 +112172,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Amazon",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -112010,7 +112204,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479719": {
@@ -112033,12 +112231,14 @@
   "group": "tech",
   "last_changed_at": "2026-12-06T19:15:11+01:00",
   "last_seen_at": "2026-12-06T19:15:11+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Boulanger",
   "missing_scans": 0,
   "net_savings": null,
   "personal_relevance": 0.5,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-09T00:47:08+01:00",
+  "removed_reason": "non revue depuis 48 h (flux à fenêtre)",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -112063,7 +112263,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479723": {
@@ -112116,7 +112320,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479725": {
@@ -112169,7 +112377,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479728": {
@@ -112222,7 +112434,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479730": {
@@ -112275,7 +112491,11 @@
      "at": "2026-12-08T00:17:50+01:00",
      "http": 200
     }
-   ]
+   ],
+   "code": "SCORE",
+   "ok_streak": 0,
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "SUSPECT"
   }
  },
  "dealabs:3479760": {
@@ -112328,12 +112548,17 @@
      "at": "2026-12-08T12:17:28+01:00",
      "http": 404,
      "redirect": "https://www.dealabs.com/bons-plans/chaussures-crocs-pikachu-gratuites-pour-avatar-pokemon-go-3457926"
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 404,
+     "redirect": "https://www.dealabs.com/bons-plans/chaussures-crocs-pikachu-gratuites-pour-avatar-pokemon-go-3457926"
     }
    ],
-   "code": "T_GONE_404_PENDING",
+   "code": "T_GONE_404",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-09T00:47:08+01:00",
+   "state": "ENDED"
   }
  },
  "dealabs:3479763": {
@@ -113524,7 +113749,7 @@
   "historical_median": 69.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -113683,7 +113908,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Leclerc Drive",
   "missing_scans": 0,
@@ -113709,6 +113934,10 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ]
   }
@@ -113717,27 +113946,27 @@
   "access": "PUBLIC",
   "accessibility": 1.0,
   "accessibility_notes": [],
-  "canonical_entity_id": "t:picard:5-de-reduction-livraison-offerte-des-70-d-achats",
-  "category": "Services",
+  "canonical_entity_id": "t:picard:8-de-reduction-livraison-offerte-des-70-d-achats",
+  "category": "Épicerie & Courses",
   "cost_assumptions": [],
   "currency": "EUR",
-  "current_price": 5.0,
+  "current_price": 8.0,
   "deal_id": "dealabs:3479938",
   "deal_score": null,
   "delivery_scope": "FR",
   "effective_discount": null,
-  "family": "retail",
+  "family": "grocery",
   "first_seen_at": "2026-12-07T09:59:41+01:00",
   "geographic_scope": "NATIONAL",
   "geographic_scope_resolved": "NATIONAL",
-  "group": "retail",
-  "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "group": "autres",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Picard",
   "missing_scans": 0,
   "net_savings": null,
-  "personal_relevance": 0.4,
+  "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "score_components": [
    [
@@ -113751,12 +113980,16 @@
   "source_type": "aggregator",
   "source_url": "https://www.dealabs.com/codes-promo/5eur-de-reduction-livraison-offerte-des-70eur-dachats-3479938",
   "tags": [],
-  "title": "5€ de réduction + livraison offerte dès 70€ d'achats",
-  "total_acquisition_cost": 5.0,
+  "title": "8€ de réduction + livraison offerte dès 70€ d'achats",
+  "total_acquisition_cost": 8.0,
   "verify": {
    "checks": [
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
@@ -113807,10 +114040,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -113860,10 +114097,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -113913,10 +114154,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -113966,10 +114211,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114019,10 +114268,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114072,10 +114325,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114125,10 +114382,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114178,10 +114439,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114231,10 +114496,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114284,10 +114553,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114337,10 +114610,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114390,10 +114667,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114443,10 +114724,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114496,10 +114781,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114549,10 +114838,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114602,10 +114895,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114655,10 +114952,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114711,10 +115012,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114764,10 +115069,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114817,10 +115126,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114870,10 +115183,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114923,10 +115240,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -114976,10 +115297,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115029,10 +115354,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115082,10 +115411,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115135,10 +115468,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115188,10 +115525,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115241,11 +115582,15 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 410
     }
    ],
-   "code": "SCORE",
+   "code": "T_GONE_404_PENDING",
    "ok_streak": 0,
-   "since": "2026-12-08T12:17:28+01:00",
+   "since": "2026-12-09T00:47:08+01:00",
    "state": "SUSPECT"
   }
  },
@@ -115294,10 +115639,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115347,10 +115696,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115400,10 +115753,14 @@
     {
      "at": "2026-12-07T09:59:41+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
     }
    ],
    "code": "SCORE",
-   "ok_streak": 0,
+   "ok_streak": 1,
    "since": "2026-12-08T12:17:28+01:00",
    "state": "SUSPECT"
   }
@@ -115427,7 +115784,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Supercell",
   "missing_scans": 0,
@@ -115476,7 +115833,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "App Store",
   "missing_scans": 0,
@@ -115525,7 +115882,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Steam",
   "missing_scans": 0,
@@ -115574,7 +115931,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Epic Games Store",
   "missing_scans": 0,
@@ -115623,7 +115980,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Epic Games Store",
   "missing_scans": 0,
@@ -115672,7 +116029,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "EA",
   "missing_scans": 0,
@@ -115819,7 +116176,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Carrefour",
   "missing_scans": 0,
@@ -116459,7 +116816,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T00:17:50+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -117249,7 +117606,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Google Play",
   "missing_scans": 0,
@@ -117298,7 +117655,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "free",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "itch.io",
   "missing_scans": 0,
@@ -117347,7 +117704,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Intermarché",
   "missing_scans": 0,
@@ -117445,7 +117802,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Intermarché",
   "missing_scans": 0,
@@ -117494,7 +117851,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Intermarché",
   "missing_scans": 0,
@@ -117690,7 +118047,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -118477,7 +118834,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "autres",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -118869,7 +119226,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-08T12:17:28+01:00",
-  "last_seen_at": "2026-12-08T12:17:28+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Amazon",
   "missing_scans": 0,
@@ -119044,6 +119401,2216 @@
    "checks": [
     {
      "at": "2026-12-08T12:17:28+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481070": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:lot-de-30-sachets-de-bonbons-haribo-super-mini-frites-pik-40g",
+  "category": "Épicerie & Courses",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 9.39,
+  "deal_id": "dealabs:3481070",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "grocery",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "autres",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.8,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481070",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/lot-de-30-sachets-de-bonbons-haribo-super-mini-frites-pik-40g-3481070",
+  "tags": [],
+  "title": "Lot de 30 Sachets de Bonbons Haribo Super Mini Frites Pik 40g",
+  "total_acquisition_cost": 9.39,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481080": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:steam:arkheron-gratuit-sur-pc-dematerialise",
+  "category": "Consoles & Jeux vidéo",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481080",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Steam",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481080",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/arkheron-gratuit-sur-pc-3481080",
+  "tags": [],
+  "title": "Arkheron gratuit sur PC (dématérialisé)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481168": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:steam:escape-initiative-gratuit-sur-pc-dematerialise-steam",
+  "category": "Consoles & Jeux vidéo",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481168",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Steam",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481168",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/escape-initiative-gratuit-sur-pc-dematerialise-steam-3481168",
+  "tags": [],
+  "title": "Escape Initiative Gratuit sur PC (Dématérialisé - Steam)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481205": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:base-de-recharge-kiwi-pour-meta-quest-3-vendeur-tiers",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 41.99,
+  "deal_id": "dealabs:3481205",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481205",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/base-de-recharge-meta-quest-3-3481205",
+  "tags": [],
+  "title": "Base de recharge Kiwi pour Meta Quest 3 (Vendeur Tiers)",
+  "total_acquisition_cost": 41.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481215": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:aliexpress:four-a-pizza-yashe-rouge-1200w",
+  "category": "Maison & Habitat",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 41.14,
+  "deal_id": "dealabs:3481215",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "retail",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "AliExpress",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481215",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/four-a-pizza-yashe-rouge-1200w-3481215",
+  "tags": [],
+  "title": "Four à pizza Yashe - Rouge, 1200W",
+  "total_acquisition_cost": 41.14,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481220": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:kiwi-com:vente-flash-sur-kiwi-plein-de-vols-en-europe-a-partir-de-19",
+  "category": "Voyages",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 19.0,
+  "deal_id": "dealabs:3481220",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "retail",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Kiwi.com",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481220",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/vente-flash-sur-kiwi-plein-de-vols-en-europe-a-partir-de-18eur-3481220",
+  "tags": [],
+  "title": "Vente Flash sur Kiwi plein de vols en Europe à partir de 19€",
+  "total_acquisition_cost": 19.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481231": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:steam:10-jeux-gratuits-a-recuperer-avant-leur-passage-payant-ex-animal-adventure-rumbl",
+  "category": "Consoles & Jeux vidéo",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481231",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Steam",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481231",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/10-jeux-gratuits-a-recuperer-avant-leur-passage-payant-ex-animal-adventure-rumble-dematerialise-steam-3481231",
+  "tags": [],
+  "title": "10 jeux gratuits à récupérer avant leur passage payant - Ex : Animal Adventure: Rumble sur PC (Dématérialisé - Steam)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481269": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:lego:mini-jouet-lego-ferrari-f80-a-construire-gratuitement-dans-les-legostores",
+  "category": "Famille & Enfants",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481269",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Lego",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481269",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/mini-ferrari-f80-lego-offert-dans-les-legostores-3481269",
+  "tags": [],
+  "title": "Mini Jouet Lego Ferrari F80 à construire gratuitement dans les Legostores",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481300": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:apple-music:nouveaux-clients-3-mois-d-abonnement-individuel-ou-familial-apple-music-gratuits",
+  "category": "Services",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481300",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Apple Music",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481300",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300",
+  "tags": [],
+  "title": "[Nouveaux clients] 3 mois d'abonnement Individuel ou Familial Apple Music gratuits (via iOS / MacOS, Dématérialisé)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481348": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:jeu-de-construction-lego-star-wars-40806-at-at-walker-facon-pain-d-epices",
+  "category": "Famille & Enfants",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 41.99,
+  "deal_id": "dealabs:3481348",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "retail",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481348",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/lego-star-wars-40806-at-at-walker-facon-pain-depices-3481348",
+  "tags": [],
+  "title": "Jeu de construction Lego Star Wars 40806 AT-AT Walker façon pain d’épices",
+  "total_acquisition_cost": 41.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481352": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:lego-icons-10352-the-simpsons-krusty-burger",
+  "category": "Famille & Enfants",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 139.99,
+  "deal_id": "dealabs:3481352",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "retail",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "retail",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.4,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481352",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/lego-icons-10352-the-simpsons-krusty-burger-3481352",
+  "tags": [],
+  "title": "LEGO Icons 10352 - The Simpsons : Krusty Burger",
+  "total_acquisition_cost": 139.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481358": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:netto:patates-douces-a-chair-orange-categorie-1-origine-egypte-le-kg",
+  "category": "Épicerie & Courses",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.85,
+  "deal_id": "dealabs:3481358",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "grocery",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "fruits_legumes",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Netto",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.85,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481358",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/patates-douces-a-chair-orange-categorie-1-origine-egypte-le-kg-3481358",
+  "tags": [
+   "nourriture"
+  ],
+  "title": "Patates douces à chair orange, catégorie 1, Origine Egypte - le Kg.",
+  "total_acquisition_cost": 0.85,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481375": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:orange:selection-de-reduction-supplementaire-a-l-achat-d-un-smartphone-et-la-prise-d-un",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481375",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Orange",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481375",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/50e-de-remise-supplementaire-sur-le-motorola-signature-27-3481375",
+  "tags": [],
+  "title": "Sélection de réduction supplémentaire à l'achat d'un Smartphone et la prise d'un forfait mobile",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481430": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:supercell:3-coffres-magique-mystere-et-une-emote-offerts-sur-clash-royale-dematerialise",
+  "category": "Consoles & Jeux vidéo",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481430",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Supercell",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481430",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/3-coffres-magique-mystere-et-une-emote-offerts-sur-clash-royale-dematerialise-3481430",
+  "tags": [],
+  "title": "3 Coffres magique mystère et une Emote offerts sur Clash Royale (Dématérialisé)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481452": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:darty:platine-vinyle-avec-enceintes-externes-victrola-stranger-things-vts-11st-bluetoo",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 89.0,
+  "deal_id": "dealabs:3481452",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Darty",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481452",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/platine-vinyle-avec-enceintes-externes-victrola-stranger-things-vts-11st-bluetooth-50-edition-limitee-3481452",
+  "tags": [],
+  "title": "Platine vinyle avec enceintes externes Victrola Stranger Things VTS-11ST - Bluetooth 5.0, édition limitée",
+  "total_acquisition_cost": 89.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481456": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:carrefour:50-offert-en-bons-d-achat-des-15-d-achat-sur-les-chocolats-de-noel-max-15-ex-cof",
+  "category": "Épicerie & Courses",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 11.24,
+  "deal_id": "dealabs:3481456",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "grocery",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "autres",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Carrefour",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.8,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481456",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/50-rembourse-en-bons-dachat-des-15eur-dachat-max15eur-sur-les-chocolats-de-noel-ex-lindt-cornet-lindor-337-g-2-3481456",
+  "tags": [],
+  "title": "50% offert en bons d’achat dès 15€ d’achat sur les chocolats de Noël (max:15€) - Ex : Coffret Lindt Connaisseurs Pralinés 409 g ×2",
+  "total_acquisition_cost": 11.24,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481459": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:ssd-interne-2-5-pny-cs900-500-go",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 59.99,
+  "deal_id": "dealabs:3481459",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481459",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
+  "tags": [],
+  "title": "SSD interne 2.5\" PNY CS900 - 500 Go",
+  "total_acquisition_cost": 59.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481462": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:pc-portable-15-6-samsung-galaxy-book4-edge-se-snapdragon-x-8-go-ram-256-go-ssd-w",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 599.99,
+  "deal_id": "dealabs:3481462",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481462",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/pc-portable-samsung-galaxy-book4-edge-se-156-full-hd-snapdragon-x-8-go-ram-256-go-ssd-wi-fi-7-3481462",
+  "tags": [],
+  "title": "PC Portable 15.6\" Samsung Galaxy Book4 Edge SE - Snapdragon X, 8 Go RAM, 256 Go SSD, Wi-Fi 7",
+  "total_acquisition_cost": 599.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481464": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:imprimante-multifonction-hp-officejet-pro-8134e-6-mois-d-abonnement-hp-instant-i",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 99.99,
+  "deal_id": "dealabs:3481464",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481464",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-hp-officejet-pro-8134e-blanc-eligible-a-instant-ink-3481464",
+  "tags": [],
+  "title": "Imprimante multifonction HP OfficeJet Pro 8134e + 6 mois d'abonnement HP Instant Ink offerts",
+  "total_acquisition_cost": 99.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481465": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:imprimante-photo-portable-fujifilm-instax-link-wide-bluetooth-blanc",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 99.99,
+  "deal_id": "dealabs:3481465",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481465",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/imprimante-photo-portable-fujifilm-instax-link-wide-bluetooth-blanc-3481465",
+  "tags": [],
+  "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
+  "total_acquisition_cost": 99.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481467": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:xiaomi:batterie-externe-magnetique-xiaomi-ultrathin-magnetic-power-bank-5000mah-15w",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 39.99,
+  "deal_id": "dealabs:3481467",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "historical_low": 39.99,
+  "historical_median": 39.99,
+  "history_n": 1,
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Xiaomi",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481467",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/batterie-externe-magnetique-xiaomi-ultrathin-magnetic-power-bank-5000mah-15w-3481467",
+  "tags": [],
+  "title": "Batterie externe magnétique Xiaomi UltraThin Magnetic Power Bank - 5000mAh, 15W",
+  "total_acquisition_cost": 39.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481470": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon-es:barre-de-son-sonos-arc-ultra-coloris-blanc-ou-noir-via-coupon",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 721.65,
+  "deal_id": "dealabs:3481470",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon.es",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481470",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/barre-de-son-sonos-arc-ultra-coloris-blanc-ou-noir-via-coupon-3481470",
+  "tags": [],
+  "title": "Barre de Son Sonos Arc Ultra - Coloris Blanc ou Noir (Via coupon)",
+  "total_acquisition_cost": 721.65,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481471": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:adherents-ecouteurs-samsung-buds-4-pro-via-odr-de-50",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 149.99,
+  "deal_id": "dealabs:3481471",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481471",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/ecouteurs-buds-4-pro-3481471",
+  "tags": [],
+  "title": "[Adhérents] Ecouteurs Samsung Buds 4 pro (via ODR de 50€)",
+  "total_acquisition_cost": 149.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481472": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:action:batterie-externe-philips-10-000-mah-20-w",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 7.95,
+  "deal_id": "dealabs:3481472",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Action",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481472",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/batterie-externe-philips-10-000-mah-20-w-3481472",
+  "tags": [],
+  "title": "Batterie externe Philips - 10 000 mAh, 20 W",
+  "total_acquisition_cost": 7.95,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481473": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon-es:casque-bluetooth-sonos-ace-reduction-de-bruit-active-dolby-atmos-audio-spatial-b",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 169.15,
+  "deal_id": "dealabs:3481473",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon.es",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481473",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/casque-bluetooth-sonos-ace-reduction-de-bruit-active-dolby-atmos-audio-spatial-bluetooth-54-autonomie-30-h-via-coupon-3481473",
+  "tags": [],
+  "title": "Casque Bluetooth Sonos Ace - Réduction de bruit active, Dolby Atmos, audio spatial, Bluetooth 5.4, autonomie 30 h (via coupon)",
+  "total_acquisition_cost": 169.15,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481476": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:action:radio-de-secours-4-en-1-avec-lampe-de-poche-et-batterie-externe-4000-mah",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 7.95,
+  "deal_id": "dealabs:3481476",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Action",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481476",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/radio-de-secours-4-en-1-avec-lampe-de-poche-et-batterie-externe-4000-mah-3481476",
+  "tags": [],
+  "title": "Radio de secours 4-en-1 avec lampe de poche et batterie externe - 4000 mAh",
+  "total_acquisition_cost": 7.95,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481479": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:action:prise-connectee-avec-suivi-consommation-lsc-smart-connect",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 4.99,
+  "deal_id": "dealabs:3481479",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Action",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481479",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/prise-connectee-avec-suivi-consommation-lsc-smart-connect-3481479",
+  "tags": [],
+  "title": "Prise connectée avec suivi consommation LSC Smart Connect",
+  "total_acquisition_cost": 4.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481480": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:pack-smartphone-6-7-samsung-galaxy-a27-5g-double-nano-sim-128-go-mini-enceinte-b",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 329.0,
+  "deal_id": "dealabs:3481480",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481480",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/pack-smartphone-samsung-galaxy-a27-67-5g-double-nano-sim-128-go-noir-mini-enceinte-bluetooth-noir-3481480",
+  "tags": [],
+  "title": "Pack Smartphone 6.7\" Samsung Galaxy A27 - 5G, Double nano SIM, 128 Go + Mini enceinte Bluetooth Noir",
+  "total_acquisition_cost": 329.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481485": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:electro-d-p-t:casque-gaming-sans-fil-steelplay-impulse-camouflage-bluetooth-filaire-micro-deta",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 9.98,
+  "deal_id": "dealabs:3481485",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Electro Dépôt",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481485",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/casque-gaming-sans-fil-steelplay-impulse-camouflage-bluetooth-filaire-micro-detachable-28h-dautonomie-a-998eur-at-electro-depot-3481485",
+  "tags": [],
+  "title": "Casque Gaming sans fil Steelplay Impulse Camouflage (Bluetooth / Filaire, Micro détachable, 28h d'autonomie)",
+  "total_acquisition_cost": 9.98,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481486": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:pack-smartphone-6-99-xiaomi-redmi-note-17-5g-double-nano-sim-128-go-ecouteurs-xi",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 279.0,
+  "deal_id": "dealabs:3481486",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481486",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/pack-smartphone-xiaomi-redmi-note-17-699-5g-double-nano-sim-128-go-noir-ecouteurs-xiaomi-redmi-buds-6-play-noir-coque-noir-3481486",
+  "tags": [],
+  "title": "Pack Smartphone 6.99\" Xiaomi Redmi Note 17 - 5G, Double nano SIM, 128 Go + Ecouteurs Xiaomi Redmi Buds 6 Play Noir + Coque Noir",
+  "total_acquisition_cost": 279.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481488": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:aliexpress:tablette-pc-11-2-xiaomi-pad-8-128go-8go-de-ram",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 337.84,
+  "deal_id": "dealabs:3481488",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "AliExpress",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481488",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
+  "tags": [],
+  "title": "Tablette PC 11.2\" Xiaomi Pad 8 - 128Go, 8Go de RAM",
+  "total_acquisition_cost": 337.84,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481489": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:cable-usb-c-vers-usb-c-ugreen-60w-pd-3-0-nylon-tresse-charge-rapide-1m-vendeur-t",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 4.54,
+  "deal_id": "dealabs:3481489",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481489",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/prime-cable-usb-c-vers-usb-c-ugreen-60w-pd-30-nylon-tresse-charge-rapide-1m-3481489",
+  "tags": [],
+  "title": "Câble USB-C vers USB-C Ugreen - 60W, PD 3.0, Nylon Tressé, Charge Rapide, 1m (Vendeur Tiers)",
+  "total_acquisition_cost": 4.54,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481490": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:fnac:ecran-pc-26-5-asus-gaming-rog-xg27aqwmg-r-280-hz-oled",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 469.99,
+  "deal_id": "dealabs:3481490",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Fnac",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481490",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-asus-rog-xg27aqwmg-r-265-280-hz-oled-3481490",
+  "tags": [],
+  "title": "Ecran PC 26,5\" Asus Gaming Rog XG27AQWMG-R - 280 Hz, OLED",
+  "total_acquisition_cost": 469.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481495": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:ldlc:ecran-pc-gaming-27-acer-nitro-vg272uw2bmiipx-qhd-dalle-ips-240hz",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 129.95,
+  "deal_id": "dealabs:3481495",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "LDLC",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481495",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/acer-27-led-nitro-gaming-3481495",
+  "tags": [],
+  "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
+  "total_acquisition_cost": 129.95,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481496": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:bureau-vall-e:disque-dur-externe-ssd-hikvision-256-go-usb-3-0",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 44.99,
+  "deal_id": "dealabs:3481496",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Bureau Vallée",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481496",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/hikvision-disque-dur-externe-ssd-256-go-usb-30-noir-3481496",
+  "tags": [],
+  "title": "Disque dur externe SSD Hikvision - 256 Go, USB 3.0",
+  "total_acquisition_cost": 44.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481498": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:action:cable-de-recharge-en-silicone-re-load-2m-100w",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 3.99,
+  "deal_id": "dealabs:3481498",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Action",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481498",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/cable-de-recharge-en-silicone-100w-3481498",
+  "tags": [],
+  "title": "Câble de recharge en silicone Re-load - 2m, 100W",
+  "total_acquisition_cost": 3.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481503": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:aliexpress:carte-graphique-soyo-nvidia-geforce-rtx-3060-12-go-gddr6",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 342.17,
+  "deal_id": "dealabs:3481503",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "AliExpress",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481503",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/carte-graphique-soyo-nvidia-geforce-rtx-3060-12-go-gddr6-expediee-depuis-lespagne-3481503",
+  "tags": [],
+  "title": "Carte graphique Soyo Nvidia GeForce RTX 3060 12 Go GDDR6",
+  "total_acquisition_cost": 342.17,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481508": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:ugreen:support-de-chargeur-magnetique-ugreen-2-en-1-induction-sans-fil-qi-5-7-5-10-15w",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 28.99,
+  "deal_id": "dealabs:3481508",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Ugreen",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481508",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/ugreen-support-de-chargeur-magnetique-2-en-1-station-de-charge-induction-sans-fil-qi-5751015w-iphone75w-airpods5w-3481508",
+  "tags": [],
+  "title": "Support de Chargeur Magnétique Ugreen 2 en 1, Induction sans Fil - QI 5/7.5/10/15W",
+  "total_acquisition_cost": 28.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481512": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:lot-de-3-ventilateurs-pwm-corsair-rs120-argb-120-mm",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 29.99,
+  "deal_id": "dealabs:3481512",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481512",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/corsair-rs120-argb-120mm-ventilateurs-pwm-3481512",
+  "tags": [],
+  "title": "Lot de 3 Ventilateurs PWM Corsair RS120 ARGB 120 mm",
+  "total_acquisition_cost": 29.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481521": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon-it:casque-audio-sans-fil-sony-wh-1000xm4c",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 166.23,
+  "deal_id": "dealabs:3481521",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon.it",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481521",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/casque-audio-sans-fils-sony-wh-1000xm4c-3481521",
+  "tags": [],
+  "title": "Casque audio sans fil Sony WH-1000XM4C",
+  "total_acquisition_cost": 166.23,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481526": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:xiaomi:imprimante-photo-portable-xiaomi-portable-photo-printer-pro",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 59.99,
+  "deal_id": "dealabs:3481526",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Xiaomi",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481526",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/imprimante-photo-portable-xiaomi-portable-photo-printer-pro-3481526",
+  "tags": [],
+  "title": "Imprimante Photo Portable - Xiaomi Portable Photo Printer Pro",
+  "total_acquisition_cost": 59.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481531": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:playstation-store:back-then-devient-gratuit-sur-ps5-pc-dematerialise",
+  "category": "Consoles & Jeux vidéo",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 0.0,
+  "deal_id": "dealabs:3481531",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "free",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "free",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "PlayStation Store",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.6,
+  "promotion_integrity": null,
+  "score_components": [
+   [
+    "valeur inconnue : gratuit non évalué",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481531",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/back-then-devient-gratuit-sur-ps5-dematerialise-3481531",
+  "tags": [],
+  "title": "Back Then devient gratuit sur PS5 & PC (Dématérialisé)",
+  "total_acquisition_cost": 0.0,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481535": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:pccomponentes:camera-compacte-kodak-charmera",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 32.99,
+  "deal_id": "dealabs:3481535",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "PcComponentes",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481535",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/camera-compacte-kodak-charmera-3481535",
+  "tags": [],
+  "title": "Caméra Compacte Kodak Charmera",
+  "total_acquisition_cost": 32.99,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481536": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:prime-ecouteurs-bluetooth-open-ear-baseus-eli-sport-2-ldac-bluetooth-6-0-autonom",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 23.74,
+  "deal_id": "dealabs:3481536",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481536",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/prime-ecouteurs-bluetooth-open-ear-baseus-eli-sport-2-ldac-bluetooth-60-autonomie-45h-ip57-blanc-ou-vert-3481536",
+  "tags": [],
+  "title": "[Prime] Écouteurs Bluetooth Open-Ear Baseus Eli Sport 2 - LDAC, Bluetooth 6.0, Autonomie 45h, IP57 (Blanc ou Vert, Vendeur Tiers)",
+  "total_acquisition_cost": 23.74,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
+     "http": 200
+    }
+   ]
+  }
+ },
+ "dealabs:3481549": {
+  "access": "PUBLIC",
+  "accessibility": 1.0,
+  "accessibility_notes": [],
+  "canonical_entity_id": "t:amazon:chauffe-mains-electrique-jf310-2-x-5000mah-rechargeable-vendeur-tiers",
+  "category": "High-Tech",
+  "cost_assumptions": [],
+  "currency": "EUR",
+  "current_price": 27.07,
+  "deal_id": "dealabs:3481549",
+  "deal_score": null,
+  "delivery_scope": "FR",
+  "effective_discount": null,
+  "family": "tech",
+  "first_seen_at": "2026-12-09T00:47:08+01:00",
+  "geographic_scope": "NATIONAL",
+  "geographic_scope_resolved": "NATIONAL",
+  "group": "tech",
+  "last_changed_at": "2026-12-09T00:47:08+01:00",
+  "last_seen_at": "2026-12-09T00:47:08+01:00",
+  "lifecycle": "ACTIVE",
+  "merchant": "Amazon",
+  "missing_scans": 0,
+  "net_savings": null,
+  "personal_relevance": 0.5,
+  "promotion_integrity": "unknown",
+  "score_components": [
+   [
+    "aucune référence vérifiable",
+    null
+   ]
+  ],
+  "score_confidence": 0.2,
+  "source_id": "dealabs",
+  "source_offer_id": "3481549",
+  "source_type": "aggregator",
+  "source_url": "https://www.dealabs.com/bons-plans/chauffe-mains-electrique-rechargeable-jf310-2-x-5000mah-en-blanc-3481549",
+  "tags": [],
+  "title": "Chauffe-mains électrique JF310 2 x 5000mAh rechargeable (vendeur tiers)",
+  "total_acquisition_cost": 27.07,
+  "verify": {
+   "checks": [
+    {
+     "at": "2026-12-09T00:47:08+01:00",
      "http": 200
     }
    ]
