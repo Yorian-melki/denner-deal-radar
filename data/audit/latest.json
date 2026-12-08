@@ -1,70 +1,62 @@
 {
- "generated_at": "2026-12-06T16:38:40+01:00",
+ "generated_at": "2026-12-08T19:21:42+01:00",
  "day": {
   "sampled": 100,
-  "verifiable": 99,
-  "unverifiable": 1,
+  "verifiable": 100,
+  "unverifiable": 0,
   "skipped": 0,
   "M1": {
    "x": 0,
-   "n": 99,
+   "n": 100,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.0374
+    0.037
    ],
-   "cp_upper95": 0.0298
+   "cp_upper95": 0.0295
   },
   "M2": {
    "x": 0,
-   "n": 99,
+   "n": 100,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.0374
+    0.037
    ],
-   "cp_upper95": 0.0298
+   "cp_upper95": 0.0295
   },
   "M_soft": {
    "x": 0,
-   "n": 99,
+   "n": 100,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.0374
+    0.037
    ],
-   "cp_upper95": 0.0298
+   "cp_upper95": 0.0295
   },
   "by_source": {
    "dealabs": {
-    "n": 62,
+    "n": 56,
     "H": 0,
     "S": 0,
-    "OK": 62,
+    "OK": 56,
     "U": 0,
     "SKIP": 0
    },
-   "epic_free_fr": {
-    "n": 1,
-    "H": 0,
-    "S": 0,
-    "OK": 0,
-    "U": 1,
-    "SKIP": 0
-   },
    "gamerpower_fr": {
-    "n": 3,
+    "n": 5,
     "H": 0,
     "S": 0,
-    "OK": 3,
+    "OK": 5,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 34,
+    "n": 39,
     "H": 0,
     "S": 0,
-    "OK": 34,
+    "OK": 39,
     "U": 0,
     "SKIP": 0
    }
@@ -73,12 +65,12 @@
  },
  "rolling_7d": {
   "sampled": 600,
-  "verifiable": 596,
-  "unverifiable": 4,
+  "verifiable": 597,
+  "unverifiable": 3,
   "skipped": 0,
   "M1": {
    "x": 4,
-   "n": 596,
+   "n": 597,
    "rate": 0.0067,
    "wilson95": [
     0.0026,
@@ -88,17 +80,17 @@
   },
   "M2": {
    "x": 4,
-   "n": 584,
+   "n": 585,
    "rate": 0.0068,
    "wilson95": [
     0.0027,
-    0.0175
+    0.0174
    ],
    "cp_upper95": 0.0156
   },
   "M_soft": {
    "x": 0,
-   "n": 596,
+   "n": 597,
    "rate": 0.0,
    "wilson95": [
     0.0,
@@ -108,19 +100,19 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 315,
+    "n": 314,
     "H": 4,
     "S": 0,
-    "OK": 311,
+    "OK": 310,
     "U": 0,
     "SKIP": 0
    },
    "epic_free_fr": {
-    "n": 4,
+    "n": 3,
     "H": 0,
     "S": 0,
     "OK": 0,
-    "U": 4,
+    "U": 3,
     "SKIP": 0
    },
    "gamerpower_fr": {
@@ -132,10 +124,10 @@
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 245,
+    "n": 247,
     "H": 0,
     "S": 0,
-    "OK": 245,
+    "OK": 247,
     "U": 0,
     "SKIP": 0
    }
