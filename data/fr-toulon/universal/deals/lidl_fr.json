@@ -681,7 +681,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -1002,7 +1002,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -1580,7 +1580,7 @@
   "historical_median": 89.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -3540,7 +3540,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-30T15:27:52+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -3867,7 +3867,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -4578,7 +4578,7 @@
   "historical_median": 3.99,
   "history_n": 1,
   "last_changed_at": "2026-11-30T15:27:52+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5040,7 +5040,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5102,7 +5102,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5165,7 +5165,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5360,7 +5360,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5618,7 +5618,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -5684,7 +5684,7 @@
   "last_seen_at": "2026-12-08T00:17:50+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
-  "missing_scans": 0,
+  "missing_scans": 1,
   "net_savings": null,
   "offer_type": "leaflet",
   "personal_relevance": 0.4,
@@ -5707,22 +5707,22 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T09:11:29+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-07T01:39:20+01:00",
      "http": 200
     },
     {
      "at": "2026-12-08T00:17:50+01:00",
      "http": 404
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
+     "http": 404
     }
    ],
-   "code": "T_GONE_404_PENDING",
+   "code": "T_GONE_404",
    "ok_streak": 0,
-   "since": "2026-12-08T00:17:50+01:00",
-   "state": "SUSPECT"
+   "since": "2026-12-08T12:17:28+01:00",
+   "state": "ENDED"
   }
  },
  "lidl_fr:100397511:2026-11-19": {
@@ -6279,7 +6279,7 @@
   "historical_median": 11.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -6345,7 +6345,7 @@
   "historical_median": 11.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -6863,7 +6863,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -7719,7 +7719,7 @@
   "historical_median": 13.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -8046,7 +8046,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -8561,7 +8561,7 @@
   "historical_median": 199.0,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -8627,7 +8627,7 @@
   "historical_median": 199.0,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -9742,7 +9742,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -10072,7 +10072,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -10138,7 +10138,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -10526,7 +10526,7 @@
   "historical_median": 474.0,
   "history_n": 2,
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -11108,7 +11108,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -11431,7 +11431,7 @@
   "historical_median": 37.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -11497,7 +11497,7 @@
   "historical_median": 474.0,
   "history_n": 2,
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12091,7 +12091,7 @@
   "historical_median": 24.99,
   "history_n": 4,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12481,7 +12481,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12540,7 +12540,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12602,7 +12602,7 @@
   "historical_median": 50.49,
   "history_n": 2,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12668,7 +12668,7 @@
   "historical_median": 44.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -12727,7 +12727,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -13184,7 +13184,7 @@
   "historical_median": 16.99,
   "history_n": 4,
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -13244,13 +13244,14 @@
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
   "last_seen_at": "2026-12-07T09:59:41+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "leaflet",
   "personal_relevance": 0.4,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-08T12:17:28+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -13962,7 +13963,7 @@
   "historical_median": 127.0,
   "history_n": 2,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15012,7 +15013,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15075,7 +15076,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15141,7 +15142,7 @@
   "historical_median": 19.99,
   "history_n": 1,
   "last_changed_at": "2026-11-23T14:40:18+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15270,7 +15271,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15336,7 +15337,7 @@
   "historical_median": 6.99,
   "history_n": 1,
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -15403,7 +15404,7 @@
   "historical_median": 6.99,
   "history_n": 3,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16047,7 +16048,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16498,7 +16499,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16557,7 +16558,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16685,7 +16686,7 @@
   "historical_median": 31.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16883,7 +16884,7 @@
   "historical_median": 54.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -16949,7 +16950,7 @@
   "historical_median": 54.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17008,7 +17009,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17074,7 +17075,7 @@
   "historical_median": 14.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17140,7 +17141,7 @@
   "historical_median": 14.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17202,7 +17203,7 @@
   "historical_median": 47.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17268,7 +17269,7 @@
   "historical_median": 47.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17327,7 +17328,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17393,7 +17394,7 @@
   "historical_median": 14.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -17459,7 +17460,7 @@
   "historical_median": 14.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18036,7 +18037,7 @@
   "historical_median": 68.99,
   "history_n": 2,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18099,7 +18100,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18125,15 +18126,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -18294,7 +18295,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18320,15 +18321,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -18357,7 +18358,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18384,6 +18385,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -18547,7 +18552,7 @@
   "historical_median": 16.49,
   "history_n": 2,
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18573,15 +18578,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -18610,7 +18615,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18637,6 +18642,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -18665,7 +18674,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -18692,6 +18701,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19110,7 +19123,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19136,15 +19149,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19299,7 +19312,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19326,6 +19339,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19486,7 +19503,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19512,15 +19529,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19548,7 +19565,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19575,6 +19592,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19603,7 +19624,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19630,6 +19651,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19790,7 +19815,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19817,6 +19842,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19845,7 +19874,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19872,6 +19901,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -19900,7 +19933,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -19927,6 +19960,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20087,7 +20124,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20114,6 +20151,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20270,7 +20311,7 @@
   "historical_median": 14.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20296,15 +20337,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20336,7 +20377,7 @@
   "historical_median": 11.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20362,15 +20403,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20402,7 +20443,7 @@
   "historical_median": 11.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20429,6 +20470,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20520,7 +20565,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T09:59:41+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20547,6 +20592,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20578,7 +20627,7 @@
   "historical_median": 19.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20604,15 +20653,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20644,7 +20693,7 @@
   "historical_median": 19.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20671,6 +20720,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -20894,7 +20947,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -20921,6 +20974,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21012,7 +21069,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21038,15 +21095,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21075,7 +21132,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21101,15 +21158,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21201,7 +21258,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21227,15 +21284,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21396,7 +21453,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21423,6 +21480,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21586,7 +21647,7 @@
   "historical_median": 9.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21612,15 +21673,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -21652,7 +21713,7 @@
   "historical_median": 9.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -21679,6 +21740,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -22026,7 +22091,7 @@
   "historical_median": 44.99,
   "history_n": 3,
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -22052,15 +22117,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -22156,7 +22221,7 @@
   "historical_median": 39.99,
   "history_n": 4,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -22182,15 +22247,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -22603,7 +22668,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -22629,15 +22694,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -22794,7 +22859,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -22820,15 +22885,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -22920,7 +22985,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -22946,15 +23011,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -23801,7 +23866,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -23827,15 +23892,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -23990,7 +24055,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24016,15 +24081,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -24317,7 +24382,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24343,15 +24408,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -24505,7 +24570,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24531,15 +24596,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -24694,7 +24759,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24720,15 +24785,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -24820,7 +24885,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24846,15 +24911,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -24883,7 +24948,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -24909,15 +24974,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -25143,7 +25208,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -25169,15 +25234,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -26166,7 +26231,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -26192,15 +26257,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -26553,7 +26618,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-26T04:46:57+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -26579,15 +26644,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -26742,7 +26807,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -26768,15 +26833,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -26804,7 +26869,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -26830,15 +26895,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -27055,7 +27120,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -27081,15 +27146,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -27250,7 +27315,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -27276,15 +27341,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -27760,7 +27825,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -27786,15 +27851,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -28471,7 +28536,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -28497,15 +28562,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -28662,7 +28727,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -28688,15 +28753,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -28788,7 +28853,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -28814,15 +28879,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -29046,7 +29111,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -29072,15 +29137,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -29241,7 +29306,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -29267,15 +29332,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -29499,7 +29564,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -29525,15 +29590,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -29625,7 +29690,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -29651,15 +29716,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -29820,7 +29885,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -29846,15 +29911,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -30529,7 +30594,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-11-14T18:26:46+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -30555,15 +30620,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -30595,7 +30660,7 @@
   "historical_median": 4.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -30621,15 +30686,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -30661,7 +30726,7 @@
   "historical_median": 4.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -30688,6 +30753,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -30719,7 +30788,7 @@
   "historical_median": 44.99,
   "history_n": 1,
   "last_changed_at": "2026-12-02T04:34:42+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -30745,15 +30814,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -30848,7 +30917,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -30874,15 +30943,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -31292,7 +31361,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -31318,15 +31387,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -31358,7 +31427,7 @@
   "historical_median": 6.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -31386,6 +31455,10 @@
     {
      "at": "2026-12-07T01:39:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
+     "http": 200
     }
    ]
   }
@@ -31412,7 +31485,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -31438,15 +31511,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -31603,7 +31676,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -31629,15 +31702,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -32322,7 +32395,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -32348,15 +32421,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -32388,7 +32461,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -32415,6 +32488,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -32698,7 +32775,7 @@
   "historical_median": 6.49,
   "history_n": 2,
   "last_changed_at": "2026-12-01T07:07:55+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -32724,15 +32801,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -32896,7 +32973,7 @@
   "historical_median": 29.99,
   "history_n": 1,
   "last_changed_at": "2026-11-23T14:40:18+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -32922,15 +32999,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -33028,7 +33105,7 @@
   "historical_median": 39.99,
   "history_n": 2,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -33054,15 +33131,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-05T19:25:14+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T09:11:29+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -34394,7 +34471,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -34420,15 +34497,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T01:34:00+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-06T19:15:11+01:00",
      "http": 200
     },
     {
      "at": "2026-12-07T09:59:41+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -34721,7 +34798,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -34849,7 +34926,7 @@
   "historical_median": 44.99,
   "history_n": 2,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -35492,7 +35569,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -35558,7 +35635,7 @@
   "historical_median": 24.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -35585,6 +35662,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -36265,7 +36346,7 @@
   "historical_median": 89.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -36331,7 +36412,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -36397,7 +36478,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -36424,6 +36505,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -36782,7 +36867,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -36848,7 +36933,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -36875,6 +36960,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -37029,7 +37118,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-04T05:49:14+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37095,7 +37184,7 @@
   "historical_median": 39.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37161,7 +37250,7 @@
   "historical_median": 39.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37188,6 +37277,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -37219,7 +37312,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37285,7 +37378,7 @@
   "historical_median": 59.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37312,6 +37405,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -37343,7 +37440,7 @@
   "historical_median": 39.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37409,7 +37506,7 @@
   "historical_median": 39.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37436,6 +37533,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -37467,7 +37568,7 @@
   "historical_median": 8.99,
   "history_n": 1,
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37533,7 +37634,7 @@
   "historical_median": 8.99,
   "history_n": 1,
   "last_changed_at": "2026-12-07T01:39:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37560,6 +37661,10 @@
    "checks": [
     {
      "at": "2026-12-07T01:39:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-08T12:17:28+01:00",
      "http": 200
     }
    ]
@@ -37588,7 +37693,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37651,7 +37756,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
@@ -37846,7 +37951,7 @@
   "geographic_scope_resolved": "NATIONAL",
   "group": "retail",
   "last_changed_at": "2026-12-03T04:08:20+01:00",
-  "last_seen_at": "2026-12-08T00:17:50+01:00",
+  "last_seen_at": "2026-12-08T12:17:28+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "missing_scans": 0,
