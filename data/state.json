@@ -24,9 +24,9 @@
   "weekend_highlight": 0,
   "weekend_highlight_next_week": 0
  },
- "last_attempt": "2026-12-10T01:48:50+01:00",
+ "last_attempt": "2026-12-10T04:32:37+01:00",
  "last_new_at": "2026-11-23T09:16:22+01:00",
- "last_success": "2026-12-10T01:48:50+01:00",
+ "last_success": "2026-12-10T04:32:37+01:00",
  "outbox": [],
  "recaps": {
   "monday": "2026-12-07",
@@ -190,6 +190,7 @@
   "tech:anomaly:2026-12-05": "2026-12-05T03:00:12.975476+01:00",
   "tech:anomaly:2026-12-06": "2026-12-06T02:07:57.456171+01:00",
   "tech:anomaly:2026-12-07": "2026-12-07T02:26:19.372972+01:00",
+  "tech:anomaly:2026-12-10": "2026-12-10T04:32:37.090838+01:00",
   "tech:store:store_closed:s2920784:2026-11-07": "2026-11-07T17:20:46.663702+01:00",
   "tech:struct:promo_current_week:2026-11-23": "2026-11-23T13:45:12.840629+01:00",
   "tech:struct:promo_current_week:2026-11-24": "2026-11-24T03:08:33.308000+01:00",
@@ -271,27 +272,27 @@
  },
  "sources": {
   "promo_current_week": {
-   "anomalous": false,
-   "checked": "2026-12-10T01:48:50+01:00",
+   "anomalous": true,
+   "checked": "2026-12-10T04:32:37+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-10T01:48:50+01:00",
+   "last_ok": "2026-12-10T04:32:37+01:00",
    "ok": true,
-   "pages": 3,
-   "received": 239,
-   "total": 239,
+   "pages": 1,
+   "received": 47,
+   "total": 47,
    "warnings": [
-    "attribut 'articleId' manquant sur 239 offres",
-    "attribut 'name' manquant sur 239 offres",
-    "attribut 'promotionLabel' manquant sur 239 offres"
+    "attribut 'articleId' manquant sur 47 offres",
+    "attribut 'name' manquant sur 47 offres",
+    "attribut 'promotionLabel' manquant sur 47 offres"
    ]
   },
   "promo_next_week": {
    "anomalous": false,
-   "checked": "2026-12-10T01:48:50+01:00",
+   "checked": "2026-12-10T04:32:37+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-10T01:48:50+01:00",
+   "last_ok": "2026-12-10T04:32:37+01:00",
    "ok": true,
    "pages": 3,
    "received": 222,
@@ -304,26 +305,26 @@
   },
   "start_of_the_week_highlight": {
    "anomalous": false,
-   "checked": "2026-12-10T01:48:50+01:00",
+   "checked": "2026-12-10T04:32:37+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-10T01:48:50+01:00",
+   "last_ok": "2026-12-10T04:32:37+01:00",
    "ok": true,
    "pages": 1,
-   "received": 8,
-   "total": 8,
+   "received": 2,
+   "total": 2,
    "warnings": [
-    "attribut 'articleId' manquant sur 8 offres",
-    "attribut 'name' manquant sur 8 offres",
-    "attribut 'promotionLabel' manquant sur 8 offres"
+    "attribut 'articleId' manquant sur 2 offres",
+    "attribut 'name' manquant sur 2 offres",
+    "attribut 'promotionLabel' manquant sur 2 offres"
    ]
   },
   "weekend_highlight": {
    "anomalous": false,
-   "checked": "2026-12-10T01:48:50+01:00",
+   "checked": "2026-12-10T04:32:37+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-10T01:48:50+01:00",
+   "last_ok": "2026-12-10T04:32:37+01:00",
    "ok": true,
    "pages": 1,
    "received": 0,
@@ -332,10 +333,10 @@
   },
   "weekend_highlight_next_week": {
    "anomalous": false,
-   "checked": "2026-12-10T01:48:50+01:00",
+   "checked": "2026-12-10T04:32:37+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-10T01:48:50+01:00",
+   "last_ok": "2026-12-10T04:32:37+01:00",
    "ok": true,
    "pages": 1,
    "received": 6,
@@ -366,7 +367,7 @@
   "promo_next_week": [
    226,
    226,
-   226,
+   222,
    222,
    222,
    222,
@@ -389,7 +390,7 @@
    8,
    8,
    8,
-   8
+   2
   ],
   "weekend_highlight": [
    0,
