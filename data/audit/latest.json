@@ -1,86 +1,76 @@
 {
- "generated_at": "2026-12-12T23:08:30+01:00",
+ "generated_at": "2026-12-13T22:31:06+01:00",
  "day": {
   "sampled": 100,
-  "verifiable": 99,
-  "unverifiable": 1,
+  "verifiable": 100,
+  "unverifiable": 0,
   "skipped": 0,
   "M1": {
-   "x": 1,
-   "n": 99,
-   "rate": 0.0101,
-   "wilson95": [
-    0.0018,
-    0.055
-   ],
-   "cp_upper95": 0.047
-  },
-  "M2": {
-   "x": 1,
-   "n": 99,
-   "rate": 0.0101,
-   "wilson95": [
-    0.0018,
-    0.055
-   ],
-   "cp_upper95": 0.047
-  },
-  "M_soft": {
    "x": 0,
-   "n": 99,
+   "n": 100,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.0374
+    0.037
    ],
-   "cp_upper95": 0.0298
+   "cp_upper95": 0.0295
+  },
+  "M2": {
+   "x": 0,
+   "n": 100,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.037
+   ],
+   "cp_upper95": 0.0295
+  },
+  "M_soft": {
+   "x": 0,
+   "n": 100,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.037
+   ],
+   "cp_upper95": 0.0295
   },
   "by_source": {
    "dealabs": {
-    "n": 53,
-    "H": 1,
+    "n": 49,
+    "H": 0,
     "S": 0,
-    "OK": 52,
+    "OK": 49,
     "U": 0,
     "SKIP": 0
    },
-   "epic_free_fr": {
-    "n": 1,
-    "H": 0,
-    "S": 0,
-    "OK": 0,
-    "U": 1,
-    "SKIP": 0
-   },
    "gamerpower_fr": {
-    "n": 5,
+    "n": 6,
     "H": 0,
     "S": 0,
-    "OK": 5,
+    "OK": 6,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 41,
+    "n": 45,
     "H": 0,
     "S": 0,
-    "OK": 41,
+    "OK": 45,
     "U": 0,
     "SKIP": 0
    }
   },
-  "causes": {
-   "exists": 1
-  }
+  "causes": {}
  },
  "rolling_7d": {
   "sampled": 500,
-  "verifiable": 496,
-  "unverifiable": 4,
+  "verifiable": 497,
+  "unverifiable": 3,
   "skipped": 0,
   "M1": {
    "x": 2,
-   "n": 496,
+   "n": 497,
    "rate": 0.004,
    "wilson95": [
     0.0011,
@@ -90,17 +80,17 @@
   },
   "M2": {
    "x": 2,
-   "n": 487,
+   "n": 488,
    "rate": 0.0041,
    "wilson95": [
     0.0011,
     0.0148
    ],
-   "cp_upper95": 0.0129
+   "cp_upper95": 0.0128
   },
   "M_soft": {
    "x": 0,
-   "n": 496,
+   "n": 497,
    "rate": 0.0,
    "wilson95": [
     0.0,
@@ -110,34 +100,34 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 271,
+    "n": 258,
     "H": 2,
     "S": 0,
-    "OK": 269,
+    "OK": 256,
     "U": 0,
     "SKIP": 0
    },
    "epic_free_fr": {
-    "n": 4,
+    "n": 3,
     "H": 0,
     "S": 0,
     "OK": 0,
-    "U": 4,
+    "U": 3,
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 22,
+    "n": 25,
     "H": 0,
     "S": 0,
-    "OK": 22,
+    "OK": 25,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 203,
+    "n": 214,
     "H": 0,
     "S": 0,
-    "OK": 203,
+    "OK": 214,
     "U": 0,
     "SKIP": 0
    }
