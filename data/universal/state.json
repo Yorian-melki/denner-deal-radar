@@ -2258,21 +2258,14 @@
     7
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 7,
-   "last_latency_s": 1.39,
+   "last_latency_s": 1.18,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 8,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 8,
@@ -2475,6 +2468,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 7,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -2482,7 +2482,7 @@
   },
   "digitec_daily": {
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
-   "consecutive_failures": 98,
+   "consecutive_failures": 99,
    "counts": [
     8,
     8,
@@ -2499,21 +2499,14 @@
    ],
    "failure_alerted": "2026-11-16T03:46:45.951313+01:00",
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": "structure inattendue : 'dailyDealProducts'",
    "last_items": 0,
-   "last_latency_s": 6.4,
+   "last_latency_s": 6.73,
    "last_state": "SCRAPE_FAILURE",
    "last_success": "2026-11-15T19:52:45+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "SCRAPE_FAILURE",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 0,
@@ -2712,6 +2705,13 @@
     },
     {
      "at": "2026-12-16T23:47:13+01:00",
+     "items": 0,
+     "rejected": 0,
+     "state": "SCRAPE_FAILURE",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
      "items": 0,
      "rejected": 0,
      "state": "SCRAPE_FAILURE",
@@ -2739,23 +2739,16 @@
     53
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
-   "last_items": 53,
-   "last_latency_s": 2.5,
+   "last_items": 52,
+   "last_latency_s": 2.38,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [
-    "mobile : 51/69 offres (suite via POST non suivie)"
+    "mobile : 51/64 offres (suite via POST non suivie)"
    ],
    "recent": [
-    {
-     "at": "2026-12-06T03:47:12+01:00",
-     "items": 57,
-     "rejected": 0,
-     "state": "PARTIAL",
-     "warn": 1
-    },
     {
      "at": "2026-12-06T04:59:14+01:00",
      "items": 57,
@@ -2955,6 +2948,13 @@
     {
      "at": "2026-12-16T23:47:13+01:00",
      "items": 53,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 1
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 52,
      "rejected": 0,
      "state": "PARTIAL",
      "warn": 1
@@ -3207,7 +3207,6 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    5,
     6,
     6,
     6,
@@ -3217,30 +3216,24 @@
     8,
     8,
     8,
+    7,
     7,
     7
    ],
    "http_cache": {
     "https://www.ferienpiraten.ch/feed": {
-     "etag": "W/\"f9b5569110d77a3f49771e53374fa8cc\"",
-     "last_modified": "Wed, 16 Dec 2026 22:16:48 GMT"
+     "etag": "W/\"c9891a54a474a8d7a5c80d64584bf41b\"",
+     "last_modified": "Thu, 17 Dec 2026 03:16:48 GMT"
     }
    },
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 7,
-   "last_latency_s": 1.57,
+   "last_latency_s": 1.23,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 5,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 4,
@@ -3443,6 +3436,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 7,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -3450,7 +3450,7 @@
   },
   "galaxus_daily": {
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
-   "consecutive_failures": 98,
+   "consecutive_failures": 99,
    "counts": [
     14,
     10,
@@ -3467,21 +3467,14 @@
    ],
    "failure_alerted": "2026-11-16T03:46:45.951313+01:00",
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": "structure inattendue : 'dailyDealProducts'",
    "last_items": 0,
-   "last_latency_s": 7.26,
+   "last_latency_s": 9.1,
    "last_state": "SCRAPE_FAILURE",
    "last_success": "2026-11-15T19:52:45+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "SCRAPE_FAILURE",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 0,
@@ -3684,6 +3677,13 @@
      "rejected": 0,
      "state": "SCRAPE_FAILURE",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 0,
+     "rejected": 0,
+     "state": "SCRAPE_FAILURE",
+     "warn": 0
     }
    ],
    "reliability": 0.45,
@@ -3708,24 +3708,17 @@
    ],
    "http_cache": {
     "https://www.gamerpower.com/rss/giveaways": {
-     "last_modified": "Wed, 16 Dec 2026 22:24:03 GMT"
+     "last_modified": "Thu, 17 Dec 2026 02:58:08 GMT"
     }
    },
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 14,
-   "last_latency_s": 0.84,
+   "last_latency_s": 0.83,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-05T05:25:06+01:00",
-     "items": 14,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-05T14:22:51+01:00",
      "items": 14,
@@ -3924,6 +3917,13 @@
     },
     {
      "at": "2026-12-16T23:47:13+01:00",
+     "items": 14,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
      "items": 14,
      "rejected": 0,
      "state": "OK",
@@ -5377,7 +5377,6 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    58,
     59,
     60,
     60,
@@ -5388,33 +5387,27 @@
     56,
     57,
     57,
+    56,
     56
    ],
    "http_cache": {
     "https://www.preispirat.ch/cat/freebies/feed/": {
-     "etag": "W/\"1e776089c324371f2c40a48c0a0e2123\"",
-     "last_modified": "Wed, 16 Dec 2026 21:40:25 GMT"
+     "etag": "W/\"a94297947af03933bd4dc81d0cf3a9b2\"",
+     "last_modified": "Wed, 16 Dec 2026 23:00:12 GMT"
     },
     "https://www.preispirat.ch/feed/": {
-     "etag": "W/\"1e776089c324371f2c40a48c0a0e2123\"",
-     "last_modified": "Wed, 16 Dec 2026 21:40:25 GMT"
+     "etag": "W/\"a94297947af03933bd4dc81d0cf3a9b2\"",
+     "last_modified": "Wed, 16 Dec 2026 23:00:12 GMT"
     }
    },
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 56,
-   "last_latency_s": 2.97,
+   "last_latency_s": 2.41,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 57,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 58,
@@ -5617,6 +5610,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 56,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -5626,7 +5626,6 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    30,
     28,
     29,
     36,
@@ -5636,6 +5635,7 @@
     32,
     33,
     31,
+    32,
     32,
     32
    ],
@@ -7366,21 +7366,14 @@
     ]
    },
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 32,
-   "last_latency_s": 5.11,
+   "last_latency_s": 0.89,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 31,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 29,
@@ -7583,33 +7576,33 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 32,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
-   "requests": 7
+   "requests": 2
   },
   "rappn": {
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 473,
-   "last_latency_s": 5.89,
+   "last_latency_s": 5.91,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [
     "coop: 3 page(s) lue(s), suite non collectée (volume limité)",
     "ottos: 2 page(s) lue(s), suite non collectée (volume limité)"
    ],
    "recent": [
-    {
-     "at": "2026-12-06T04:59:14+01:00",
-     "items": 400,
-     "rejected": 0,
-     "state": "PARTIAL",
-     "warn": 3
-    },
     {
      "at": "2026-12-06T14:33:03+01:00",
      "items": 401,
@@ -7812,6 +7805,13 @@
      "rejected": 0,
      "state": "PARTIAL",
      "warn": 2
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 473,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 2
     }
    ],
    "reliability": 0.75,
@@ -7821,7 +7821,6 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    456,
     434,
     421,
     421,
@@ -7832,24 +7831,18 @@
     402,
     400,
     434,
+    429,
     429
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 429,
-   "last_latency_s": 14.3,
+   "last_latency_s": 18.06,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-05T05:25:06+01:00",
-     "items": 572,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-05T14:22:51+01:00",
      "items": 565,
@@ -8052,6 +8045,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 429,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -8084,7 +8084,7 @@
    "counts": [
     10,
     10,
-    10,
+    9,
     9,
     9,
     9,
@@ -8096,21 +8096,14 @@
     9
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 9,
-   "last_latency_s": 3.68,
+   "last_latency_s": 7.39,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-05T05:25:06+01:00",
-     "items": 10,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-05T14:22:51+01:00",
      "items": 10,
@@ -8313,6 +8306,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
+     "items": 9,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -8322,7 +8322,7 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    0,
+    1,
     1,
     1,
     1,
@@ -8337,25 +8337,18 @@
    ],
    "http_cache": {
     "https://www.stadt.sg.ch/home/_jcr_content/NewsPar.RssFeed.qualident__item0.rdf": {
-     "etag": "\"5d28661728ddd1:0\"",
-     "last_modified": "Wed, 16 Dec 2026 15:30:29 GMT"
+     "etag": "\"64c1c33c28ddd1:0\"",
+     "last_modified": "Thu, 17 Dec 2026 01:00:31 GMT"
     }
    },
-   "last_attempt": "2026-12-16T23:47:13+01:00",
+   "last_attempt": "2026-12-17T04:17:34+01:00",
    "last_error": null,
    "last_items": 1,
-   "last_latency_s": 1.63,
+   "last_latency_s": 1.09,
    "last_state": "OK",
-   "last_success": "2026-12-16T23:47:13+01:00",
+   "last_success": "2026-12-17T04:17:34+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-05T14:22:51+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-05T22:32:20+01:00",
      "items": 0,
@@ -8554,6 +8547,13 @@
     },
     {
      "at": "2026-12-16T23:47:13+01:00",
+     "items": 1,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-17T04:17:34+01:00",
      "items": 1,
      "rejected": 0,
      "state": "OK",
