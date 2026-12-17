@@ -42284,7 +42284,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/5r48S3-cW_SwFdmPMkYhTyOxavaFy5YCTv4O7hsLtb8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BODZDREQxOERBQkYzNDQ1ODE3OTQwQjY/5MTQ2MzFCNTczQjk2MzQ4MDM2QzM1MjlEQjQ0NkY0QkMyMDE3OEIwLnBuZw.png",
   "last_changed_at": "2026-10-25T02:14:05+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10061500",
@@ -42320,15 +42320,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-07T05:18:44+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-10T12:18:34+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -42369,7 +42369,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/kgOt1lgiVvWVoiPi48w90wyGo27B2D_N8UKiOUeAIE4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNDE3MTg3OTg3QTE0QzU1ODA1RDQxRDU/5RTBGRUJDRjFBNjRBNTJBQjMzQTJDRDk1QThBMjY2QTE0MEIzRjJELnBuZw.png",
   "last_changed_at": "2026-10-25T02:14:05+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10061501",
@@ -42405,15 +42405,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-07T05:18:44+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-10T12:18:34+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -42454,7 +42454,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/kSfT806aq8y-f257B_xXT5wBrVHvq2ZHpnYL8YnDOXU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQUY3RjM4N0QyQUQ1RUYzMkE4OUFCMzV/FRDAyRDJDOTI5OTQ4NEZCMTcyNjBCMDEwMkIwQ0U4Rjk4QTNDNDQ0LnBuZw.png",
   "last_changed_at": "2026-10-25T02:14:05+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10061508",
@@ -42490,18 +42490,23 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-07T05:18:44+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-10T12:18:34+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 404,
+     "redirect": "https://www.lidl.ch/"
     }
-   ]
+   ],
+   "code": "T_GONE_404_PENDING",
+   "ok_streak": 0,
+   "since": "2026-12-17T18:13:52+01:00",
+   "state": "SUSPECT"
   }
  },
  "lidl:10061515": {
@@ -43025,7 +43030,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0RPA3D19worVtLwjW19RcyQGreyT0rwQThjwyF6ni-o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FRDQ5QkUzQTFCNDdEMjM5MkQyQzhCNkE/zNjQ2OTMwQzhDOUU3NTAyNTU1OTAxN0VCM0MxRTgxQTlCMUQ3MkQwLnBuZw.png",
   "last_changed_at": "2026-12-09T18:56:27+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10061606",
@@ -43064,6 +43069,10 @@
     },
     {
      "at": "2026-12-14T11:48:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -82235,7 +82244,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/51ss9yJIIXEY4gV_Wg5ezaImRGT-Z00B39qQyPLsgFs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RUY3NTA2RTcyQzNFOTgzQ0M0NjlCRjd/EMUI2RTBBNjIwQTEyMDgxMDVEREU5NTUyRkE2RjQxN0U0NzkwODVCLnBuZw.png",
   "last_changed_at": "2026-11-22T04:13:51+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10062742",
@@ -82273,15 +82282,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T22:30:55+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-09T08:42:49+01:00",
      "http": 200
     },
     {
      "at": "2026-12-14T11:48:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -82322,7 +82331,7 @@
   "group": "boissons",
   "image_url": "https://imgproxy-retcat.assets.schwarz/seZwFaEBfL1W5ZQKig4ggZuUvXvVKeL8sR5nr5OzOAM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQTZDNEUzMzAyRDAwM0U5QzFEOUY2QUI/5Q0M3RkM4OEEyNDU5OTQxMUYyRDc0NjU5OENDMUIyQ0QzQzlEOTQ5LnBuZw.png",
   "last_changed_at": "2026-11-22T04:13:51+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10062743",
@@ -82363,15 +82372,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T22:30:55+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-09T08:42:49+01:00",
      "http": 200
     },
     {
      "at": "2026-12-14T11:48:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -82412,7 +82421,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Gf0PYYADxTEIOWswFap9KBYBVBW7jRwDdU-OAjXca1o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENTYxMUY5QTQ3QkFCRTg1RUIwNzMxQjB/FQzI2MDIzMTFCMENFODdBMUI4NkYwQTUyQzUxNjVEQzE4NEM2MjlELnBuZw.png",
   "last_changed_at": "2026-11-22T04:13:51+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10062744",
@@ -82450,15 +82459,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-06T22:30:55+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-09T08:42:49+01:00",
      "http": 200
     },
     {
      "at": "2026-12-14T11:48:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99115,7 +99124,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/tzO3XYm35T7dpk1VFU7InYTTe7Onx-C0Hw08SohS_fs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DQkUyQzM3RDVGRTRDODg3RkJBNUE2NDF/DQUQ0RkVDMUUxRDQ0REYwMzA0OUQwMDBGNzZCRjc2MTc0OTQ2QzQyLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063166",
@@ -99151,15 +99160,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99200,7 +99209,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/1mOcxL_efQNEIrSmzuD9anN28tztdjkerl-ygcB8_RQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zMkY3MERCMEQyOUEyMEQzOTMyQUQ1Mzg/2QzQzRjAwNTc0QjU2RTVDNENDRUYzNDc3MkJCRTZEMTdDMDU5RjRGLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063179",
@@ -99234,15 +99243,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99283,7 +99292,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/CyVzgCZ6ydfFYQaT0VNnqGcSIhqhGY_VMls7Kh15aKo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yRTNFRjY5NTlGMEM5NDA0OEUyM0Q2NTQ/4RTcxQThBNDBGRDREMTgyQTcwNjVGRUE2MjU0M0Y0RjZFOTU0OUU4LnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063180",
@@ -99319,15 +99328,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99368,7 +99377,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/UpSE-BFJRH3G_jo5GMmpSDCgIGhCyWXIVJOTpspSGuo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80NUVCQUJDMjc0MTVGRTU5QkExQkJENEI/yMDY2QTY1RDZGQzBFNzA1MTA2RkEyRjZERjQ5MzAwRUU4MzFGNjlDLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063186",
@@ -99404,15 +99413,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99453,7 +99462,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Qxhe1PxVCX6-IrfSUcla2Y6dWmDOuzLN4CI9U3zr354/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85NEE3QjA4ODgyNUEwOTQ5NUYyMjMyMEY/2QzFEMDFDNjQ0ODBEQkUyMzUxOUZCNUFGODQ4NkNCMkNFOTJGOUE2LnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063187",
@@ -99489,15 +99498,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99538,7 +99547,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/GlWlt8rEA0dI6ALcjZT5zd0OgcZ92g9_ks1peXXD-24/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82MEM3OTNDQUU1Nzc1MTE2OTZCQkVDOUV/DQzY4OUMzMThFM0Y1MTNDOTJCQjYzODkzNDE5Nzc0RDdDMjk4NEI5LnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063193",
@@ -99574,15 +99583,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99623,7 +99632,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/k7u8XxNiD6YZkokuDSd4tBWRSxsxQjw4n0zPAHwmmh4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQzIyNEI4REUxOTY3NEQzNDRBMTQ3OUU/2QjBBMDg1REVERUJEMjJGMTQ0RkRGRUFEREE0NTVBMDlENDUzRDgzLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063200",
@@ -99659,15 +99668,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99708,7 +99717,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/a32lcHL1cMxrFqD6yyH3Am68jGeH5JTgiET5Lv5QFtQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81RTAwMUQ4NkM5NTlDMURFMjcxQzU4M0E/zRjcwRDZGMkM0RkQ4RjNCMUU3QTcyRTlDMUJDODlEN0ZERjk0RTUwLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063201",
@@ -99744,15 +99753,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99793,7 +99802,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/dHiQT5yKMPVNoxDG2yQV3bLMxZFHzDKSIIEZzHuHhjo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNDc0NjJDMjZERTAxMDQ5QTc1MjEwRjQ/3OUI3N0REREUzN0E1NEJBMDYyMTU1MzYxNEQ2QzE4NDZFNUIwMDkxLnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063202",
@@ -99829,15 +99838,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99878,7 +99887,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/pVFH24ntUpicfRExiDBiDBhNd5Qje3dR9P_oUnqW7fw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NjdENjI4QjFFOTlEMTc1NzBFNkRGNDF/EMThCNEM3RENGMEVCMkREMUNBNjgyREY3MTlGOTYxOUNCMERBODZELnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063206",
@@ -99914,15 +99923,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -99963,7 +99972,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/1C7R6IJnHKClYcFlIH2HUGv16QfLx0F0hoK9X9CGz_k/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNTc1RDc1NTY4MzQ2RDg1MTE3RkQ4QjQ/3OTRFQkEyNEU5NjcyNUUwRDIxRDVGODcwMzc3OEExQjU1QTA1OTJELnBuZw.png",
   "last_changed_at": "2026-12-03T04:51:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063207",
@@ -99999,15 +100008,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-08T09:15:30+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-12T13:20:33+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -101211,16 +101220,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/A_oJ_m7CGaI8XPh7YVqeyP0vVPFxHxd6nrC0SntY5ak/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81NjRBMjE1RDkxNjNFNUFDMEY3OTU2Qjk/zRTlBNzdEMUIzRTJGOTEyMEE0RkM3RjM5RTlENTdFNTYyRjFBNEI2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063231",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "420 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 0.42,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -101284,16 +101294,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/_Rk42hI5hsYr4zSUffr9vmncOwZ5oXlL1JV_rM5ter0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82M0Q5NzRCOENGNEFBQkQxNEM3QjUwODJ/DRTkxMDAxODlBMDg3Njk3QjE0ODM1OTdGMTI0MDEzNTlGNTg2NEU3LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063232",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "170 g",
   "personal_relevance": 0.0,
   "promotion_integrity": "unknown",
   "quantity": 0.17,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -101431,16 +101442,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/qyO018SSdUk3fuyYxH1oWB3kPEfy4kMFFhh4zjAMfiQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zRTRFMzQ2MjBCOUFGQzBGQUE2NUI3Njc/3NDYyM0QwMjg4NDEyRTJDNzQ1QjVBODdCOTk3MEM2OUVDNzkxNUU3LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063234",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "300 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.3,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -101502,16 +101514,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/-cXWO-BE94BxTZQfcufZe6t8DiPYugCtrm_Lg5ZeGQI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84NzUwRDQwMUQ0RkI4OTEyMDQ5MzIzMDU/1ODA0RjMzMEExNjQ1QTc3QjU4QTAxNTI0QzZFNjZDMjdFM0YxM0I4LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063236",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "250 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 0.25,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -101814,15 +101827,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/z5QVy3Ehh8w--tnYkcMwnvP3JKw6hlHHLqbQ7nKSYRs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RDUzOTZEMjdCMTdGRDlGMEI0QTRBMTk/1QTY2M0FCNjYwQkEwMkMyRTAwQkJCRTFDQ0YwM0Q0MTI0NDFDRDQ1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063240",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "Pro 100 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -102039,15 +102053,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/2M2B3FmvVLpCEyJDNLd6JDWo2A7nFWBy-mN6A42BoPQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQTA0NzAyRUZDQkRERkExRTkyMUM1REU/4Q0M0NUJCQjAzNjE2MTExNTA0RDhDNzRBNERENDYxNkMzQkJDRjI2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063243",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "Pro 100 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -102197,16 +102212,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/h6z3bCzmshPirR3N2ZieSF7V1wnaQo4M4yYFDNeUQT8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82NUMxMjNGMzhDRDBFNkZEQTI2Mjg1Mjg/5QTQyMTlDNjE5Q0VFNUNEQzE2NDk2NDBERDQ5RDQxMUNENzA1NTAyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063246",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1000 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 1.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -102270,16 +102286,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/Jncalt58jP6rPDw9OJaAC0FbvcNLYhiqNTwEkTHLnic/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zMTczQzVBQjY2N0VERUI3RkE0NUE3MEI/yMTE4QUIzMzVGRTNGNEU3MjEzRTFGNzVDRjY4NTBBQTM3NDU5NkNELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063247",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "4 x 70 g",
   "personal_relevance": 0.0,
   "promotion_integrity": "unknown",
   "quantity": 0.28,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -102421,16 +102438,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/8TI-wONXFQjN2FjAXOMaRqB1PzGqsOrZlyDAsi6MSFI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84MUMyQ0Q3NDhEQjUzNzc2RjQwMTkyRTI/wQkYzRTJBOTlEOUQ4MDdCNkVCRTUzRTdCMDdGNTA1NkI3RUM2NDJELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063249",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "3 x 80 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.24,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -102897,16 +102915,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/2nYzPwcfE0Xq9micYQyW61cjxPNJo1X4Xhd3EEfzIDk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CQUY5Qzc4NEEzNUE3QTlFMzNFMTI1OTE/3MTA5NTE2MUUzNTY1OENCM0QyNzkzNjBERUY3NUNGMTNCMDJGNTAzLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063255",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 185 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.37,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103046,16 +103065,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/ZMvy1haN1aZbh5gjAYBIijJKJn4x6QLGypYDbGzk5yQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yMDMzRUREMjk0NThCOUVDN0U1NUFBRTB/BOTAyNUMxRjlDNTEwRjhCQ0MwOERFN0FFOUU5RURFNTVBNEQwOEQyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063257",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "0,5 l",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.5,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103115,16 +103135,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/XvcSpLA7kJQYw7Skh7R9PnRNEu9eVnaZhpo7-veHz2k/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EMTA5MjkwQzY5RjQ4NDc3ODE2NEQxOEN/EMEZEREI4RkFDMjBFNTM3NEU0MEFDQTVBRjQ3OEM2NzkwRjc2OEVELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063258",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "0,75 l",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.75,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103420,16 +103441,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/13J4D4zL0PdHks_X0oXM9B_VpBQeE86LOf5EMmMnFyk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85NDREQkZCNTIzOTFFMkREQjJFNTlBRUJ/BNEQ3OTIwMkU5NENDREQ3N0VDMEY1Q0Q0M0I0MDE3N0I1MDM5MzUyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063262",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "44 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 3.74,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103491,16 +103513,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/yQMM3yEb0qcnLdJxFa39A_q-AB3pijEXdoDcVyQN0NA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84QUZGRTk2ODA3NTg2NjUzRTlCNjY5OEN/FRDg0MjU3OEExQjdBRTk1MTg1Mjk0RTRDODcwREFGQUVCNkVGQkUyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063263",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "100 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 100.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103562,16 +103585,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/mMcX6ZldexEFA65PNp8EngWRTUTWEKU-N6Ryh1Gq878/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83MURFNTg1NTM1OUE3REZGQkQ1N0JDQTg/zOTAzQzJBQ0ExREI5M0JBMTE2Q0E4RjJBMUQ1RjAyN0NENDM2NjQ2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063264",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 500 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 1.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103633,16 +103657,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/KQy64z5Bd11ScwOEtYGVIcE2EqZXqckzLIsdVxvGfTQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQTZEN0IzQUVFRjNGQ0VDRTYxQTdGMTU/xQTNEOEU1QjUyM0E0M0UzMEE0MjlGMjI1RjA5ODhGNTFGOEE4RDBGLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063265",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "5,5 l",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 5.5,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103704,16 +103729,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/mj04YpV2Gw9xCaRKCjXaMLQ2q_5B0AXkNOHdhxRdo3U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84MjkwNDM5MTEyNTlFOEY2NEFGOUFCRDE/1MkNFNEMzNTM0MzU5OUZGNDJDRDREQTUzNDUyRENCMTUyRkI0ODY1LnBuZw.png",
   "last_changed_at": "2026-12-09T18:56:27+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063266",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2160 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 2.16,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103775,16 +103801,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/f2t8zpNAVounot-v8Rbl3__a596Y2ZhZgY9QVp0-XXw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80NUM1OUEzRTc4OUU4MEVEOTJDNDkyOUI/0Qzc5Mzc3OEJCNzM4QkY0OUIzOTM1QTkxREY0RUYyNUVDQzQxNTQ1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063267",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 400 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.8,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -103846,16 +103873,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/3jUMtFM2B7BKnnbsaBU7lA2Hq7GLJ_HZ8NaU2Yv7reM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yMkUyREY0MkEyQ0VCMzc0NURBMTBDNDB/GOUVDNkI2OENGRjY4QkVCRTBCNjIyMzc3MzcyM0QzQjUxNkZGNTA3LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063268",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "3 x 100 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.3,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104099,16 +104127,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/cHEpVYTaZTApY-lLyoap1LVYkOZon1frSXxYxsJBmh4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMDk5OTM4OUQwMzA2NDRENTVBMUQ1NzE/3QjVGNUZDRUMxQTFCOTc0MTc4NUZBNzRCMzcxNDMzMDBFMDBDMUI3LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063271",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "258 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.258,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104245,16 +104274,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/O7SZIR-sIGWij-SLk_Q4ghx7fLNm6BdbRtrV7xeaCRQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DMzJERjc4NjIwNkU5M0JCNDJBQjUyMUY/4N0VEMUVBRDAyRDg3NjI4MzRDM0ZCQTYwODI4MjFENjBDRjMxQjJDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063273",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "165 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.165,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104316,15 +104346,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/nLwB7fOh0bfSRFpk8sAAQtxKbYPKRxVg9dXrzRwtluU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BQkExNjJFNTNGNjZCODhBRjRCNEJBMTg/2NjdGMDMzRUY1MjM1N0IwRjQ2MjYzRDMwNjQyNkI3RjVBN0Y4N0Q0LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063274",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1 Set",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104386,16 +104417,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/bl3L43ZpPkvan9BLGe6I15EeVHX5dVsTfU-dFEPpaFs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CN0RCRTA4NEQxRjk0MUUwOENBMjhFMzB/DRTFDQUQ3ODg5QTFFNDIwRDBDNUY4NzJFMzU5OTI3OTg4NzkyNDg2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063275",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "12 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 12.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104457,15 +104489,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/mMvrfzEr-YiAb_FfTxvbrzrubNa8YHh8DTw5KBgriow/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83QzFEM0QzM0EzQTQ4MUUwQTY1MDM5RDg/wQTExQzAwNUVEOTNDMTI5MDY4QjVBNTU5QjRFOTdERDI1M0Q4NTA1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063276",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 44 m",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104525,16 +104558,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/vQVuUVZhUATHPPuRgjSTZ6VmVLgAuEp5qlt2U7K-b4Y/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zN0I0OUNFOTNFMzBCMDkyMjI2NTdGQjR/DN0FGMzc5RDZCQzdFODc4OEI4MTU4NzBFQ0ZFNTQyMTY1RDVBOUMxLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063277",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "475 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.475,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104598,15 +104632,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/1DF9nvjcSseUutvmQU7pwFAfiQBIuWksn5kkp6r0lEU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQzA5MjQ3MTlFQ0M4NzYxRkQ1RUI0M0M/zRDA1ODE5MjdBMEJBOEY4NkFDNkIwQkQ1NzhFMjVBQ0YzMzlDQzdFLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063278",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 20 m",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104666,16 +104701,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/orvzkW82LESSPgq4P_7gGBBKebPNV9xFOXVf0_LAd4U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BQ0NBQkI4NEYxNEZFOEFGNDQ1QzVEOUI/3OTk0OERFMzY4MjYxQjQ2RjBENzAwQzBEQ0U1MjNBMjkzOTI0NDhDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063279",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1,38 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 1.38,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -104976,16 +105012,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/QRPaqNL4qWoMRwF5WeZSqmAIBvSgL5SA5GecgSFTkzA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84RjE2MzI0RUJGMUEzRDAyNTU5QzJGNTh/DQTE0NUQ0Nzc0NEQ1NUM5Mzc1RjJBODYyNzNBOUFBMjE1MEYwMTA5LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063283",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "40 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.04,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105047,16 +105084,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/hbwmdneHf0HdW-da40v1Uy86S-MikiHRlCaJF87wq88/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ERDRGOTQ5QzdCMTFGQjFFQkQyNkRGMUM/zNjRCMkM4M0NGRTQ0MEQ4MDFGRDg5N0U3MDdBOUJGMzg2NDE0NDdFLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063284",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "3 x 250 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.75,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105118,15 +105156,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/G7o3HsIKFaT2pf99gwPijfb7Zm4Sdya2q9DbLf_Jim8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CNEIwN0E3NTlEREJCMjk4MTFDRjI2NTF/BMjA0QjdBQjg1RUQ2QzIxNjg1NTY1QzBEQkJGQTRDMkU5NjdGRUNBLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063285",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1 Set",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105186,15 +105225,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/xi_AueyH7juDL57_r8i6oyd_MgglscHJ-vYHT2lR0qQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81QjcyRjE2QkRDNTJCRjcwRTQ5NUY1M0U/yN0M3OTUxMzVBNTlDODk3QkNEODE0QzdEQTZGODJENUQ1ODU0MUU5LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063286",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1 Set",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105254,15 +105294,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/Iiqcw2jkd8kUbk9w6iFWz3TWgpi9y8Gi_hbyyM-q2MI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FMjA5NTREQ0ZBODI5MDk1RDdGMjZCNzI/yMTM5RTAyNjM3MzExOUU5NUEwRjY5OUIzNkM5MDgyQ0Q2MTQ1NTZCLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063287",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1 Set",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105567,16 +105608,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/uPlZbZhubo0SdvKJ4qlKJsaz6Ie_2Ioy-hBe6H0B5qg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wM0Y3M0Q0NTg2NTcyQ0Y1ODUzM0U0QzM/2Qzg2MTIzOEREQjhFNDU5NjVGNDIzQjhDNzFFMkNDRDRCMDZCQzBELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063291",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "17 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 17.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105638,16 +105680,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/RLK1SgTMhCdCM5xez8IK36XbRRHH1cy8Lpm_pWR6d8A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BRjczRURFMEVCQzNDM0VCQTJEREM4Qjk/1NkJGM0EyQTEwNEREREJBOTU0REMxNDVEMEY3Q0Y3RjFDNTIzOUI5LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063292",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "24 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 24.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105709,16 +105752,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/4NjjaIKnSN9--7_0Lm-sieVW-FOMPZaHZ4Jraode9rw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zQUU2NkQ0Q0M5QjcwNDZCNDA1QTJFQzc/2Rjc0RkI4NzBFQzhEOTBFMENGQ0E1Nzg1MEJDRTAyRTc1MDExQUJGLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063293",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "6 x 330 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 1.98,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105780,16 +105824,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/MOw1IQTbv41ck9v2EAHJ7csjmeaYda_SJolGpV9nH4Y/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81Njc5RkZFRUMxMjZCQTc0QjU0N0IwQTM/1RTgxMjA3NkNCRjgyN0MzMjU4NDc0QUNCMkVGMDAxQ0I3MzhFOTI2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063294",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "60 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 5.1,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105851,16 +105896,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/HlbsTRcnMJ_Qtqw38Wa3HBG1QnX95zFjZUKzHtFIm7Q/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83QURDNUNDNENBRTREQzU3NkExMkYzQjU/1QjE0NUY2RTExRUY3MDk5MkU4REI0NkFBNDQwODI5MTE4MUY1NDdDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063295",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 250 g",
   "personal_relevance": 0.85,
   "promotion_integrity": "unknown",
   "quantity": 0.5,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -105924,16 +105970,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/q0BeHFy9ylbCARtDZmg8sLxPH75fFFkVWi-VkTaVedY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GN0RBMDZEQjI0RDExMDBBQzJCOUY5NjI/5NEFEOTBDMUUyMzQ0MUFFRTFGMjZEQzNCRDdCOTUyNzVDQzI5QTlDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063296",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 250 g",
   "personal_relevance": 0.85,
   "promotion_integrity": "unknown",
   "quantity": 0.5,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106084,16 +106131,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/WzgiLR23mCwrZ01PpwHrCqzZytw0qvTXNlTHXwwb1XA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85QjA2NjNERTY3M0UyNjIzNTQyMTRDM0M/0QzdCOUFFQURBMkNDOENFNzg5NjlFQ0NBQ0RDQjM5QkFGQzAwMzI4LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063298",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "380 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 0.38,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106159,16 +106207,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/y_uCXr8sEUCWT5AmZLYuz1zBOZVg-JBlkDrYrgZEzrk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CRkYzMjRFQTE1RjNGMkY2NzdDMjk5RjR/GNUJGMEEzRERBOTQ5MDNFMzMzMzg3OTE2NjEzNTg3MDc3MDUzMkMyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063299",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "80 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 80.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106392,16 +106441,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/Oa-I54DNqufv5oiR2aycUmJXvx0Ubr0DZdcIN2znDZA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BNjZDNTczMzMyRjZFNDZEREYwQjM2OTc/3RTczMjk0NUMzQzhEMUVGNzAzMTNCMTEzNjk1MTE3REQ2NjQ2RjRELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063302",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "0,7 l",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.7,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106463,16 +106513,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/e3SKifp3zEuGSyHux-wduGc3ZqPDkOcHBmds7hqAVy8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80QkIzQjZCRUYzRUM4MDYzMjFBOUU1NjY/5NjZBNTdBRThFRDcxMThDOTVENjlBMTU5ODgxNTM1Q0JFNkEwNkI1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063303",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "400 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.4,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106534,16 +106585,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/HPmmpVdRLIXRQ6URE7TDq5LUeA-3G5cRLT5wnddjRgw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zOTE1RUE2NUQ4OUNENkQwMkU1QTI2NDc/4RTVGRkQwMjgyRDMxMTE0NTc4MDAzQUQ3MkY1M0RBOUYxQTY3ODE5LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063304",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "360 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.36,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106605,16 +106657,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/z3xdikdHUJ6tvolYKzUjH3hplIs7KqULTN5acipDv-4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yRUExMzM1MzVCNDVERDI1OTIyODk1RjR/BMTg4QTRCOTJDN0NFMzhDODZBNEExN0ZDRDVCMjI3N0ZGQjk4OTlBLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063305",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "60 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 5.1,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106676,16 +106729,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/2XTQH0V1EaAkki_v6evkqNMHsZ1vI-DXgplhk_ZzemY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CNEY0RDUwQUE4QjZFQjM1Mzk3Mjg5QzA/yNzU3RkU5QTJDQzFGN0NDNDY4NTdBNjI2RjE0QUU0NzAwNTQyN0IzLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063306",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "90 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.09,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106749,16 +106803,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/mkynkoefso9MPxFhCqLnoWknyHqb60VnfwJvLeoFy1Y/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQzQ4RkM4MUI5NEU4Q0I0OTVGNDcyRkQ/3NEQyMUJBQ0ZENDMzRDdBODAzQTU1QTE5RTcxNzI4RUFFN0YzNzI0LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063307",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "5 x 35 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.175,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106820,16 +106875,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/e0U1XegxnL82DJL-641sRxXtlCUZPG7mP8rzMdaN9Wc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BREU4ODhBRTkwM0VENjhDQ0Q5NDdGNzg/yMzdFNTcxQTJEODQwRTRBODkxMEY4NzFFNjA4RjQ5MzhCM0I3NDkwLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063308",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "0,5 l",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.5,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106890,16 +106946,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/WaRbz9Y6GoN_Ul0NgqUFb6v4Pl4chxnPOBu7FFFbNAw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNjQ3RkNENzBFOURDMDU3QUY5QjNBRDc/3NTI2RjJBQUUwOTAwREJBMjY3NzVBNTVFMjcyRUU0OUIzMjMwMERBLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063309",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "370 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.37,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -106961,16 +107018,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/pcCwuql2xVvQhg2Zu6-qFTUXObjbNnjsWnW-kkON7Lo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xNkE2NDU1RjI5RUFGMDFEQjJCMDEwMTF/BRTc2REI1RjIzNzZGMkM4NjBCOEY5M0I4NzM0Mzg5NzREOTQ5NTdCLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063310",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "60 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 5.1,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107032,16 +107090,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/4FEHWCsDGlcrdjirbyL24juj4hPhWFtnbYqNvSIUSx8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wOUE3NkNGOTQ2OUQwNEZFRDE1MERBMjd/BQ0JGRTI5MjgzMzRCREI4QjkzNjEwNDVDNjhGODY3MjQ1MEZDQURFLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063311",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "80 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 6.8,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107103,16 +107162,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/0hBhQ9vc8ZVbCs9UtwZdl1c7YqGMJId_Jo80n8I2Rbk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81MzMwODI1MDRFM0FBRDIwRTE4OUY2MTA/0QjE4REJENTBGMzc0N0I2NUY1ODVGNEI0MzYwNUM5QzBFQzg3MEQ5LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063312",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "24 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 2.04,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107174,16 +107234,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/COlNQ692kxfwKSFw-3p_fkF9cxg6qzJWl4s9IgiPZ4Q/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zQjYxRDFFRjNEMjAwQjE4RTZGODA5MUE/2RUExOTQ4NzNGN0Y3M0VCMzIwMzI2MjBFOTlENjUyMTNCMjgzMkU4LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063313",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "80 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 6.8,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107245,16 +107306,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/UzTlIvAN9koTg_TYGUKlisynu1uYSyplQIaa2jUD4D0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80MzMxMTQwREEzM0FDQkZDMDE1NjY4Mjl/BMDMzNTUwRkYxRDY5MjBBNTI5RkQ4MTE2OUJCRjA3MjhBMzk3ODIyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063314",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 25 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 25.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107316,16 +107378,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/OYHW1hWXRqLNWKW89j92A8MipgPANSSDl762oC2BEEM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNEJDNDg4QUZENjNFNjFERTE2NzE1RkF/ENTAyQ0JEODkwNkI3MDE3MUU0RDg5Q0EyODk2QkM5MzkxRjZBRUI2LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063315",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "450 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.45,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107389,16 +107452,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/gPR6nochclOnukIiiijWnerL4AORzWwQfJYLG2uoMVs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84OERBNTQ2MURCMjJGRjAxQkRGQ0YwNUF/DQjAxMjFCQTAzRkZGM0M3QkFCNTJFNkE2Qjc4MDkwQzBFRDkyMUZELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063316",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "24 x 85 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 2.04,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107460,15 +107524,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/OE-1xWy2U1-zI4lYIfp3wh8H6md8EJCFus1mRNMfTig/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83MTU0MEFBN0JDOUEwRUM0ODMxRDc2REI/wMjIwOTYxMDZDNjY0RTIyMkM0RENBOERFQUYzMEMwNUFBMkI4NTQ1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063317",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "Pro 1 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107530,16 +107595,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/89lZhqnd-LbTQR7-D8W2PovH1D2dYXi8w4SgGiZP1us/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yMzhDOEQ3M0M4MzZGNDY3MTc5NUIyMjJ/BQjQyRjUzMzhDMTUxRDZGMDA2ODIyMDIzQzIzNEQ3MDhEQzc2QzU1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063318",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "55 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.055,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107601,16 +107667,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/FtgR6Obbj1vbIGItQJSMgbtnFo40P8ugujjr7-zLbnk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RUNGRTA4M0I4NjAwNkU2MjFBRDkxNzM/4OUI5Q0VEQkFDMTUxOUFENTE5NjgwOEZERDQzNDUwRjc2NEFFMDgyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063319",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "10 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 10.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107672,16 +107739,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/rwtXZgtc2xaHTzpiSj4LUIdfbNUoNCUyj31H_1fj69Y/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zNEFCODBCMzFCN0YxQUU4NTk4M0U2NUE/1QUU3MUQ0NTlENkZDOUZBMUExNENDNjMzRjI1RTQyQjg4MDkzNURCLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063320",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "55 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.055,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107743,15 +107811,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/Z6uG1udAZ8_WZ0hf7qd6kiJC6gpogsCf9izqRat-2Zg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GQjBGNTJGRTU5NjExMTdDMkNCMzFBRDQ/0OTA0NENGQTc3OEYzODE4NERCQjEwNEU1QjFGQzZENTNDMkVCNEVFLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063322",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "Pro 1 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107813,15 +107882,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/-UkcLaPUUCZ8S4mopBFNsRx26fHB4wN6hfZZNZFUWi0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81RUZFNUU5RDk5NUMxRjAyN0ZDOTFGNEU/4RTYzQ0U5MzE0QkUzODM4MEFBODVFQjJEMTNBRjZFMzgzMUNDNEQ0LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063323",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "Pro 1 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107883,16 +107953,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/gixxBxkU-nWAvY_Dg8AgQm0m_I_wUddtF09_k_NCM64/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85MjYxNkJBREM4OEVENkY1MjMwMTc1OTF/FOUUwQUNGQTNFRUY1QUY5Q0YyQTIwRDM4MDQ0OTNBOUQ4MDFBQUIxLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063324",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "10 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 10.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -107954,16 +108025,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/FczpRUAzY_GN7Jf9vsU9wBxxeW44mqCYni2a489nXkg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wMTkyMDgyQjBBRjQ3MDIyOTA5ODQ4RkR/EMjEzMkQ0MjE4NzJCNDc3MDFFOUJDNkEzNDA4RTlCNkIxNEFFMDU4LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063325",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "10 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 10.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108025,16 +108097,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/GjQjhJZN5ATqX7la9PzmING3S5Y9sVedo8qh5VjJj20/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83MEZFNDcxOERFNUNFNzlEQjY4RTk4QTl/FODQxMkFFNkZFNUQ0NzU1RTJBMTQ5OTM5MUNBMEEzQ0M0ODgxODVBLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063326",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "10 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 10.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108096,16 +108169,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/ThEmi4iu_Suq73pf-wMQMqcXWJhwt5-QX8SvpCabvok/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80MTZFNDU0QzU4Mjk4RkYxMkVENDlBRjY/xQjQyRDA5MENEQzlBMTgwMzY0MTFFRjNERjFBMEUwMDNBNUJEN0ZDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063327",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "7,8 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 7.8,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108242,16 +108316,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/bp98FtNGt-5_0p0Dxia1vnkH6MyQXeYgArL6D6-MA84/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNzFDRkNENTM3NzMwNUU1RkRDQTE0ODc/2QjM0Nzc5RTFCM0Y4RkQ5QTY1NUQyMTE4ODQ2NzE2NEQwRUYyMDc1LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063329",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "7,8 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 7.8,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108313,16 +108388,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/2xOwDb1hc0aoHkq1T73HpXoZpHz2skm8phYN_tT0UKo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80NkU3MDBFM0FDNjk0OEY4MkM2QjA1QkU/0NkI5NjFCNjdDOUUxNUQzMzcyMjFCREQwQTMzRDhCMDIzM0JFQjQwLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063330",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "50 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 50.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108384,16 +108460,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/SY8q84Oz8Bg0aGyUFDcJm7pJ8vAXZahkttQAkUSe6uQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85MzdGQTk0OTc5ODQ1OTlFNTFEMjA0MkJ/BNDlDNEIxRjczNDZGN0I3MDg5NTEyODIyOEVGRTNGRTdERjQ3MzAyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063331",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "50 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 50.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108542,16 +108619,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/a9eW0Mp5sVuopuxkv8PXDR8ns1TwWtwVsHJrs8fSSVg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xMkQ1RDU5RkU1QUY0RjQ1QUU3MzM5ODJ/CRDRDNTU2MkRGMTFBNDY2Q0Q3MkMyRURBRjdBNTE3MDY5NzEyNjczLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063333",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "80 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.08,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108613,16 +108691,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/4R1zY1OqevgI5h5sCC8tN3ua-H-w-ffWd4TvXCzX9Zc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81RTU5NEUxMjUzQTdBQzFBMEM0Q0U4RDk/5OTlFREZBRTQwQzVFNjIwNUUxMjk2MThFRDkxOTlFRDNFQjkzRjM0LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063334",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "130 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.13,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108684,16 +108763,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/yO4YrOSIUSRyxhb_ksN7BEoLKgVkCg8EwfDpqzoaDR4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84REI0MjhDMEU5OTk2MkMzREUzQjYxNkR/GMTkyNDdDNDkxQTZDODQxRTZBREU2MTBEMUUyNTZBQjdFMzUwN0UyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063335",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "300 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 0.3,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108921,16 +109001,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/UfB7lvsQewe_oUP_qbOtMu3cADvxDhPtiisY2w0dHcI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMDk0NDM2RDFDOUJEMzJBNUI3RUE2MEI/3MTZDNzZGMjhBN0UzMTc1Qzg3Qjk5Njg3MTkwQzI0MkQ1OEI4Q0E4LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063338",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "4 ml",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.004,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -108992,16 +109073,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/zNyjhLVIa9iuzXJyLRvsdN-HMUSNiLBfH3Ykt69oyZc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EQzUwNzJFMDk0NENBM0IwQzFBNEI3NDF/FMDEyMzMyQTQ1MkMxOUMzN0Q5RkM3QkI4RTkxOTQxMTQ3RTYyRTEyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063339",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "80 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.08,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109063,16 +109145,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/9v8aPBWsfX4Crz40BHu0m3dw1CujR6UsidIGS2yTxS8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CQUFCQzAyNTlEMUNCQUM1NEU1QUNDNDV/DNENENjIwQjc0QkQ2NjI5NDU0QTU2NzA5N0M5ODhFMDEyRTNFQjgxLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063340",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "420 g (Abtropfgewicht)",
   "personal_relevance": 0.85,
   "promotion_integrity": "unknown",
   "quantity": 0.42,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109375,16 +109458,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/ohCkcHf2Knmaruk31t2wKRhmi9UYdmt-Hto19trvyWg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BOERDNjk3Q0U3NDQ4REQwQTU1QUMzRkE/4QTMyRkEyMDM5NjIxRDcxRTVGREZBQTlCNEFFOUFBRDExQzQ2NzEyLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063344",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "300 g",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 0.3,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109447,16 +109531,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/AAmywguSeoPRWwjCPhBuBnf-3t0635xha-fehJNStDw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81NTMyNjBDODFDOUMzQkJCNzAwMTFFNzJ/GNTg1QTJFMkY3RjkwNDI5N0VCNTUwMDYzREM1NzJCNzBDQTA2RjQ3LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063345",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "10 x 1 kg",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 10.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109606,15 +109691,16 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/QVK6PN3d7IpeN_B1M1e3M_O4lot3mhkS8T8ZwFainvg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85REZDNEU2RTlCRUMwQkZFMjFFNkRBNzE/5MDgzMzI0MDk4ODZGMkRGNTM5Njk0MjlBNTg5NzRGMDREOThFQjhELnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063347",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "1 Set",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109676,16 +109762,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/aX6xVnpShoX0WjPDvtZpGQfLKeKgdP9vCndPOllLsqY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xRTAwNEI2NDgxRTNDQkMyNkFGQkNGMjR/CMzA1OUZDNkQ4RTgzRkE4M0U4RjA1MUQzQkU5MDIwQzgxQzlENDkwLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063348",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "4 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 4.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109747,16 +109834,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/leSOKI1C7IvlG8PCGd9aHbnd22kJd-VRmQW_KkAAH6I/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMEZDNDBFMDY1RDM2MjAzOUMxMjhGQUM/5MzQyRDhFRTQxMEZCMjQ5QUNDREE0NUY4RUU3NzUyNEMzMjFFM0JCLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063349",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "12 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 12.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109818,16 +109906,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/yeX_9yi_2s4wjTsSvB36wuYLZ8NwQs3t9qqjmKvXP-M/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GQUIzMDMyNjY5QzZGOEEyNUEyQThFN0Q/0Mzg1MTAxMTlBMTc2RDhCMUIyNTk5RDZBRTRCNDA3MEU5MzdFRkQzLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063350",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "12 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 12.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109889,16 +109978,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/s0lfZPemOzu-T1EKlAMYSd7Pm3WKFkW71lQOYYd2ekY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zOTlGOTJFNDZCRDIyRDNENkMzQkZGQUF/DNzg3MUU0RUI5MjREOUQ2QTY3RTBFRjQ1OTkyNkI4MkRCQUQzREZDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063351",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "990 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.99,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -109960,16 +110050,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/K0y_62DAUdGOQDiU4t0PxRUP9uHcUy_srvPPCJirki8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80RDhGNkQ1Mzg5NjYwN0YwQ0Y0NkYxNkI/zRjczM0VDMTQ1Njg1OEI1ODVENUU0MkRBQzVDMjkwMjc0RTNCNkI0LnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063352",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "3 x 120 Stück",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 120.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110031,16 +110122,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/VkaW9qhlsuGA523i9UmP5PaNeAOZXdqgcT0iQ5GSBek/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80N0RGQTVEQUUzQzU4OTc1OEQ2MDA4Qzc/xMEY4NjAyMUM1MzYzMkNGMzZENkU0QURCMzA0NDJCQzk4MDg2RURGLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063353",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "780 Blatt",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 780.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110100,16 +110192,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/IkMQldUGErhv_nwakQDtmTWoVykgN3Q_XojC_qZbc9g/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNDlCQzI3NDE4MUU3OTEzMkYzRDk1NkI/5OUUwNjM4RUZBN0YyMkU0QzE0OTFDRjlFRDRFQzM3NDFDNUVFQUYwLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063354",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "50 g",
   "personal_relevance": 0.8,
   "promotion_integrity": "unknown",
   "quantity": 0.05,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110171,16 +110264,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/qi9wTDtR3z60F0KoC6XGqwxtw6p2ogHvMceuyeLxAMY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CN0QxNUVDMzgwNDI3NzE3NTMxNzc4QUF/EM0Y1ODc2MUUwODA0ODBEMzg1MTMzODkxMDhFNUE1RTA3MkUxMTdDLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063365",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "6 x 1 l",
   "personal_relevance": 1.0,
   "promotion_integrity": "unknown",
   "quantity": 6.0,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110332,16 +110426,17 @@
   "image_url": "https://imgproxy-retcat.assets.schwarz/RsFkzrrO01zYIGA_ipPVOyLeQj2aH54NScNxQz5ijeM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83QTdCNDNDNkNFMkFFOUVBODE1QTEwNkJ/CMEI5MzNFRDY5QzI4QTZGQTk4MDZBRUE5M0RENDVDMTE0RTUyRDRGLnBuZw.png",
   "last_changed_at": "2026-12-06T04:59:14+01:00",
   "last_seen_at": "2026-12-16T23:47:13+01:00",
-  "lifecycle": "ACTIVE",
+  "lifecycle": "REMOVED",
   "merchant": "Lidl",
   "merchant_sku": "10063367",
-  "missing_scans": 1,
+  "missing_scans": 2,
   "net_savings": null,
   "offer_type": "weekly_promotion",
   "package_size": "2 x 370 g",
   "personal_relevance": 0.65,
   "promotion_integrity": "unknown",
   "quantity": 0.74,
+  "removed_at": "2026-12-17T18:13:52+01:00",
   "score_components": [
    [
     "aucune référence vérifiable",
@@ -110587,7 +110682,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/bc8-NbnqWn6odpE5ek_DdF02RofgDml8bD5p_dOH_w0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wM0EyMzRCMTRCNjE4MEMzQTA1NjRFQjJ/EMTYzODJEMDk5QTI0NTA5NURFNkQ4NTc2NDg2MTYzOEJERjNFNzE0LnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063487",
@@ -110629,6 +110724,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -110668,7 +110767,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/MYWhhq1eNmhpNH-uFhbaqXa7o6sFtegAQDgC9DJ0Viw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DMjBCRkUwM0QxM0M2QjgzNjBBNzUzOUU/5M0YzREE0OUJDMEQxRDQ3OUQ4MTJGNjIyMzI1NTNBMTRBRTE0MTIzLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063496",
@@ -110710,6 +110809,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -110749,7 +110852,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/D5PGNxkWjf8pCwSj1SbgS92tPSR9pW4QlboMU4-1yQI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNzAxNTFFODk2OEIwMjc5QjlCMjU2M0R/GNjlGQjA1MDQ1QjAxOTM3MUMyQUI2RjA5RURCNDA4RTk0M0RBMzgzLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063502",
@@ -110791,6 +110894,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -110830,7 +110937,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/7WBPk2soUHXQEn5eBNCkEAd-ItJUN4c8VhfdXUub1p0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQkVERjI0NkVEMTFBNEJERUVCRDMyNzc/5NDA2NkFBNDk3RDczOEQ2QTJDRTJBOEIzREY1QjdEODY5MTZBMjgzLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063504",
@@ -110872,6 +110979,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -110911,7 +111022,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/wgpMk8GOVpOP19ccXTsXStiriT-3vNHr9BQjVCjYR9U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84RjE3NzlENEVCN0I3NEE2QTZFNzY5RTY/xNzUyQjVFQkIxNTc0RDE0RTMwRUI4QzNBQUQ4NTYwRjc4RDA4MEQ3LnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063505",
@@ -110953,6 +111064,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -110992,7 +111107,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/B_oX8ez8rqYk6NaF0WG6oy-rXjPultS2r7-ytiRcP1Q/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zODY2QzBDRkYwQzA0MDdBQTJBQUNBODM/1Q0RCRTRFOUE1OEFCNTVBRkJEQjk2MzZFRTYxNjZDRTZCRTVBNzZBLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063507",
@@ -111034,6 +111149,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111073,7 +111192,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/EvMM8b-WJlXQ8mLOM_vz_rtacoh6DdTVMgaPDBoV2Z0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DQTFFMkM2NUNBRTc5RDZGRUE2OEZEODQ/3QzNBQ0YwNEZFNkUwQzcxRjA1N0Q2MkUzMzY2OTE0NjAwNDg1RjAwLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063508",
@@ -111115,6 +111234,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111154,7 +111277,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/O_CMlxqHZVeOkVeEnQJE8lXkJB-g3eGLiEdh5g_U4sY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNDU0RkRBQzg3MUI5QUEyMTY4QUI0NjF/CQzRCMjc2ODI1QkUyQUNCQTY5RDI4MTdDMkQ1QTJGNjE3Q0FEOERCLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063515",
@@ -111196,6 +111319,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111235,7 +111362,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/wGx6Gtcvd0weJiw_r3PjTmNTZcsNk3lg8vCiuf-cY3M/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80RkFDRjJGMEFCMjNFNEFBMUIwOUU5RjE/wMzdCNTI5MzZCMTJGMDk4QTU5NDQ5Q0Y3MUVFMjE0OTc2RTEyMDM4LnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063526",
@@ -111277,6 +111404,10 @@
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111316,7 +111447,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/w6MK-VNYg4FDGhqgzY-4qtZ0Vgz2j5IvF_klLepQ0d4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82RTUxNDhEQUZFQTk3QTc1MzMzMEFGRjF/CODZFRTI3NjEyRkUyNkYzOUVDREJGQTg3NUY4NjJENTYzREFFQzNCLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063527",
@@ -111358,6 +111489,10 @@
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111397,7 +111532,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/oD9XGc7rk3lDAFooNt_85MrnkEL6Z2BTzfcKx_9xB0A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wMTI3Qjc1OUE0OTAxRTBFREE3MTM2RUI/5MDdCNkU3RjExMEY4NTAwOTMyNDBEMEZDQkQzRUI1QjYyQzY3MDU4LnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063531",
@@ -111439,6 +111574,10 @@
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111478,7 +111617,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/pep9L75wODkP04WrH3WfH_nwfg6NAdrGZy09Fr44wR4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xRUY0NUQyNjk0MEI2NURCQUE3QzM4Rjc/5NzA5NUI3QzU0RTY0RTRFNzU2NDAwREU5RTFDNjgxNEJDNEVBMDcwLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063538",
@@ -111517,6 +111656,10 @@
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -111557,7 +111700,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/gFmQV99tKdKfjfMX9D8zgq071vXJZVDezqrqPMdP-EA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BRjdDRDk2QUNGNUY0QTVEQkQ2MDdFRDM/zOTcyM0I5OEU0NTI3MTYwQUY4MEMzREM4NDBCN0EwRjk3NzA3OEI4LnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063573",
@@ -111593,15 +111736,15 @@
   "verify": {
    "checks": [
     {
-     "at": "2026-12-10T12:18:34+01:00",
-     "http": 200
-    },
-    {
      "at": "2026-12-11T01:43:35+01:00",
      "http": 200
     },
     {
      "at": "2026-12-16T16:25:17+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -111642,7 +111785,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/w1P2L766T1ArxLtlF9JbfLximto6eHgDGEDwlzzzZaM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83REM3RkIxNkY1RDgzOTQyNjYyMUU5RkV/GRTBERjdCRTkyNzQyQTQ2OUY3MDA2RUQ3OTBFNjRENTVCQUJCQjZDLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063586",
@@ -111684,6 +111827,10 @@
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111722,7 +111869,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Eo2Wxcnb8JnRso1F2d2uOcl9jsI__9cmAk9MxxX1NkU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNkU0NTgyNzhBNjVERjE1NkFEQTMxQTE/1RUQ4OUM5RkZDQkQ1ODA4MjUxRjRDMzlFN0VDMjVEMDM2RTFFMkQzLnBuZw.png",
   "last_changed_at": "2026-12-10T08:38:48+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063589",
@@ -111764,6 +111911,10 @@
     {
      "at": "2026-12-16T16:25:17+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -111792,7 +111943,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/qC-S_CcieGn1aCDUvojhZbRh_8WeGRKCngqDvhY9PK4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNzUyOEJFNzExOTJDRUI5RUU2OEVENEI/4NkI4RjY4NEFDODhGNzJDNjA5RDlFQTlENDc1QzVCMjE1RDNBNTc4LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063592",
@@ -111831,10 +111982,15 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   },
   "watchlists": [
+   "Poulet ≤ 12 CHF/kg",
    "Poulet ≤ 12 CHF/kg",
    "Poulet ≤ 12 CHF/kg",
    "Poulet ≤ 12 CHF/kg",
@@ -111880,7 +112036,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/g1Yv9sq3XU0NY9FFgE5rniFp1izgk_V8y4eoAYV4BaU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xRjlCRkY0RDU1MTQ5QzJGMzMwQkJBMDJ/FODc2RTJGODMyRThERkM1OEEzRjhDNDI1M0YxRkY5MUM4RUQyOUJBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063593",
@@ -111924,8 +112080,17 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 404,
+     "redirect": "https://www.lidl.ch/"
     }
-   ]
+   ],
+   "code": "T_GONE_404_PENDING",
+   "ok_streak": 0,
+   "since": "2026-12-17T18:13:52+01:00",
+   "state": "SUSPECT"
   }
  },
  "lidl:10063594": {
@@ -111963,7 +112128,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/g1Yv9sq3XU0NY9FFgE5rniFp1izgk_V8y4eoAYV4BaU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xRjlCRkY0RDU1MTQ5QzJGMzMwQkJBMDJ/FODc2RTJGODMyRThERkM1OEEzRjhDNDI1M0YxRkY5MUM4RUQyOUJBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063594",
@@ -112009,6 +112174,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112043,7 +112212,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KqIqjYKkicflsZJXpRbyFJr8vkXsR0KJh9OflRs2ADo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xOERBNzNCQUUwQTFDNTgzNzQ2MTI1Qjk/3MTg0NDY0MDhFQkYxOUQ2NkEyQ0I4QzE5NzA1MEU0M0EyQjczQTFBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063595",
@@ -112082,6 +112251,10 @@
     },
     {
      "at": "2026-12-17T04:17:34+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -112122,7 +112295,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KqIqjYKkicflsZJXpRbyFJr8vkXsR0KJh9OflRs2ADo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xOERBNzNCQUUwQTFDNTgzNzQ2MTI1Qjk/3MTg0NDY0MDhFQkYxOUQ2NkEyQ0I4QzE5NzA1MEU0M0EyQjczQTFBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063596",
@@ -112165,6 +112338,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112195,7 +112372,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/tPgyejwSxqUI-VZQWYvTI6VCmkcrux_obHS-Arz1abQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BNDkzRTFCM0Y5NjdDN0M5QTBEMkJCNzI/1RjZBMjY3REQ0N0NCMkZFRUVDQTA0RTY1NDQ1MkJCODVFREVDQ0ZCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063597",
@@ -112235,6 +112412,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112265,7 +112446,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Mjl8HtCcVckNaPa4B2c8MxCui1B2PuKMiBNEplT5Gow/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zRDcwRkZCRjkxMTdBODg3QUQzOTFCRkQ/5NUY2Q0E1RjIxOEM0NkIyREMwQjkyOURDNzdBMzg0QzQyMEQxQTczLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063598",
@@ -112304,6 +112485,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112338,7 +112523,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/07pl3nzN4IBx5z5Q25RDt0k3uh-bSgqIIabOY6CLwTE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81NTM2MjM4ODAxNjVDQTk0QjM2NjI3NjE/2N0Q2RTI2NEMyNkNGMDg3NUQ5MkExQkE3NTk0NjhEMDAxNjZBQzg1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063599",
@@ -112380,6 +112565,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112419,7 +112608,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/07pl3nzN4IBx5z5Q25RDt0k3uh-bSgqIIabOY6CLwTE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81NTM2MjM4ODAxNjVDQTk0QjM2NjI3NjE/2N0Q2RTI2NEMyNkNGMDg3NUQ5MkExQkE3NTk0NjhEMDAxNjZBQzg1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063600",
@@ -112463,6 +112652,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112501,7 +112694,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/msEWGVCbObTAfkedsYHYw0VR51HOUCet4mF8uL6K49c/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNDY4MEUwMDU4QUUwNEMzN0VBRTU3NUY/2QUIxNzY5MDczQ0Q0QzU4OUU3MEM2MDc0NDUxQUVDNUJGMkI5MDQ1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063604",
@@ -112543,6 +112736,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112576,7 +112773,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/8zaoWFRIzyQnrqH5SCCSpzvNTYQ_rv3WfTl5gEJKq_M/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81M0ZCRDlFNkJDMjZBNzYzRUE1N0JCNUV/DREEzOEU2QzlCNDNGOTFDRUQyQzdCQzU1QzM1Qzg5ODM4NzlDNDVCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063605",
@@ -112617,6 +112814,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112655,7 +112856,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/8zaoWFRIzyQnrqH5SCCSpzvNTYQ_rv3WfTl5gEJKq_M/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81M0ZCRDlFNkJDMjZBNzYzRUE1N0JCNUV/DREEzOEU2QzlCNDNGOTFDRUQyQzdCQzU1QzM1Qzg5ODM4NzlDNDVCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063606",
@@ -112698,6 +112899,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112731,7 +112936,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/DeLND49y4SBUwAzqesO5K0wNx6mfGIoC70mQ20yqAAA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RDE1ODNBREZEOUEwOEVCODhGQ0M3QjA/0MDJCODhENDcyNjZBMTJBMkU1QTcwRjZDMzRBMDFEMEY3QjAzM0FELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063607",
@@ -112772,6 +112977,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112810,7 +113019,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/DeLND49y4SBUwAzqesO5K0wNx6mfGIoC70mQ20yqAAA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RDE1ODNBREZEOUEwOEVCODhGQ0M3QjA/0MDJCODhENDcyNjZBMTJBMkU1QTcwRjZDMzRBMDFEMEY3QjAzM0FELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063608",
@@ -112853,6 +113062,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112886,7 +113099,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/IT1HcAAETwTX_rryff10BQ9sCo7OwcP3KcvZp8ELfGU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wQjNENjkzMzFBM0MzOUFBQzM1MDU5M0N/FMENDQTZBQkE3NkZCNUVGNkE5QzZDMEVBQzg1QjRBNTQ1NENDRkVGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063609",
@@ -112928,6 +113141,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -112966,7 +113183,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/IT1HcAAETwTX_rryff10BQ9sCo7OwcP3KcvZp8ELfGU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wQjNENjkzMzFBM0MzOUFBQzM1MDU5M0N/FMENDQTZBQkE3NkZCNUVGNkE5QzZDMEVBQzg1QjRBNTQ1NENDRkVGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063610",
@@ -113010,6 +113227,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113040,7 +113261,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/jMtlPc_OFjM6c4rkP12s07qri8bBPqLEvqnTpALpOkU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83QzEzQjVFNUU0QjNFNjVBMEQzQzY1NjU/4NjY5NEExOERCMzlDQzJDMERGMTRBN0VGQ0QxNUEzMzJDN0ExOUE3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063611",
@@ -113082,6 +113303,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113113,7 +113338,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/6KclfO5AG406m7IazSNrzERgrl594K-PhLPYiTRK2Y8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EMEY0RUEzNUEyMzQzREREQTY5QzI4RDE/xRTE4Nzk1MjlDNzE0M0FGRTdGNkE0RkQ0MUM0QkM1OUM2QjJCQ0JGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063612",
@@ -113154,6 +113379,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113184,7 +113413,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/usMqsNNzvIe1YO2tkgH6NnoiapT4J6h9l3ZuOlDvcMo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNzlCMTAxOTE5QTczNzJEMzM0QjRDRkN/GRkRDMjAyMUFFNTlBNkMyMTgwQ0MxNkI1MjE1QUQ5QTlEMzM0Q0M1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063613",
@@ -113226,6 +113455,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113255,7 +113488,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/MRKfsp9rIqjryLmE-ZIdzQrubZWEurplttWeX9czfuQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNjJBNzdCQzg0QzUwQUNCQkNGRjYzOUE/5NDU2OUIxNjREMDE4RTZEQjA1OUYwMDNFQkJDRTIzMUYyRUU2QjEzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063614",
@@ -113292,6 +113525,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113321,7 +113558,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/DQ7rN_Ex8hhUFgXDRzaYpkXvqI1YQkSqgG6iofh3YvE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQTMwQ0VFQUZEQjg5MDRBMkJDRURGQzJ/EMzZGRjYzRDhEOEJGNTdENzdFMTBEOTZFQ0Y0OTI0RkFGQ0M4M0M2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063615",
@@ -113360,6 +113597,10 @@
     {
      "at": "2026-12-17T04:17:34+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -113390,7 +113631,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/OpLKROlx2jI9f7TRT3CTMwYbfMXnJpSefKHv8V1xM1o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85OTc5NjQxRUQ0QjM0Rjg4OUY2Q0JDNkQ/yNUM5OTNFRUYzNTFERkRBOTNGRkVGNjdDOUYxMDMzRjAzMDRGRDYwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063616",
@@ -113457,7 +113698,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/gkyU--c0cmdw6pgH4U7lAnB0JhXaHFHAZE-vCq1PNPM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wODBERDFCODAyRTgxQjFEOTE1NDNFRjh/FRjY4Mjc2NDNFREM5MDc3REU0RjdENDIxRUVCNEQ0OUY0QkIyODRELnBuZw.png",
   "last_changed_at": "2026-12-15T06:42:29+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063617",
@@ -113536,7 +113777,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/YKFRLMs8UEuMq_KBJvAgdNQrhu0e-daVfzcD48AyUWo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84RUQ4NUZEODMxODlENTc3M0Y3NUZBMzl/GQjA2N0QxQzhEOEM0QTdFODIzMkRDQjJEMjRFQUM2QUE4QUE5RDU5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063618",
@@ -113612,7 +113853,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/wpaUehGp6mpSdHbA-GGtGPNWNb0mf0ZXdAfqVUg5g8E/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CQ0RENjMwMTFERkY5ODFDRjAzMTY0NkY/3MDg0QTg0MEM0OEU0NUIyOEREOUQ2MzlDQTA5QTE1MjRDNjJCM0I2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063619",
@@ -113686,7 +113927,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/sSOzqxwV6ixiEfOXuszF6a9NqhON5-L1Gw3nQtiXFes/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BOEMwRjE1NkU4NDBCNEJDNzg4Mzk3RTI/3OUI1NUNFMjYwMzNFOEExNUY5QkZGN0MwODZBRjA0REZCQjdDNTE5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063620",
@@ -113756,7 +113997,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/SJkCYnBhuULSBMVei_W7Z-UJ28dSkusU9tJEKVasOso/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNzhEMTE2QUEyMTQ3MEVCNzMzN0EzNEM/3NEE0NDMzOTEzNjQ4Nzk4RTYzRUQyQTQ1NTJFMDAxRkUwQzc0ODQxLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063621",
@@ -113825,7 +114066,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/oIyGsYtLpYdAGvaYNB8V3x5qB5VlzIyKyv1KwDc8KWM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EMTRCMzlFNERCN0VBNTk3NEVGOTk1NTQ/yRTM1MDlCNjBDOUVERkQwMzcyMjI3RDU4NTUyQjQ3RDVBODlFNzkzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063622",
@@ -113894,7 +114135,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/6MWCPGXkTVUhx7OE8FPXhDNO3oDVKOsMDHCHSPT2v6o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wQkE1MzQyRjMwMDU2MzZGRDUzOUEwODB/GMDA1NjQ2MTY0MDcyRUM2N0Q4MTdBNDc4M0VGMzg1MjRCMkZBNjc3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063623",
@@ -113974,7 +114215,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/sCtW_nGE7UAm7cGf3t0aWMTa5KjuXlymsXwaCYJzn1w/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FMjI0RDAyNkVFQUU2QzQ0QzUwODNGNUI/0QjEyRjA1NUM5RTgzN0QxQkVFNEZDMDc1REJEMjY1N0YzNjI1QzgxLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063624",
@@ -114046,7 +114287,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/ZA7fXm_0E8yHoS8sOmPtUmpvirYh3VCSb5b8wInPSJQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81MEFBQzkzRTk4NjAwRUNDNkEyRDlDMjg/1NDQyQzZDMjYzRDQ0NUY5QjBEMTFCNUM5ODg3RkYyN0VDMkVDNzYzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063625",
@@ -114116,7 +114357,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/3Dqjm69DL-zuL-hli8bpLG4xfKd2MzOqFiOF33hGCTs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84Q0EwNkIwNDQyMjg0QUNDM0ZEN0QxRUE/wRTU2REE3MDFERjBFQTU0Njc2QjZEMTdCMDg3Rjk0QTVDRUEwQTVGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063626",
@@ -114186,7 +114427,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/ZrfWPde3qKm2AITkgAISzxzRQYeBVFT9NJjniuL1Gu4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84MzgzMUE4MkIxQjlBMjk3QUZFRkQ4QTV/GRTY3QUIwMjhFREJERDUxM0I5MkNBN0U5MTE4NTI1OTQ1MDQyRTc1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063629",
@@ -114257,7 +114498,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/bAw0mrfsVMi9Jp5IEO52KvjaTniijqV2cowBmj7URPw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NUNBOUEzN0JBMEM0OTQzQUEwQUM2MkQ/0N0I2MURGRTFBNjFBOTFGQjQ2QkY2NzBGNkRFMUQ3NEZEMjg2MjZDLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063630",
@@ -114333,7 +114574,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/NZU6Um2JrU5yYvqXwnmEPs3r6nqC6EnlYF0nEwHrV9E/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80M0ZGRjU3RUJBQkYzQUU3QjIyMzBBMjN/EN0ZBRUNCNjNDMUIzNkMxRTFDM0NBQTZGMUQwQTI0Mzc0RkYyMkFCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063631",
@@ -114416,7 +114657,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/NZU6Um2JrU5yYvqXwnmEPs3r6nqC6EnlYF0nEwHrV9E/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80M0ZGRjU3RUJBQkYzQUU3QjIyMzBBMjN/EN0ZBRUNCNjNDMUIzNkMxRTFDM0NBQTZGMUQwQTI0Mzc0RkYyMkFCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063632",
@@ -114492,7 +114733,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/HbfGkvxCyaySOQVogArFOJDMaxjm7m0drzuLtNQXZ8M/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EMDI4NUQ5M0JCMDRCMzI0NjM0QTY0Q0I/4MzQ1RDM2NDBDMUQ2MjlDMzg4M0MxMjQ2QTU3NDJDNjExQzVCRTQwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063633",
@@ -114562,7 +114803,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/6z_7k9A-hWkrCgGnWqs22Sd4jrI9TNgBnh8f16Bhfb8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xMDkyRUI3RjVGMUNDNDU5MEE4NTA3RTY/0MDEzMzhCMzFGQTgxODdDNjNGMUI2ODg2NkI4N0UzNzE1NTUxQjQ2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063634",
@@ -114633,7 +114874,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/3f8DGkhSONlzYD_v_ZMx9BogwEecXqm72Q8GLAMy-6A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xNzhBOUVFRUIyRTRCRTEyMzVGQThDNTY/0REE0MjA2QTE3MTQ3MDYyQzk5N0I0N0Q0Q0Y1NTVBNTI2OTY5Q0I2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063635",
@@ -114705,7 +114946,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/7bYBMyRBeqRM1ktqDTonRaH1Pb6iVbAOrdZDqyG-0tc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GODE0MjI4QjVGOEI1MjlGMDc0NDRFQzY/4Qzk2RDkyN0Q3RTgwNDQwMjdCMUMwMjAyNzIyREZCOEIzODUzQzRGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063636",
@@ -114774,7 +115015,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/NvpiotsOZKAQVjgOzy1ZxwFEOw782F_m9T-S0YJtegs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BQkYwNjlDM0FBRTlEQUREOUUwNjNDQjE/0QkRBN0REQkQyMEUzRUQ3MzQzQUEwMDhENUM1OUQ0NDIzM0U0QTk3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063637",
@@ -114843,7 +115084,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/NUKZG7Q-iTJNQmullhJfpzn12cjr702PCFRYrRrne7E/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84NzgwNzJEQzhENDcyMkJFNkExOEQ4QTE/zMjdFNTQ0NzhENzEyQkZFMERCMDNGRjYxRjEzNDMyMEU2RjUyMUQwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063638",
@@ -114916,7 +115157,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/WV-NRVLz51CMOXOa59tmE9JS31b18tNlevUIPmft8C8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DREJDQkQ0N0NBMjBDMjg2NjI4QTY1QTU/4REY5M0FEMUM2RkU1NjY3QzRCMkQyMTNENjRERUM5QzY4NEU0NzE0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063639",
@@ -114997,7 +115238,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/WV-NRVLz51CMOXOa59tmE9JS31b18tNlevUIPmft8C8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DREJDQkQ0N0NBMjBDMjg2NjI4QTY1QTU/4REY5M0FEMUM2RkU1NjY3QzRCMkQyMTNENjRERUM5QzY4NEU0NzE0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063640",
@@ -115080,7 +115321,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/2xHjQQ0yHYsR9AiDhRLQGlo0HH_5N703WoZwpaco_oc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNURCNkU0Q0RDNjUwNzY5NjlEM0NFRTB/CNkI1QjY2MTMwRkFFQzIxMzFFMTJCNkU5QzM3RDQxOEUzMkU1MENBLnBuZw.png",
   "last_changed_at": "2026-12-09T18:56:27+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063641",
@@ -115120,6 +115361,10 @@
     {
      "at": "2026-12-14T11:48:20+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -115149,7 +115394,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/8tUJAduWJfD-kWra8JHKWfyHqE7c3j6v9PbV6GbQi1A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GRUM5NTkxNUE0RjVDNkJCQkJCRUJCNDQ/1RUQxRDYzQTFCREJGMTg3RjVFOUVCQTJGQ0FBODMyQ0UzOTBDNUUzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063642",
@@ -115225,7 +115470,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/qalcI7yXdxfdzTjFgPK8S82I-Fek9utj2cvNJIeRYPc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81QkIyQTJCM0NGQkRBRkY5ODcyRUZFRjc/zOTk0RTI2QUM0MTMxNzk4RUY0OEExRTBFQTMwNUY2RERCRjAwMTRELnBuZw.png",
   "last_changed_at": "2026-12-09T18:56:27+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063643",
@@ -115264,6 +115509,10 @@
     },
     {
      "at": "2026-12-14T11:48:20+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -115304,7 +115553,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/stnvrMX_dPnkK93ZCXg2rjuugy8zZrWpwzqCkO4PfIM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81RDhGREJCRDREMTU4MEM4QzJEQkFGOTZ/BRjc5NUFGRTEyNDBDM0Q2QTkwOUIxQTE5NEI0NjFGNkY1M0I0QTRBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063644",
@@ -115379,7 +115628,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/7bvKRIbVg9X-hYL3QMCJkWxwmTGXPO_If0wapDnljEk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GMkU2QzczQkE3MDA5M0QzNEM4RUU0QzU/2RkI5MUExNTFGRTA2QkQ5N0IxQ0NFMjI3MzAxN0IyRDRBMkQ5QjE3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063645",
@@ -115453,7 +115702,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/IqoiDPcAkPnHaqt4ovAnri26eVrb0LlMjbwHP_7pLB8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNDFENENBNzlBMTcyMkU2QTVCN0IxQzE/4MjE0ODRGNTAyMERBMDg1NzBGOTExREMwODEyMEREQTcwNzMwQTgyLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063646",
@@ -115534,7 +115783,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/IqoiDPcAkPnHaqt4ovAnri26eVrb0LlMjbwHP_7pLB8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNDFENENBNzlBMTcyMkU2QTVCN0IxQzE/4MjE0ODRGNTAyMERBMDg1NzBGOTExREMwODEyMEREQTcwNzMwQTgyLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063647",
@@ -115609,7 +115858,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/4ghZJeBA3Mk4wRA13iGfspzIBT69j9dL1qbaPDjUGg0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENUNFQURDQUM2QkQxQjZCMUIyRkU5MkE/4Qzg5NkZFN0EzMjUxMUE5QjA5RDhDRDZDMzg2QjVENEQ1NTA0QkFDLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063648",
@@ -115681,7 +115930,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/M4QstO28eKTX2tBGWVsazQy1dSpjm1B869PK8glffy0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EQUY0MTk2QkE3MTBGMTBBQkUyNkVFQUM/5M0E3QzQ1NkZDODhENjJCQjE2QUVCRTkzRjg1RDUzODJCMzY1OEExLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063649",
@@ -115754,7 +116003,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/wzNNEi7AvR-bHVxtvzAs5g210vzXXs5w2ly-FfEAM3o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85NUE1RTEzREJBMkY0QjEyMDZCMkVBNjI/5Q0EzMTU1QTUxMTQzNkQzQkVBNTgwMzU5NTQwMTlBMDNCOUY4Mjc2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063650",
@@ -115825,7 +116074,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/iGNaOkZcIOfkB26l0YWUuXlLFvkWEDw6bbwzsDsrTtE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yRjcyMkEwQjc5M0QwNUI0MkJBQ0EyMDU/wQkI5QUNFRjc2RDREOTU0QjkwRTIxM0FDOTAyODM5NjQxMTQ0MDk1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063651",
@@ -115892,7 +116141,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/p5PkEf0nGjx-ExI5O4KsK2NUUgdEkBTy-n0GBAVotVA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85RTM5MUFBNUFBNTAxMTkxQzFDM0JEM0I/yNEM5NEVENkJEQzQ2RDcwQUYyQ0JCNEE1Qjk5OTc1ODhERjA3RUI2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063652",
@@ -115963,7 +116212,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/S5YoEScISLyARz_QBkQqMM0nxjPCIbbtRdH3uCPDRdU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xMTYyQzVDMkI3Rjk5QjE5NkMxQjEzODc/2MzkxQjFGNUNDOTFFRjY5NkY2OUYxRjU4RTNEOTU5M0NFOUQyRjNBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063653",
@@ -116032,7 +116281,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/hEOmFGiENJMlQir-8ZESUTjWh0501SbVqsGr_M0o2AY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNzMzMTg3NUZERUE5NkYyRTcyOTk0NzQ/wNDg2OEIwQkJCQzU4RTVFODFCQTBGOTY1RDVFRUEzMzkxODQzRjJELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063654",
@@ -116100,7 +116349,7 @@
   "group": "boissons",
   "image_url": "https://imgproxy-retcat.assets.schwarz/METfpCEk_pUMRZINj3oDlf6yDUN17aELLnna3e-6AA4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FODhDQUI3RDc1QjhCMjM0RTJCMDM2REM/3NkUxQjU1MDJFRUUwOTlEMjNGNjEzMTZEQjA5NUFFQUVDQUNCMzlFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063655",
@@ -116167,7 +116416,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/uUNa8eWncYm6ui_ouGplgFfiX8oilDWBNLnqsQCSbvU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BREI4N0JCMEQyNTYxNTQwOTkyNTBFNER/GQTMzQjAyNTgxMjYyNDJCREFDNjE4OTBBRkRGMkI0MTUyMkM3MjhBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063656",
@@ -116235,7 +116484,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KVcO6NkWqeXzuO3ySwCp0UI40gkCADJWYDwFfKlCJvM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wOEFGRkEyMUFGNzc5N0E2QzE1Nzk4NDQ/2QkRGNTE3NkREQzNBNDYwQUM0QjAyMDFDMzAzQkU2QkI1OTNDOTdBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063657",
@@ -116302,7 +116551,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/gKHsavWBAhSu4Slvrx2O2oU9LJTwT_P11G9gGFYxZiE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNkY1NUMzNjZBM0VEQ0RFM0FBQThFRTQ/1Nzg5NDhDMDY0NjA2M0Q3MkEyMUVDMDVDOTBBQTQ1OEI2QTcwREI1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063658",
@@ -116369,7 +116618,7 @@
   "group": "hygiene",
   "image_url": "https://imgproxy-retcat.assets.schwarz/lck1tT6xOU9gdId4Y6JDmQitVkQV5gavJJQs0-LAk8k/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zNDYwMkQ2RkE5MzYxRUNEMEM3ODg4ODh/GRjk4QzBDREQ4NDEzMjVDQzQ4QkExQ0QzRTYyNUYzRTZGRDkwQTVFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063659",
@@ -116436,7 +116685,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0h2VZvo0RnmkDSePrFbyUri6_Kr89LAi-5gBgDtPQVQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNTk5NDQwMzM4QTJFM0JBM0E2NEI4Rjc/3MEY1MEZFNkNENEY0MEM5RTI3QzA0QkYwMTA0QzlBNTNDMzU4M0E1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063660",
@@ -116503,7 +116752,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/J6Em_UMJQk0gNQDmkWU7_rYnjKUzFUdNmXMtFVg17B4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNEZBMzZDQzRDNUVFQkIyQkU5RTc4RUR/EQkYxQTRBRDRBNjI3MEYyRURCM0Y1QTQ1MDE4MkQzMUVDNDFDQ0RCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063661",
@@ -116570,7 +116819,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/u6zz6GFRlBAkuTrgReQ5Z90gHpUTYyRMShu7Vvn0VvY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xRjNFNTI1RkNBN0NEQzI5MEQ4NzM5MDY/3Q0YwNkRGMTQzOTQ5QjM5NkE3Mzk0NTA0QzJCOTBFQ0FCOEVGMzMwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063662",
@@ -116639,7 +116888,7 @@
   "group": "boissons",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Md9o-ho9g7HjEo8nZm69NvouOPjmHp3Doc0q78CgWrM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DOUNBNEI0ODIwMjgzMTJDMjNCQ0NCNTM/zOEUxRjQ4MzdEQjlGM0ZDNzczMjFGMDNCRjFEQkM4NzJBRTM5RjU4LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063663",
@@ -116707,7 +116956,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/1itRku6tmiTdXX6P9pimHWDV7w2lT35seUIGFLAHeOM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNDQ3OEIwQTczNDc4NUI5OUNCM0Y0NDM/xQzIyMUNEMjEzQUZBNEQyOEYxMDdFN0UxMUNCQjhCMEU4NDg0RUZDLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063664",
@@ -116789,7 +117038,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/p4Qds1tlYqpbQrCCjV1mlb6mNVSgHlOErHl8CkjLeYI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82QjYwQUU1MURENTdENTMyQjhBMkFFQTZ/COUY0M0Q5NkIzMDQ4NjQzNEYwODE2MDIwODhEMkZGMzQ1NDQwRjZCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063665",
@@ -116871,7 +117120,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/zXMYwnxWUP1OQJCG3Ww20A-ctGYVCRmi5KS7XIlTems/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83MkM4RDZEMzNEREI4NjI3QjlFMjA4QTc/3MjA2N0MwNUYzRDg1NjFDNkVDMTZDOThDRjY3MzI0ODhCQkJDMjhFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063666",
@@ -116945,7 +117194,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/77-vT7fV2LJC5ltb-TDDfPipXj1ozY9A3ml819tLjI0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GMTRDRDYwQ0YzQkIxMDNDOTIyOEY5Qjc/xQUM4OTQ1QjAzQjdFMkMxNzdGMzU3MTlCODk0M0NCNjk3RUY1MkJBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063667",
@@ -117012,7 +117261,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Q7YdfmZNZOLG6GM0-4I1bL4aWPLwL0QWa8yW5ABo7iU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CMUM3OUZEOUYwRDk4REY2NTA3N0U0NUM/zODBCMDNEODYyOTgxNEZFMzkyNDQzNEZBQjc2NTJGRjNGRTAzNDJELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063668",
@@ -117079,7 +117328,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KeNo5XDrq2MbZUmp9onSwh7IMeIlIm7f5ZZQP_79MTo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GQTMyQkIzRERDMkFEMDc2NzBCOTE2NEI/zRUEzODk4NUE3ODc2Njc4RjFDM0M2NzI3MjQxNzg0MTE1QUJDNTk3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063669",
@@ -117149,7 +117398,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/gKeln31U4uNoKCMicBQ-gIi_t3HjZ3fkR9VP0eo413U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84ODQ5N0RERjBDNjBEMTdCMjhFRDg2OUU/yNkJCOTUxNjU5Qzg4N0ZGN0NENTQ5Nzc2REVBRERBMzRFOTczQzhFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063670",
@@ -117220,7 +117469,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/f73Jus70Tiul2WvDSoymoFswi2sNYk-qVdHGM17g6YQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NTNGMzVEMDBEMDQ3NjlCQUQyNEM2MUQ/4MjY0MEFCMUMxNjc1ODE0MzIwNTYyNzgyQjU1ODk5Qjk3MkQ0OTQ3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063671",
@@ -117290,7 +117539,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/jGwJFjcHKFU-cYqLo9J-Kd14DAKenkRlDp3wwbGkRN4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQjE4MzY3Q0Y1OTUwQjJBN0NFQzc3ODB/FOTYzRThFODJBMDQ5RjFDQTBEM0ZBNUNCNkMyOEY3NDI2OTQ3MzE1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063672",
@@ -117357,7 +117606,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/GwxIPDBgduA8NdLKzDUMHBMiU0YGUQsdyWyVv7Xs9fc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82RkRGMUQxQTk2OEZBNUE5QjMzMzg2QkU/5NjdGQ0E1RkE0RDdDMTA2MzUxNjNDOEM1QUYxNkZDNTg0OTk1NjEwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063673",
@@ -117428,7 +117677,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KKqOlSW6K85yRttwdyM4wWoUF9Ebpi0FlGpEh1TwJFc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80OENBNjZCNzY2NDk4REY5ODM5NEQ2QTZ/CRjc0NDFCNzE1MTA0MzlGQUNENDM4RTlEMDRGMEZGNTZBMDRBNDE0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063674",
@@ -117497,7 +117746,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/E_5s_yyhSim18BScbG2Gs_rEvRrg7ARcHT3OA1-OsPU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DODcwMjZEOUU1OUY4NDEwOTU3OUE0RkV/BMTE3QjgyMkMxMzFCQzZFNkJCRjZBQzVFRTE1RDQ0MUE3MzVCMzE3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063675",
@@ -117564,7 +117813,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0B1ERKGYqDHB1WeMxeuUgkRQ458Hb6f7wKmpfVDphZA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81RTFDRkU2RDgwRDhDQTk5OEVCQjVCOTY/0RTA2NUU4QkVBQUQ5NjQ5RDA2NThFQTU3RjY2QkFEODIwNkJFMjUxLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063676",
@@ -117633,7 +117882,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/7zI9RiqaDLZExKcowKqeIYKgjGjGS8tMSF1d-AuGck0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GQjA4N0MzRUQ3MDcxNDI4QTZEQ0I3QTc/yQ0Q0NUFGOUExNDI2OEE4OEQ3MEFENzFFRTFGQkJFNEEzNzVDQzc2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063677",
@@ -117700,7 +117949,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/ssF4pInnh83E-5d5r2mRBsrm01xaBGjEpGzPoK7XWAs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80Q0QxRkUwRDAwMTAxOUNGNEIyNjU2NDU/0RkY4RDU3MTlFQzFGRkU2REE1OEYwQkIxMDlEQjM4NTcyOUE4RDU0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063678",
@@ -117767,7 +118016,7 @@
   "group": "hygiene",
   "image_url": "https://imgproxy-retcat.assets.schwarz/A6OgnC8YqCbRP5mz6AmAMYBMXrwxPje27glLSfLtlO0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GOTZCRkZBNjY3MEFCNDhBODM2MzBFMTU/wRUVCMzZGOTNERDAxNjAwNEQwMDVBMjhDMjIzNjFDMjNBNzc2RTIyLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063679",
@@ -117834,7 +118083,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/4tTbK12I3-gDRMfVHdTDQeaaiXF0g8yc6BAGonXlvu4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FQkZGRTVENDBBOTAyOTU1MTMwRDI2OTd/FQzkzQTQzOTAyQjU1MUEzRUM4RUM3OUY0NzMzQUFENzMxMTVDNEE5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063680",
@@ -117901,7 +118150,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KkvTbYdkUlUSxl7AJmqFUvKN_sRYZyEQkpFZcTVK5_k/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNjVDRTRGRTc0RjJEQzA1QzFFQ0JEQUE/zREMyQTdDREE4RjQ1RDZEM0E5MjAyMTVBRUEzQ0FDNTJBMjUxMTc2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063681",
@@ -117968,7 +118217,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/-EfhQeO0M29T3Xd0306sKULjA2oolb6mq68kFLi_LfQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zQkFDMDRGQTlCREQzOTQyN0U3QzY1M0F/EOUE2RDUwOTQwNDAyNkNCQTEzQjE4Rjg4MkIzQTkxRjJCM0JDNzJBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063682",
@@ -118035,7 +118284,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/croOwp-Eu2R76Gfu0h97yo2FFiAA2DGANmqrwwusGjM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNTJGOENDREY5NkU3QkIzNUQxRjBDRUI/4MzgwRDg1RkQ5QzBEMDUzQjgzMTBFRDIwQzA5Qjk5NTFFOENGNDA1LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063683",
@@ -118102,7 +118351,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Fy3sLYLPinj3JIfO06FSTJiuy2RaiYPV61LbZv_Yuqk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNEI5NkFGNjIzQ0JBM0YwREVENTUxREN/ENEIwODNBM0E2ODQ3OTY1RjE0RTExNDA4MTExMjJGMDYyRDkwNkUwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063684",
@@ -118169,7 +118418,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/CqcpwSpYMvb2yzzoSY7a79NT6yWoEsfT1ZTTj978Eag/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wMUFBN0M4RTIzQkQ4M0U0QkRDMUY4QkJ/ENjQ2NEE2QjYyQTBEMjgyRjY5MDJEMDc0MzYyNzYwNjkxQTYzRkVFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063685",
@@ -118236,7 +118485,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/PzZJyfG-W5I8p3Id3qaQoWifgyEpbQ46ywHkOlwqva0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DMzAxREExRjI5M0RGNDA3Nzg4QjAzMzY/4NjhEQzc1RTlFNkRGMkY5RThEMEI1QzQyNzdCRDNBNUYwM0UwNkUwLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063686",
@@ -118303,7 +118552,7 @@
   "group": "entretien",
   "image_url": "https://imgproxy-retcat.assets.schwarz/csDSiS-tUk8J-eg-CztVYpndNxasqszoJIbkvnl0iA4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84QzFDMTJCRDBENEUwRDJDRDQ0MzhCMDk/wMzVBOEM4QTI2MzJGQjczODg1MEY5MTY5RUEzQjA2Rjc2ODJEQjZELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063687",
@@ -118370,7 +118619,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/mDIK6SXt-k5MdU0zc0Urd9TmwPCG3VA6l9Fp4Jc4zmI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80Q0M1RUVBQkNBQzY0QjI3QTM2MTVCRkY/1NzgzM0VDMjlDMTQ2MEMwODhBRTFDM0QxNDI2RTU4RUZCOEEwMDk0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063688",
@@ -118437,7 +118686,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/QKxnEq-hHZkLsE4e20g9kH7Qf9DQybbrvHIfgP-AEPE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80RjNEODg1MUQyMkQwMkQ2MTY4MDAyOTg/xRUQ4QkI1NTg3ODlBNDgxREE5MzA2ODhCMkU5NTNFQjQ3NDAzQkI0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063689",
@@ -118504,7 +118753,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/vOOJcGgG03KArjk6nqudTqG_29OMzOzkhJuTYWUtMg0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DOTU1QTc1Mjk4M0Y5NzFGNkJEQTI3RUE/0RTFBQzM5OUIzMzBDQjM1Qzk3REI2M0RCQ0Y5OEMxMkI2MTY3NzNFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063690",
@@ -118573,7 +118822,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/u9dDaN8uVYNkC68L4xTf1poRneZKyRlIyNHBh4V8HsE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQURCRUJFMTU0NDk4MjUxNUYxREYzNDh/CNzhFMDQwNjA5MkEzOUZGQjBEMEZBMDUzRDUyNjMyMTZCRDE0NkIyLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063691",
@@ -118642,7 +118891,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/DdxsB8xqmLFyDIh-s4F9qQN-xAlfrSZsEOB5Hb0f-f4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80MDVFNTVEMEQ3NDk2MEJBMEFBRjk2MUY/3NEZCRUQyQTc0MTdFMjBCQkI2MDRCMjYwOEVDMDg1NUM3NDQ0OEE4LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063692",
@@ -118709,7 +118958,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/N8vekLJ4b_yYf9Nm-yNuIyr7mRb7RRGn78NYuOYv7XU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84NThEMTdDQUYzN0MwMzhFNjA5MUVCQ0I/3QjkyRjM5NjU4MzE4QzEzODgxODMwNUUxRTY1RkJCNTlDQjhBNEU5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063693",
@@ -118776,7 +119025,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/bVBNUQEdjMr87tTL1QGgyaxdeYqYHTdrYDo2eeDoDQw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82QzVBQkY3RkNGNjk5RUJDQkY1RDA2MDI/1OUMwMTMyOTc3QzlFQzUxRUJBQTA5NDhCNUZCQjNDMDhGNUJGNDhCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063694",
@@ -118843,7 +119092,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/6dluZ4f8nD91pzH1YJ7AZ2VqixsCJ6_5Onvt2KICod4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zM0VEN0M4MkRDOUEyMUJDMDkyMkUwMEZ/DRDNCMDUwMzIwOUJCQTcxQTU4QjBCNzdFMDA1RjBCMTJGRjJDRUQ2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063695",
@@ -118912,7 +119161,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/5bho-slaxogfIuJFlafJef-k1FVQp1UjkWT2djA7NJA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84MDJEOEQ3MDJCOTlGNzhEM0I0RjEwQTV/CN0RDRkMwMUQ4N0RFNDE5QTE1M0UxMDA2QUYyRjQ3MUFGQjAzNjdELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063696",
@@ -118982,7 +119231,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/sI2n5kOs4xR1B5OWXKfI95tsHZB2B46O4jy4HFPCLDY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84RkU0QTFFMjVBNThDMEZCMDNFOEE2QjR/GNEJFN0Q4MDc1RkIzREQ2MThGRjZFMkRBMzc2RUY5MTg5QzU3MENGLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063697",
@@ -119049,7 +119298,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KOOYpdFnq82pNmiOvsvT0Dzgxfm0cxvCBd8Ff7pizZs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNzIyMTdBM0VCODE5OTk0ODk3NEU3OEI/5QUNDOTA3MDY3ODJGMzk5QUUzRkMzQUEwQzMyRkIxREZBNEE4MkVFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063698",
@@ -119119,7 +119368,7 @@
   "group": "laitier_oeufs",
   "image_url": "https://imgproxy-retcat.assets.schwarz/qI5dmc5hXdmkOSjMpxv1wJlk9TB--a4HwUJ1BmXSQqQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BQUYyMDMzMkQ3RDFBRUE5OTAzODg1NEU/5QTk5MUVFMDQzRjAxQ0I5NTg4MkVDRjgzODlCNDZGNEFCOEY5RjFBLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063699",
@@ -119192,7 +119441,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/FVj9gbXLhTOaBfvXV0cPAjTL8MCuuvalY_5vAKoTXTk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQjZEQ0EzRUNERDcyQTBEQkVBMjQ0NzN/DNDk4ODQ1Qjc5MUFDRDVGQjkzN0YxNUU2OUQ5M0E2MzlGN0UzNzg3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063700",
@@ -119271,7 +119520,7 @@
   "group": "nourriture",
   "image_url": "https://imgproxy-retcat.assets.schwarz/wvsEX_xmQ6KVrdMgb5ujfx6CVgItRdWD2sFS0eGoZN0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81M0E1NDY5NTFGNUJEMTUxQ0QzMjBCOEF/ERTc3NkUyOUZDQzUzN0E0MjAxQUZBM0E0ODFCQjAxOEUzQzg5NzM3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063701",
@@ -119344,7 +119593,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/uY2rhEbLErHwvXKVbF7E3MONCRr_fn3utHdjSQZhOck/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNjkzQjVBMkVFNTVCMjMyRDE3NEU1MUV/BMjI5NUEzQzA3RUIyNjhEQTc5NTkwMDA1REMxMjQ3QTM1RUEyM0U5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063702",
@@ -119409,7 +119658,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/LbYmZwRy74poGJMe_Dx0AWXu4_gO1whMfQ9stbnHK1w/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CMUUxQTlENzUyN0NBN0JCRjUyQjUxMTF/CMUU5RDdFNTYwQUM0QTE0MTI1QkM3RTZGRkM4NzkzRjQwQTA0Q0Q4LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063703",
@@ -119475,7 +119724,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/Rly0ZS4bxEcL2Izs9oX60QmyKYnt7-iwNCCb11l1z9A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ERTRENEU1RUFFNkFCNjIyNTgyMDE4QzV/DQzA3RjY3REI2MDdFODYwQjlFNDdGQ0RFOUQyQTg1NjY5ODgyNjQ5LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063704",
@@ -119542,7 +119791,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0pZM8GD0TJtmWkuiwf4Y3epH2Gh_Oa-HekPUTiMvjxk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQjQ2RDY4RkYzMzk5M0M3RTk4NjI0MjE/zRThFRjY1QkMzNDI4QTgyRjUwNUJFQUVBRkQxNzgzRDRFQzcyRTA3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063705",
@@ -119609,7 +119858,7 @@
   "group": "feculents",
   "image_url": "https://imgproxy-retcat.assets.schwarz/KELa4NfS8T55V7ApqQokGAayZt7b_LuQ5FSGqVl0_3o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85OUJCMTRCOEIwNzIwMjlGMzA0N0U1QkM/wQUJGODkxRDYwNTg0M0VGNEQzMjEzMTkwM0EyMUFBOEM1MkE0MjU2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063706",
@@ -119679,7 +119928,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/k0bFRz7BD3_tLX9xo6gg5o3YBl_BRQa-9_fCcwtTjX0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83OThERTJCNzQwM0Y0MUMxMkU3QTUzQ0U/2Rjk4MjNBMTJDMDM5NjVENjU0RjVBMTFCNUYyNEI5MkY1NDA1MUI3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063707",
@@ -119746,7 +119995,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/ZCCNs_dsGktgkO-503tEApu-IekgmH9Z6TWW6ussmiY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xMzlFNzY4NzVCQjY2MjM5QURFRTAyMkU/xODMzOTI2Q0I1QTZCNDcxODdBNzVFOTIzMDM2QzFFNTk5QkRDNDMzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063708",
@@ -119779,6 +120028,10 @@
     {
      "at": "2026-12-13T03:57:38+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -119809,7 +120062,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/493plAkA281-wmugGwHmjuSZ33dWLqLLRF7Z6Hes-4E/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CNjNCREM3MERERjc4ODA2NjJDOTg2RTd/DMjBFNTgzQjkzMzNBRTEyNjEyOTE5QzZBREEyNkUyOUI0MUZCNEFDLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063709",
@@ -119842,6 +120095,10 @@
     {
      "at": "2026-12-13T03:57:38+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -119872,7 +120129,7 @@
   "group": "boissons",
   "image_url": "https://imgproxy-retcat.assets.schwarz/ATKP7suEM9hnbhDr9aMWOBBAQpsl0Z5Sw86GpacWWvQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85ODREQkI2N0EwMjNFQUVGODAzQ0Q0RjA/1RkRFNkYyN0MzNzE3NUM4NThGMENBOTk5NzREQzdCNzY4N0Y3RUFFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063712",
@@ -119904,6 +120161,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -119939,7 +120200,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/-hE-zFI_KyarIdR1NxfyIwHXUC7PwwUzMEchKERpfVg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80NDNEOThBMzgyREYzRjk0OEI0NDhEODI/0NzUyRTlCMUJEREIwMjRDRkI2QjJCQ0ZCQzU2RThEM0M3MkE2MkJELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063713",
@@ -119974,6 +120235,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -120014,7 +120279,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/-hE-zFI_KyarIdR1NxfyIwHXUC7PwwUzMEchKERpfVg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80NDNEOThBMzgyREYzRjk0OEI0NDhEODI/0NzUyRTlCMUJEREIwMjRDRkI2QjJCQ0ZCQzU2RThEM0M3MkE2MkJELnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063714",
@@ -120052,6 +120317,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -120091,7 +120360,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/F-s1kDYJgmZAm-mLpL6TzlsXTWu0H_iLwaCeSr0mV3I/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85OTVGNTk4MjRGNTk4MTVFOUE0MkU0N0E/0MjkxMDA5OTQzMDg0MjFDQzA2NDQ5RUM4MTdCQURBNEJEM0EwODE3LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063724",
@@ -120130,6 +120399,10 @@
     {
      "at": "2026-12-13T03:57:38+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -120160,7 +120433,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/37H6sSbQqi6SspOEu08zQjf6UgCUtx-3CJLv_jj9ahI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMjZGQkJDQzU0QUUyRjQ4QkU4RjQ3MDc/4REM3MjEwNjNGQThCQ0FDMDM3Nzc0MzQ2MkUyRkVGRjMzMjU4MjhCLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063725",
@@ -120197,6 +120470,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -120237,7 +120514,7 @@
   "group": "fruits_legumes",
   "image_url": "https://imgproxy-retcat.assets.schwarz/iBmJgxTTX8ZvRT3OAeCNQfRetu7vK7QCTthzMsNTjo8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wMEU0QTlBMUFBNzhFMTY4NTcxOTUzNUY/4MkIyMjEyQTQ3Qzg4M0M1OTdBRTFCRTczODkzM0EzQjg0REU3M0Q2LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063726",
@@ -120275,6 +120552,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -120314,7 +120595,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/5UMPD-XXjdpIGPQDvzuIPPv3fKs-ytZEWrtxYnh96Ao/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zQzU3MzhDMUI4QkI1MDczN0I4ODdCMDV/DRjY5M0Q2MjgyQjk5MDE5Q0U0RjBDQzNFNEQ3NUYwQjM2NzE0MTJFLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063728",
@@ -120356,6 +120637,10 @@
     {
      "at": "2026-12-13T03:57:38+01:00",
      "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
+     "http": 200
     }
    ]
   }
@@ -120395,7 +120680,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/TTufmFPJgHqTwHuBoYBfxLI98h73oel6Vz6Y6pOjgms/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81N0U1M0IyMEM5QkFEMEY2OTFEQjU4RkM/xNUUxMjA2MTQ5MEZGQ0QwM0UyQzQ3NTc5NjEwNkQ4MTVDNTc2RjQ0LnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063729",
@@ -120432,6 +120717,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -120472,7 +120761,7 @@
   "group": "proteines",
   "image_url": "https://imgproxy-retcat.assets.schwarz/GTzZ1PhzQXLngPmKjZ-FtBoESWRHZgXI4regc5MKHvU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xQzlEMUM4RTMwOTM1NUM0RTdBRUQxMDE/5Rjk0MUQwMTRGMTA4RDY1OTg3RDgwNzJENDA3REI1NzFCQkU5REQzLnBuZw.png",
   "last_changed_at": "2026-12-13T03:57:38+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063730",
@@ -120511,6 +120800,10 @@
    "checks": [
     {
      "at": "2026-12-13T03:57:38+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -121424,7 +121717,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/z9XStoxN1SlxP1sYIo4oNUDUkLXBc594zHrsoWCiRys/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83Q0UyRDRFM0Y5OURFNDc1NDYwMjlCM0J/CMkU2NEQwQTVBNDcwNDkzRDZFRTQ0RTUyNTY1RDA1QkU5M0RCMEI5LnBuZw.png",
   "last_changed_at": "2026-12-16T23:47:13+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063767",
@@ -121459,6 +121752,10 @@
    "checks": [
     {
      "at": "2026-12-16T23:47:13+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
@@ -121498,7 +121795,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0hkaWS8Dcunsetfsw93v75PQWI-qBuIBsV3NCp47pGY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82NjgzMDg1ODc3QTI0NDA5NEZBREZCMDB/CRkQ0NzE3NzE2NDgzOTgyNkNFODU3MjkxRjhERURGNkYxOTlBRDFCLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063771",
@@ -121575,7 +121872,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/lWcjA_usxapPNsaLUl5_ppWZgXGsUGrJdtWoDUKJljU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wREI2REU4RkJEMzE4NjVFQ0M1MjVERUM/3NTQzMTcxRjJGMkM3NjE3MDVEQTA1REVBOEU1RTVGQjkzQkE1RUQ2LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063775",
@@ -121652,7 +121949,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/LaaDRB6NLEpaBMAt0AfD3H2cEla_13ytzLvdaHknJQs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85RkQ3NEY3MTNBOTgxQThFOURDMTA3OUI/1QUIzN0RDQjhGMTRFMDgzRTJCNURFRjYzRTdGNkQ0MTU1NDBBRDY2LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063776",
@@ -121729,7 +122026,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/tJu8jC6thmhjkQwhtjT3nYP9zDMN_gUdmkrjjR2tqGo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FNzdBRTBDOTE2QUYwQTc2MUFENDU3MzR/CMzA0RDAwNDI0OEQxM0M0MzIxREFDRkZGQTdFNzlBQjgyMkY1NUZDLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063779",
@@ -121806,7 +122103,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/0ZfCyzVyM09vIRwM_RiWOboLlMcbAoLarFhvuQ8ylJY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8zRkFCMTA3M0M1QUI3QzFBQTRBODc3REQ/0RUEwRDI5NTA1REY0REFBOEM0RkNFNEMwRkMxRjU3MTE3RDc4NEJDLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063782",
@@ -121883,7 +122180,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/2tzxOaNVQ_aPVZ__21Zy6u0Q5xIlcJLoWDmQYzWZg9A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84REMzNkYwODdGMDFCN0QyQzIyODk1NTg/xRTEzREZCMzRGMDUwRkU4ODRBNEU5RTZERjU2MTQwN0JENzAwN0VELnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063783",
@@ -121952,7 +122249,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/MZcn05aMyxnDZxrlunTFRwbZb2EkRngwsTP2JR17qBo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82QjdGNUIwOTc1NzFGQzVENUQzQUIxMkQ/2RjUyNkU2MjUwMEEyODQwQjE0RUYyQTM1QjlGRkFENjkxMjM4MjRFLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063786",
@@ -122026,7 +122323,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/2aMD_Fyp9IQgX3LTvmXm3hMLSzGcL1fTkd3qY34VOfE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83MjhDMDgzOENCQzk0NkI0QjVDQTg3Nzh/CNEI3QjA1MDI2NTI2QzJGMUYxMjY3NEUwQTE1NjQ5RDFDQzc3NjhFLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063787",
@@ -122103,7 +122400,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/hmZhzEad8k0wtJh6XCaJ_BMhlXTa-IRhqy3MDhoetfk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DQjI3RjEyNzM5MzBBMzk5MDc2QzJDOTU/0Qzc5MzRCNjAwNzc2MTM1Njk3RDNGRUZENEQzRTQ4Mjk1OTNFODMzLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063795",
@@ -122180,7 +122477,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/cXfQvkShLPkMfTpNb2c_Oxq2qMR7x_sxPAAwXERmB8U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FRERCQjVGMTFEQjIxMDVGMTRFNTYyQzI/5M0VFM0E4MDhCNzZCMTIwRTNGNThDNkZEQkMyRjIwQjg3ODI5NkI3LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063797",
@@ -122261,7 +122558,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/u-zCMwE67_Qvked-TkkCeEfptMBGjgWajcrLWXM3sEA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GN0Y3M0EzRTlCMzdGMzkyNjlDQjJFREY/4NTc2NjlBM0NCQTNBRTZENkFCRUY4RDc1RTczMjRFMzA0OUExREIyLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063799",
@@ -122338,7 +122635,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/r8XWjwUNi1Zauz0j2GBuWlwd83Z668QJcAVb5aMaGAE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81OTY0QzY0OUY4NEE3NzNENzdFNzIzNTk/3RkRGMzFBNTU2Mjk5REY0RjBDMUQxQjE2MDFEOTkyQzhDRTNENjEwLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063805",
@@ -122415,7 +122712,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/XCtamluPybjBCpdNL_jDA8C9hQ86CRMkgvfZj2sZnW4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83RTQ4MTMwOTlCQkI1Mzc4MjJCQ0U5Q0F/EOEM3N0FBQjhFRTg2NEJENzk5QjQyNjA4NjM2RjUwRUMyOUZBQzE5LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063806",
@@ -122492,7 +122789,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/LRlLnpF1g6iqvUsjYXhQ3EncU_20Y54tLW3VIW5O2No/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yRUE1Qjk0OTdDNzA0NkNEMzcwQzg2MDZ/GQTNDNjM1RUIwNkU5NUU1RkUyNEU4QzczQzIxMzU1Mjg3RTU5QkIwLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063807",
@@ -122569,7 +122866,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/JikJjca9j0AbBem93K-G-c9243L-0Ijcsump0ALH6aI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DRjY3MTYzNDU3OUI5Njc2MDJFNjBFN0I/3MTAwNUJCRDg5QzkyRjVEMzk4NkQ3MDVCNEZENzE1OUY3QTI0QzRFLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063808",
@@ -122646,7 +122943,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/5ZZ5sjQJl2dHBgfpQE5VftsiKlAkoJoJ_ugCFj4Fw8s/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DQzBCMTRCODQ0MzNDQTVBQ0I4ODVFRTc/1RjY0RDVGNDhCNEVCQUNFRUYyNDA5QjQyMTU3MkIwRkQ3NTIwQzlBLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063833",
@@ -122721,7 +123018,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/7GvyiEal3Mmpg-12hn4NWHmbYbyZLbF_SWSQeh6jo00/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wOTY4QkZGQzNGNDgxNjUxNzMxMUIzMEM/1NkZBRUU5RUI1QzNBNkRGMkE4RUM3OTM4MzQ2RjBCQUIwODVENEU3LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063855",
@@ -122798,7 +123095,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/qDtEmUqSEPrWMNcjI-qaM1ulgw1l-xe35NRvz76jBGk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81MEU4MEIyN0I2MEJCRkNEMkI2MTMxN0J/CQjFCRkYwNEE4M0YzMTAzOTUxN0RDNzg2RUVGQjU5N0Q2NERGNjRFLnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063862",
@@ -122875,7 +123172,7 @@
   "group": "retail",
   "image_url": "https://imgproxy-retcat.assets.schwarz/xvRCOvPXpQwAs9JLCWYRKJ0Y9oQBp-ht8r6YzQmqoC4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQUZDRjNEQTFCNThGQTYwOUNGRTQ2NkV/CMEJCMEYzNTI0MzU5OUIzRUE5OTIwMjQ2RUZGQkE4NDVENDNCNzg2LnBuZw.png",
   "last_changed_at": "2026-12-17T11:58:53+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "UPCOMING",
   "merchant": "Lidl",
   "merchant_sku": "10063863",
@@ -122952,7 +123249,7 @@
   "group": "autres",
   "image_url": "https://imgproxy-retcat.assets.schwarz/FKMbhT_iW4Pgs7JI7tyIupB7k7QlqY0vvdFxjPEB6jw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GOTVEMUE1QjE0MEQ5MEU5MThEMkQ2NkQ/5MkU4NTM2MkJDNTFDQjdBRDY0NTFGRjdFRkM1OTYzOUY0NDExNTNGLnBuZw.png",
   "last_changed_at": "2026-12-15T17:51:02+01:00",
-  "last_seen_at": "2026-12-17T11:58:53+01:00",
+  "last_seen_at": "2026-12-17T18:13:52+01:00",
   "lifecycle": "ACTIVE",
   "merchant": "Lidl",
   "merchant_sku": "10063880",
@@ -122990,6 +123287,10 @@
    "checks": [
     {
      "at": "2026-12-15T17:51:02+01:00",
+     "http": 200
+    },
+    {
+     "at": "2026-12-17T18:13:52+01:00",
      "http": 200
     }
    ]
