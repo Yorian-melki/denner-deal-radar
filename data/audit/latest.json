@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-22T14:58:07+01:00",
+ "generated_at": "2026-12-23T14:46:02+01:00",
  "day": {
   "sampled": 100,
   "verifiable": 99,
   "unverifiable": 1,
   "skipped": 0,
   "M1": {
-   "x": 1,
+   "x": 0,
    "n": 99,
-   "rate": 0.0101,
+   "rate": 0.0,
    "wilson95": [
-    0.0018,
-    0.055
+    0.0,
+    0.0374
    ],
-   "cp_upper95": 0.047
+   "cp_upper95": 0.0298
   },
   "M2": {
-   "x": 1,
+   "x": 0,
    "n": 99,
-   "rate": 0.0101,
+   "rate": 0.0,
    "wilson95": [
-    0.0018,
-    0.055
+    0.0,
+    0.0374
    ],
-   "cp_upper95": 0.047
+   "cp_upper95": 0.0298
   },
   "M_soft": {
    "x": 0,
@@ -37,8 +37,8 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 70,
-    "H": 1,
+    "n": 69,
+    "H": 0,
     "S": 0,
     "OK": 69,
     "U": 0,
@@ -53,54 +53,52 @@
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 4,
+    "n": 2,
     "H": 0,
     "S": 0,
-    "OK": 4,
+    "OK": 2,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 25,
+    "n": 28,
     "H": 0,
     "S": 0,
-    "OK": 25,
+    "OK": 28,
     "U": 0,
     "SKIP": 0
    }
   },
-  "causes": {
-   "exists": 1
-  }
+  "causes": {}
  },
  "rolling_7d": {
   "sampled": 700,
-  "verifiable": 693,
-  "unverifiable": 7,
+  "verifiable": 692,
+  "unverifiable": 8,
   "skipped": 0,
   "M1": {
    "x": 3,
-   "n": 693,
+   "n": 692,
    "rate": 0.0043,
    "wilson95": [
     0.0015,
-    0.0126
+    0.0127
    ],
    "cp_upper95": 0.0112
   },
   "M2": {
    "x": 3,
-   "n": 693,
+   "n": 692,
    "rate": 0.0043,
    "wilson95": [
     0.0015,
-    0.0126
+    0.0127
    ],
    "cp_upper95": 0.0112
   },
   "M_soft": {
    "x": 0,
-   "n": 693,
+   "n": 692,
    "rate": 0.0,
    "wilson95": [
     0.0,
@@ -110,34 +108,34 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 442,
+    "n": 464,
     "H": 3,
     "S": 0,
-    "OK": 439,
+    "OK": 461,
     "U": 0,
     "SKIP": 0
    },
    "epic_free_fr": {
-    "n": 7,
+    "n": 8,
     "H": 0,
     "S": 0,
     "OK": 0,
-    "U": 7,
+    "U": 8,
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 28,
+    "n": 24,
     "H": 0,
     "S": 0,
-    "OK": 28,
+    "OK": 24,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 223,
+    "n": 204,
     "H": 0,
     "S": 0,
-    "OK": 223,
+    "OK": 204,
     "U": 0,
     "SKIP": 0
    }
