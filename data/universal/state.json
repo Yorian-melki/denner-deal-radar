@@ -2095,7 +2095,6 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "counts": [
-    395,
     426,
     425,
     425,
@@ -2106,24 +2105,18 @@
     335,
     335,
     335,
+    335,
     335
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-26T04:04:50+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 335,
-   "last_latency_s": 9.12,
+   "last_latency_s": 8.2,
    "last_state": "OK",
-   "last_success": "2026-12-26T04:04:50+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-11T13:04:02+01:00",
-     "items": 415,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-11T21:56:25+01:00",
      "items": 411,
@@ -2326,6 +2319,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
+     "items": 335,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -2385,30 +2385,23 @@
     7,
     7,
     7,
+    6,
+    6,
+    6,
+    6,
+    6,
     7,
-    6,
-    6,
-    6,
-    6,
-    6,
     7
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 7,
-   "last_latency_s": 1.22,
+   "last_latency_s": 1.18,
    "last_state": "OK",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 7,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 7,
@@ -2607,6 +2600,13 @@
     },
     {
      "at": "2026-12-26T11:08:38+01:00",
+     "items": 7,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
      "items": 7,
      "rejected": 0,
      "state": "OK",
@@ -2634,23 +2634,16 @@
     11
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 2,
-   "last_latency_s": 4.3,
+   "last_latency_s": 4.37,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [
     "2 éléments vs médiane 11 : disparitions ignorées"
    ],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "SCRAPE_FAILURE",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 0,
@@ -2853,9 +2846,16 @@
      "rejected": 0,
      "state": "PARTIAL",
      "warn": 1
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
+     "items": 2,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 1
     }
    ],
-   "reliability": 0.52,
+   "reliability": 0.53,
    "requests": 2
   },
   "dschungelkompass": {
@@ -2876,23 +2876,16 @@
     50
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 48,
-   "last_latency_s": 2.72,
+   "last_latency_s": 2.64,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [
     "mobile : 50/58 offres (suite via POST non suivie)"
    ],
    "recent": [
-    {
-     "at": "2026-12-19T20:20:36+01:00",
-     "items": 50,
-     "rejected": 0,
-     "state": "PARTIAL",
-     "warn": 1
-    },
     {
      "at": "2026-12-19T23:34:00+01:00",
      "items": 50,
@@ -3091,6 +3084,13 @@
     },
     {
      "at": "2026-12-26T11:08:38+01:00",
+     "items": 48,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 1
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
      "items": 48,
      "rejected": 0,
      "state": "PARTIAL",
@@ -3603,23 +3603,16 @@
     8
    ],
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 2,
-   "last_latency_s": 4.58,
+   "last_latency_s": 4.75,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [
     "2 éléments vs médiane 10 : disparitions ignorées"
    ],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "SCRAPE_FAILURE",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 0,
@@ -3822,9 +3815,16 @@
      "rejected": 0,
      "state": "PARTIAL",
      "warn": 1
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
+     "items": 2,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 1
     }
    ],
-   "reliability": 0.52,
+   "reliability": 0.53,
    "requests": 2
   },
   "gamerpower": {
@@ -5516,14 +5516,14 @@
    "consecutive_failures": 0,
    "counts": [
     59,
+    58,
+    58,
+    57,
+    57,
+    57,
+    57,
+    58,
     59,
-    58,
-    58,
-    57,
-    57,
-    57,
-    57,
-    58,
     59,
     59,
     59
@@ -5538,21 +5538,14 @@
      "last_modified": "Sat, 26 Dec 2026 10:00:24 GMT"
     }
    },
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 59,
-   "last_latency_s": 2.85,
+   "last_latency_s": 2.69,
    "last_state": "OK",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 59,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 58,
@@ -5755,6 +5748,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
+     "items": 59,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -5765,7 +5765,6 @@
    "consecutive_failures": 0,
    "counts": [
     27,
-    27,
     26,
     26,
     24,
@@ -5775,6 +5774,7 @@
     21,
     22,
     22,
+    21,
     21
    ],
    "details": {
@@ -7012,21 +7012,14 @@
     ]
    },
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 21,
-   "last_latency_s": 0.9,
+   "last_latency_s": 0.89,
    "last_state": "OK",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 26,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 26,
@@ -7229,6 +7222,13 @@
      "rejected": 0,
      "state": "OK",
      "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
+     "items": 21,
+     "rejected": 0,
+     "state": "OK",
+     "warn": 0
     }
    ],
    "reliability": 1.0,
@@ -7238,24 +7238,17 @@
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
    "consecutive_failures": 0,
    "http_cache": {},
-   "last_attempt": "2026-12-26T11:08:38+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 479,
-   "last_latency_s": 9.44,
+   "last_latency_s": 5.7,
    "last_state": "PARTIAL",
-   "last_success": "2026-12-26T11:08:38+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [
     "coop: 3 page(s) lue(s), suite non collectée (volume limité)",
     "ottos: 2 page(s) lue(s), suite non collectée (volume limité)"
    ],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 400,
-     "rejected": 0,
-     "state": "PARTIAL",
-     "warn": 3
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 400,
@@ -7454,6 +7447,13 @@
     },
     {
      "at": "2026-12-26T11:08:38+01:00",
+     "items": 479,
+     "rejected": 0,
+     "state": "PARTIAL",
+     "warn": 2
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
      "items": 479,
      "rejected": 0,
      "state": "PARTIAL",
@@ -7966,7 +7966,7 @@
   },
   "stadtsg_news": {
    "bootstrap_at": "2026-10-14T03:07:57+02:00",
-   "consecutive_failures": 39,
+   "consecutive_failures": 40,
    "counts": [
     1,
     1,
@@ -7988,21 +7988,14 @@
      "last_modified": "Fri, 18 Dec 2026 09:33:41 GMT"
     }
    },
-   "last_attempt": "2026-12-26T11:08:38+01:00",
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadt.sg.ch', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadt.sg.ch', port=443) at 0x7f82f3f3cd10>, 'Connection to www.stadt.sg.ch timed out. (connect timeout=30)'))",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadt.sg.ch', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadt.sg.ch', port=443) at 0x7f3039e109b0>, 'Connection to www.stadt.sg.ch timed out. (connect timeout=30)'))",
    "last_items": 0,
-   "last_latency_s": 183.14,
+   "last_latency_s": 184.8,
    "last_state": "SCRAPE_FAILURE",
    "last_success": "2026-12-18T10:43:00+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-20T02:58:16+01:00",
-     "items": 0,
-     "rejected": 0,
-     "state": "SCRAPE_FAILURE",
-     "warn": 0
-    },
     {
      "at": "2026-12-20T10:28:26+01:00",
      "items": 0,
@@ -8201,6 +8194,13 @@
     },
     {
      "at": "2026-12-26T11:08:38+01:00",
+     "items": 0,
+     "rejected": 0,
+     "state": "SCRAPE_FAILURE",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
      "items": 0,
      "rejected": 0,
      "state": "SCRAPE_FAILURE",
@@ -8737,21 +8737,14 @@
      "last_modified": "Thu, 24 Dec 2026 21:45:47 GMT"
     }
    },
-   "last_attempt": "2026-12-26T04:04:50+01:00",
+   "last_attempt": "2026-12-26T11:59:38+01:00",
    "last_error": null,
    "last_items": 0,
-   "last_latency_s": 1.33,
+   "last_latency_s": 1.14,
    "last_state": "NOT_MODIFIED",
-   "last_success": "2026-12-26T04:04:50+01:00",
+   "last_success": "2026-12-26T11:59:38+01:00",
    "last_warnings": [],
    "recent": [
-    {
-     "at": "2026-12-11T21:56:25+01:00",
-     "items": 25,
-     "rejected": 0,
-     "state": "OK",
-     "warn": 0
-    },
     {
      "at": "2026-12-12T12:10:17+01:00",
      "items": 25,
@@ -8950,6 +8943,13 @@
     },
     {
      "at": "2026-12-26T04:04:50+01:00",
+     "items": 0,
+     "rejected": 0,
+     "state": "NOT_MODIFIED",
+     "warn": 0
+    },
+    {
+     "at": "2026-12-26T11:59:38+01:00",
      "items": 0,
      "rejected": 0,
      "state": "NOT_MODIFIED",
