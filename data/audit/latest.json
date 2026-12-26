@@ -1,69 +1,75 @@
 {
- "generated_at": "2026-12-25T14:43:44+01:00",
+ "generated_at": "2026-12-26T13:59:26+01:00",
  "day": {
   "sampled": 100,
-  "verifiable": 100,
-  "unverifiable": 0,
+  "verifiable": 99,
+  "unverifiable": 1,
   "skipped": 0,
   "M1": {
-   "x": 2,
-   "n": 100,
-   "rate": 0.02,
-   "wilson95": [
-    0.0055,
-    0.07
-   ],
-   "cp_upper95": 0.0616
-  },
-  "M2": {
-   "x": 2,
-   "n": 100,
-   "rate": 0.02,
-   "wilson95": [
-    0.0055,
-    0.07
-   ],
-   "cp_upper95": 0.0616
-  },
-  "M_soft": {
    "x": 0,
-   "n": 100,
+   "n": 99,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.037
+    0.0374
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0298
+  },
+  "M2": {
+   "x": 0,
+   "n": 99,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0374
+   ],
+   "cp_upper95": 0.0298
+  },
+  "M_soft": {
+   "x": 0,
+   "n": 99,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0374
+   ],
+   "cp_upper95": 0.0298
   },
   "by_source": {
    "dealabs": {
     "n": 59,
-    "H": 2,
+    "H": 0,
     "S": 0,
-    "OK": 57,
+    "OK": 59,
     "U": 0,
     "SKIP": 0
    },
-   "gamerpower_fr": {
-    "n": 5,
+   "epic_free_fr": {
+    "n": 1,
     "H": 0,
     "S": 0,
-    "OK": 5,
+    "OK": 0,
+    "U": 1,
+    "SKIP": 0
+   },
+   "gamerpower_fr": {
+    "n": 7,
+    "H": 0,
+    "S": 0,
+    "OK": 7,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 36,
+    "n": 33,
     "H": 0,
     "S": 0,
-    "OK": 36,
+    "OK": 33,
     "U": 0,
     "SKIP": 0
    }
   },
-  "causes": {
-   "exists": 2
-  }
+  "causes": {}
  },
  "rolling_7d": {
   "sampled": 700,
@@ -102,10 +108,10 @@
   },
   "by_source": {
    "dealabs": {
-    "n": 462,
+    "n": 452,
     "H": 5,
     "S": 0,
-    "OK": 457,
+    "OK": 447,
     "U": 0,
     "SKIP": 0
    },
@@ -118,18 +124,18 @@
     "SKIP": 0
    },
    "gamerpower_fr": {
-    "n": 29,
+    "n": 32,
     "H": 0,
     "S": 0,
-    "OK": 29,
+    "OK": 32,
     "U": 0,
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 202,
+    "n": 209,
     "H": 0,
     "S": 0,
-    "OK": 202,
+    "OK": 209,
     "U": 0,
     "SKIP": 0
    }
