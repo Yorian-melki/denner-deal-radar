@@ -24,12 +24,12 @@
   "weekend_highlight": 0,
   "weekend_highlight_next_week": 0
  },
- "last_attempt": "2026-12-28T00:09:48+01:00",
+ "last_attempt": "2026-12-28T08:26:07+01:00",
  "last_new_at": "2026-11-23T09:16:22+01:00",
- "last_success": "2026-12-28T00:09:48+01:00",
+ "last_success": "2026-12-28T08:26:07+01:00",
  "outbox": [],
  "recaps": {
-  "monday": "2026-12-21",
+  "monday": "2026-12-28",
   "thursday": "2026-11-19"
  },
  "reminded": {
@@ -84,6 +84,7 @@
   "recap:monday:2026-12-07": "2026-12-07T09:58:14.102581+01:00",
   "recap:monday:2026-12-14": "2026-12-14T09:48:32.450825+01:00",
   "recap:monday:2026-12-21": "2026-12-21T07:21:15.185901+01:00",
+  "recap:monday:2026-12-28": "2026-12-28T08:26:07.694537+01:00",
   "recap:thursday:2026-10-29": "2026-10-29T09:54:32.465444+01:00",
   "recap:thursday:2026-11-05": "2026-11-05T10:50:09.002698+01:00",
   "recap:thursday:2026-11-12": "2026-11-12T11:18:20.396543+01:00",
@@ -187,6 +188,7 @@
   "tech:struct:promo_next_week:2026-12-22": "2026-12-22T02:46:20.536297+01:00",
   "tech:struct:promo_next_week:2026-12-23": "2026-12-23T00:56:21.984437+01:00",
   "tech:struct:promo_next_week:2026-12-24": "2026-12-24T00:49:52.381456+01:00",
+  "tech:struct:promo_next_week:2026-12-28": "2026-12-28T08:26:07.694537+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-23": "2026-11-23T13:45:12.840629+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-24": "2026-11-24T03:08:33.308000+01:00",
   "tech:struct:start_of_the_week_highlight:2026-11-25": "2026-11-25T00:50:22.525472+01:00",
@@ -206,6 +208,7 @@
   "tech:struct:start_of_the_week_highlight:2026-12-22": "2026-12-22T02:46:20.536297+01:00",
   "tech:struct:start_of_the_week_highlight:2026-12-23": "2026-12-23T00:56:21.984437+01:00",
   "tech:struct:start_of_the_week_highlight:2026-12-24": "2026-12-24T00:49:52.381456+01:00",
+  "tech:struct:start_of_the_week_highlight:2026-12-28": "2026-12-28T08:26:07.694537+01:00",
   "tech:struct:weekend_highlight:2026-11-26": "2026-11-26T03:24:06.581801+01:00",
   "tech:struct:weekend_highlight:2026-11-27": "2026-11-27T00:42:36.018131+01:00",
   "tech:struct:weekend_highlight:2026-11-28": "2026-11-28T00:21:58.081483+01:00",
@@ -249,6 +252,7 @@
   "tech:struct:weekend_highlight_next_week:2026-12-22": "2026-12-22T02:46:20.536297+01:00",
   "tech:struct:weekend_highlight_next_week:2026-12-23": "2026-12-23T00:56:21.984437+01:00",
   "tech:struct:weekend_highlight_next_week:2026-12-24": "2026-12-24T00:49:52.381456+01:00",
+  "tech:struct:weekend_highlight_next_week:2026-12-28": "2026-12-28T08:26:07.694537+01:00",
   "wave:2026-11-02T07:51:58+01:00": "2026-11-02T07:51:58.431490+01:00",
   "wave:2026-11-02T12:10:50+01:00": "2026-11-02T12:10:50.413092+01:00",
   "wave:2026-11-03T13:43:55+01:00": "2026-11-03T13:43:55.447425+01:00",
@@ -260,71 +264,79 @@
  "sources": {
   "promo_current_week": {
    "anomalous": false,
-   "checked": "2026-12-28T00:09:48+01:00",
+   "checked": "2026-12-28T08:26:07+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-28T00:09:48+01:00",
+   "last_ok": "2026-12-28T08:26:07+01:00",
    "ok": true,
    "pages": 3,
-   "received": 227,
-   "total": 227,
+   "received": 217,
+   "total": 217,
    "warnings": [
-    "attribut 'articleId' manquant sur 227 offres",
-    "attribut 'name' manquant sur 227 offres",
-    "attribut 'promotionLabel' manquant sur 227 offres"
+    "attribut 'articleId' manquant sur 217 offres",
+    "attribut 'name' manquant sur 217 offres",
+    "attribut 'promotionLabel' manquant sur 217 offres"
    ]
   },
   "promo_next_week": {
-   "anomalous": true,
-   "checked": "2026-12-28T00:09:48+01:00",
+   "anomalous": false,
+   "checked": "2026-12-28T08:26:07+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-28T00:09:48+01:00",
+   "last_ok": "2026-12-28T08:26:07+01:00",
    "ok": true,
-   "pages": 1,
-   "received": 0,
-   "total": 0,
-   "warnings": []
+   "pages": 2,
+   "received": 199,
+   "total": 199,
+   "warnings": [
+    "attribut 'articleId' manquant sur 199 offres",
+    "attribut 'name' manquant sur 199 offres",
+    "attribut 'promotionLabel' manquant sur 199 offres"
+   ]
   },
   "start_of_the_week_highlight": {
    "anomalous": false,
-   "checked": "2026-12-28T00:09:48+01:00",
+   "checked": "2026-12-28T08:26:07+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-28T00:09:48+01:00",
+   "last_ok": "2026-12-28T08:26:07+01:00",
    "ok": true,
    "pages": 1,
-   "received": 0,
-   "total": 0,
-   "warnings": []
+   "received": 12,
+   "total": 12,
+   "warnings": [
+    "attribut 'articleId' manquant sur 12 offres",
+    "attribut 'name' manquant sur 12 offres",
+    "attribut 'promotionLabel' manquant sur 12 offres"
+   ]
   },
   "weekend_highlight": {
    "anomalous": false,
-   "checked": "2026-12-28T00:09:48+01:00",
+   "checked": "2026-12-28T08:26:07+01:00",
    "complete": true,
    "error": null,
-   "last_ok": "2026-12-28T00:09:48+01:00",
-   "ok": true,
-   "pages": 1,
-   "received": 7,
-   "total": 7,
-   "warnings": [
-    "attribut 'articleId' manquant sur 7 offres",
-    "attribut 'name' manquant sur 7 offres",
-    "attribut 'promotionLabel' manquant sur 7 offres"
-   ]
-  },
-  "weekend_highlight_next_week": {
-   "anomalous": false,
-   "checked": "2026-12-28T00:09:48+01:00",
-   "complete": true,
-   "error": null,
-   "last_ok": "2026-12-28T00:09:48+01:00",
+   "last_ok": "2026-12-28T08:26:07+01:00",
    "ok": true,
    "pages": 1,
    "received": 0,
    "total": 0,
    "warnings": []
+  },
+  "weekend_highlight_next_week": {
+   "anomalous": false,
+   "checked": "2026-12-28T08:26:07+01:00",
+   "complete": true,
+   "error": null,
+   "last_ok": "2026-12-28T08:26:07+01:00",
+   "ok": true,
+   "pages": 1,
+   "received": 4,
+   "total": 4,
+   "warnings": [
+    "attribut 'articleId' manquant sur 4 offres",
+    "attribut 'name' manquant sur 4 offres",
+    "attribut 'promotionLabel' manquant sur 4 offres"
+   ]
   }
  },
  "stores_checked": "2026-12-26T12:36:57+01:00",
@@ -341,7 +353,7 @@
    227,
    227,
    227,
-   227
+   217
   ],
   "promo_next_week": [
    226,
@@ -349,13 +361,13 @@
    226,
    226,
    226,
-   226,
    227,
    227,
    227,
    227,
    227,
-   227
+   227,
+   199
   ],
   "start_of_the_week_highlight": [
    0,
@@ -369,7 +381,7 @@
    0,
    0,
    0,
-   0
+   12
   ],
   "weekend_highlight": [
    7,
@@ -383,7 +395,7 @@
    7,
    7,
    7,
-   7
+   0
   ],
   "weekend_highlight_next_week": [
    0,
@@ -397,7 +409,7 @@
    0,
    0,
    0,
-   0
+   4
   ]
  }
 }
