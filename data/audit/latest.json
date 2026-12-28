@@ -1,47 +1,55 @@
 {
- "generated_at": "2026-12-27T14:13:49+01:00",
+ "generated_at": "2026-12-28T17:35:55+01:00",
  "day": {
   "sampled": 100,
-  "verifiable": 100,
-  "unverifiable": 0,
+  "verifiable": 99,
+  "unverifiable": 1,
   "skipped": 0,
   "M1": {
    "x": 0,
-   "n": 100,
+   "n": 99,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.037
+    0.0374
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0298
   },
   "M2": {
    "x": 0,
-   "n": 100,
+   "n": 99,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.037
+    0.0374
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0298
   },
   "M_soft": {
    "x": 0,
-   "n": 100,
+   "n": 99,
    "rate": 0.0,
    "wilson95": [
     0.0,
-    0.037
+    0.0374
    ],
-   "cp_upper95": 0.0295
+   "cp_upper95": 0.0298
   },
   "by_source": {
    "dealabs": {
-    "n": 70,
+    "n": 63,
     "H": 0,
     "S": 0,
-    "OK": 70,
+    "OK": 63,
     "U": 0,
+    "SKIP": 0
+   },
+   "epic_free_fr": {
+    "n": 1,
+    "H": 0,
+    "S": 0,
+    "OK": 0,
+    "U": 1,
     "SKIP": 0
    },
    "gamerpower_fr": {
@@ -53,10 +61,10 @@
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 27,
+    "n": 33,
     "H": 0,
     "S": 0,
-    "OK": 27,
+    "OK": 33,
     "U": 0,
     "SKIP": 0
    }
@@ -65,12 +73,12 @@
  },
  "rolling_7d": {
   "sampled": 700,
-  "verifiable": 695,
-  "unverifiable": 5,
+  "verifiable": 696,
+  "unverifiable": 4,
   "skipped": 0,
   "M1": {
    "x": 3,
-   "n": 695,
+   "n": 696,
    "rate": 0.0043,
    "wilson95": [
     0.0015,
@@ -80,7 +88,7 @@
   },
   "M2": {
    "x": 3,
-   "n": 695,
+   "n": 696,
    "rate": 0.0043,
    "wilson95": [
     0.0015,
@@ -90,7 +98,7 @@
   },
   "M_soft": {
    "x": 0,
-   "n": 695,
+   "n": 696,
    "rate": 0.0,
    "wilson95": [
     0.0,
@@ -108,11 +116,11 @@
     "SKIP": 0
    },
    "epic_free_fr": {
-    "n": 5,
+    "n": 4,
     "H": 0,
     "S": 0,
     "OK": 0,
-    "U": 5,
+    "U": 4,
     "SKIP": 0
    },
    "gamerpower_fr": {
@@ -124,10 +132,10 @@
     "SKIP": 0
    },
    "lidl_fr": {
-    "n": 210,
+    "n": 211,
     "H": 0,
     "S": 0,
-    "OK": 210,
+    "OK": 211,
     "U": 0,
     "SKIP": 0
    }
